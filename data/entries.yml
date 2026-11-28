@@ -314,6 +314,14 @@ sections:
       desc: Domain-informed JEPA combines raw, periodogram and phase-folded light-curve views with uncertainty-aware tokenization and multi-view self-distillation, trained on LEAVES and evaluated on StarEmbed and 12 irregular time-series datasets.
       modality:
       - Time series
+    - name: Contrastive Astromer
+      title: 'Contrastive Astromer: Two-Stage Contrastive Representation Learning for Astronomical Light Curve Classification'
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2611.00150
+      desc: Adapts ASTROMER 2 with unsupervised contrastive learning on MACHO light curves followed by supervised contrastive learning for variability classification.
+      modality:
+      - Time series
     - name: ASTROMER
       title: 'ASTROMER: A Transformer-Based Embedding for the Representation of Light Curves'
       venue: A&A 2023
@@ -509,6 +517,14 @@ sections:
     links:
       Paper: https://arxiv.org/abs/2609.17644
     desc: Evaluates whether continued pretraining and instruction tuning on astronomy corpora help open-ended scientific reasoning.
+  - name: AstroSpecLM
+    title: 'AstroSpecLM: A Spectrum-Language Model for Evidence-Grounded Astronomical Spectral Analysis'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2609.07102
+    desc: Connects one-dimensional DESI spectra to Qwen3-4B for object classification, redshift estimation and explanations trained on catalog- and spectrum-derived facts.
+    modality:
+    - Spectra
   - name: Spec-o3
     title: 'Spec-o3: A Tool-Augmented Vision-Language Agent for Rare Celestial Object Candidate Vetting via Automated Spectral Inspection'
     venue: ACL 2026
