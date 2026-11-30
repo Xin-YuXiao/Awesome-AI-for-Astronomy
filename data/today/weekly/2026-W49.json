@@ -1,0 +1,34 @@
+{
+ "period": "2026-W49",
+ "start": "2026-11-30",
+ "end": "2026-12-06",
+ "final": false,
+ "count": 11,
+ "topics": {
+  "Cosmology and Large-Scale Structure": 4,
+  "Solar Physics and Heliophysics": 2,
+  "Galaxies": 1,
+  "Stars and Stellar Spectroscopy": 1,
+  "Time-Domain Astronomy and Transients": 1,
+  "Foundation Models and Representation Learning": 1,
+  "Simulation-Based Inference": 1
+ },
+ "overview": "Cosmological emulation and super-resolution dominate: latent diffusion and transformer U-Nets generate reionization and 21-cm lightcones, while emulators target Lyman-alpha forest absorbers and AGN jet feedback. Solar-wind work trains transformers on ~23,000 MHD CME simulations to predict arrival times and magnetic topology; normalizing flows model Cherenkov telescope backgrounds for simulation-based inference. A CNN search yields 688 heartbeat binary candidates.",
+ "themes": [
+  "21-cm and reionization lightcone emulation",
+  "3D super-resolution with latent diffusion",
+  "MHD-surrogate CME forecasting",
+  "simulation-based inference with normalizing flows",
+  "foundation models versus synthetic pre-training"
+ ],
+ "highlights": [
+  "2611.37910",
+  "2611.36689",
+  "2611.37243",
+  "2611.36675",
+  "2611.36654",
+  "2611.37940"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-11-30T13:39:15+00:00"
+}

@@ -2,40 +2,40 @@
  "period": "2026-W48",
  "start": "2026-11-23",
  "end": "2026-11-29",
- "final": false,
- "count": 33,
+ "final": true,
+ "count": 38,
  "topics": {
-  "Cosmology and Large-Scale Structure": 8,
+  "Cosmology and Large-Scale Structure": 10,
+  "Gravitational Waves": 5,
   "Stars and Stellar Spectroscopy": 3,
-  "Gravitational Waves": 3,
   "High-Energy Astrophysics and Astroparticle Physics": 3,
   "Gravitational Lensing": 3,
   "Agents and Retrieval Systems": 3,
   "Simulation-Based Inference": 2,
   "Foundation Models and Representation Learning": 2,
+  "Galaxies": 2,
   "Observing and Instrumentation": 1,
   "Exoplanets": 1,
   "Planetary Science and Small Bodies": 1,
   "Solar Physics and Heliophysics": 1,
-  "Source Detection, Deblending and Image Simulation": 1,
-  "Galaxies": 1
+  "Source Detection, Deblending and Image Simulation": 1
  },
- "overview": "Across 33 papers, simulation-based inference and flow matching dominate LISA gravitational-wave and strong-lens posterior work, including Euclid DR1/Q1 lens searches and spinning EMRIs. Cosmological emulators use 3D U-Nets and graph networks for Lyman-alpha forests, hot gas and filaments. Foundation models and agents appear in Rubin-Euclid source detection, radio analysis and IceCube neutrino searches.",
+ "overview": "LISA inference dominates gravitational-wave work, using flow-matching and simulation-based separation for galactic binaries, stochastic backgrounds and EMRIs. Cosmology papers apply U-Nets, graph networks, vision transformers and symbolic regression to Lyman-alpha forests, kSZ velocities, cosmic web and hot gas. Agents and foundation models target Euclid/Rubin lens finding, source detection and astronomical workflows.",
  "themes": [
-  "Simulation-based inference for LISA and gravitational waves",
-  "Euclid strong-lens finding and agentic modeling",
-  "Foundation models and LLM agents for astronomy workflows",
-  "Cosmological emulation and generative field reconstruction",
-  "Stellar and Galactic parameter inference"
+  "LISA and gravitational-wave simulation-based inference",
+  "Cosmological emulation and field reconstruction",
+  "Strong-lens finding and automated modelling",
+  "Astronomical agents and foundation models",
+  "Symbolic regression and interpretable diagnostics"
  ],
  "highlights": [
   "2611.30444",
-  "2611.31088",
   "2611.33324",
   "2611.31204",
   "2611.27006",
-  "2611.31916"
+  "2611.33363",
+  "2611.30872"
  ],
  "model": "deepseek-flash",
- "updated": "2026-11-26T04:57:36+00:00"
+ "updated": "2026-11-30T13:39:02+00:00"
 }

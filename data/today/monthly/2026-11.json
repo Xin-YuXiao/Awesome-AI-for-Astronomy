@@ -3,45 +3,45 @@
  "start": "2026-11-01",
  "end": "2026-11-30",
  "final": false,
- "count": 124,
+ "count": 140,
  "topics": {
-  "Cosmology and Large-Scale Structure": 17,
-  "Galaxies": 14,
-  "Simulation-Based Inference": 10,
+  "Cosmology and Large-Scale Structure": 23,
+  "Galaxies": 16,
+  "Simulation-Based Inference": 11,
+  "Stars and Stellar Spectroscopy": 10,
+  "Gravitational Waves": 10,
+  "Foundation Models and Representation Learning": 9,
   "High-Energy Astrophysics and Astroparticle Physics": 9,
-  "Stars and Stellar Spectroscopy": 9,
   "Gravitational Lensing": 9,
-  "Foundation Models and Representation Learning": 8,
-  "Gravitational Waves": 8,
+  "Solar Physics and Heliophysics": 7,
   "Agents and Retrieval Systems": 7,
   "Observing and Instrumentation": 6,
-  "Solar Physics and Heliophysics": 5,
   "Benchmarks": 4,
   "Exoplanets": 4,
+  "Time-Domain Astronomy and Transients": 3,
   "Radio Astronomy": 3,
   "Language and Vision-Language Models": 3,
   "Source Detection, Deblending and Image Simulation": 2,
-  "Time-Domain Astronomy and Transients": 2,
   "Planetary Science and Small Bodies": 2,
   "Datasets": 1,
   "Surveys and Reviews": 1
  },
- "overview": "The period is dominated by Euclid DR1 strong-lens work: ML classification plus citizen-science/expert grading produced 15,072 candidates and segmentation/mass-modelling pipelines. Simulation-based inference with normalizing flows, flow matching and neural posterior estimation spans DES Y3 cosmic shear, LISA and EMRI gravitational waves, and lens modelling. Benchmarks and releases include COSMIO cross-survey imputation, the FAIR Universe weak-lensing uncertainty challenge, Survey of Surveys DR3 (10.13 million stars), differentiable galpy backends, and Euclid/Rubin foundation models and agent tooling.",
+ "overview": "Euclid DR1 strong-lens work released a 15,072-candidate catalogue and segmentation/modeling pipelines from neural classifiers, citizen science and expert grading. Simulation-based inference expanded with normalizing flows, flow matching and neural posterior estimation for DESI N(z), DES Y3 cosmic shear, LISA binaries/backgrounds/EMRIs and gravitational-wave tests of general relativity. Foundation models and multi-agent systems targeted survey representation and data analysis; neural emulators addressed MHD turbulence, reionization/21-cm lightcones, Lyα forest, CMB and stellar spectroscopy, with COSMIO, FAIR Universe weak lensing and 21-cm benchmarks.",
  "themes": [
-  "Euclid DR1 strong-lens searches and segmentation",
-  "Simulation-based inference and flow matching for cosmology and gravitational waves",
-  "Neural surrogates and emulators for simulations",
-  "Survey foundation models and cross-survey representation learning",
-  "Agentic and LLM-based research workflows and benchmarks"
+  "Euclid DR1 strong-lens catalogues and modelling",
+  "Simulation-based inference for cosmology and gravitational waves",
+  "Foundation models and agentic workflows",
+  "Neural emulators and surrogates for simulations and spectra",
+  "Cross-survey and uncertainty-quantification benchmarks"
  ],
  "highlights": [
   "2611.15883",
   "2611.04139",
   "2611.10228",
-  "2611.07936",
   "2611.14614",
-  "2611.31204"
+  "2611.07936",
+  "2611.30444"
  ],
  "model": "deepseek-flash",
- "updated": "2026-11-26T04:57:45+00:00"
+ "updated": "2026-11-30T13:39:21+00:00"
 }

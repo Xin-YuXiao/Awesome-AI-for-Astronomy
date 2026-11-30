@@ -2,6 +2,30 @@
  "date": "2026-11-26",
  "papers": [
   {
+   "id": "2611.35080",
+   "title": "Neural Separation and SBI-Guided Inference of LISA Gravitational-Wave Backgrounds",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "published": "2026-11-25T18:47:25Z",
+   "comment": "32 pages, 7 figures, 7 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Moslem Ahmadvand",
+    "Saeed Ansarifard"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Neural separation and simulation-based inference recover LISA gravitational-wave background parameters from simulated data, narrowing posterior gaps and reducing likelihood evaluations.",
+   "topic": "Gravitational Waves",
+   "model": "deepseek-flash"
+  },
+  {
    "id": "2611.34458",
    "title": "Very fast 2D inversions of Stokes profiles using neural emulators",
    "primary": "astro-ph.IM",
@@ -200,6 +224,6 @@
    "title": "A Variability Metric Pipeline for AGN studies"
   }
  ],
- "updated": "2026-11-26T04:56:42+00:00",
+ "updated": "2026-11-30T13:38:36+00:00",
  "model": "deepseek-flash"
 }

@@ -1,0 +1,282 @@
+{
+ "date": "2026-11-30",
+ "papers": [
+  {
+   "id": "2611.37940",
+   "title": "Learning to Jet: A Surrogate Subgrid Model for AGN Feedback in Cosmological Simulations",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-11-27T18:58:05Z",
+   "comment": "12 pages, 8 figures; Accepted to the Machine Learning and the Physical Sciences Workshop (ML4PS 2026)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Leena Iwamoto",
+    "Olga Borodina",
+    "Mark Goldstein",
+    "Carolina Cuesta-Lazaro",
+    "Keiya Hirashima",
+    "Lars Hernquist"
+   ],
+   "n_authors": 6,
+   "relevant": true,
+   "summary": "A flow-matching 3D U-Net surrogate predicts AGN jet evolution from coarse-grained simulations, reproducing key fields and total energy within 13.5% at ~1000x speedup.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.37910",
+   "title": "Heartbeat binary catalog identified via convolutional neural networks",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "published": "2026-11-27T18:50:23Z",
+   "comment": "18 pages, 22 figures, 2 tables. The complete machine-readable catalog of 688 heartbeat binary candidates, including inferred stellar and orbital parameters, is provided as ancillary material",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Georgia Kalapotharakou",
+    "Greg Olmschenk",
+    "Siddhant Solanki",
+    "Jeremy Schnittman",
+    "Agnieszka M. Cieplak"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "A convolutional neural network identifies 688 heartbeat binary candidates in TESS light curves; MCMC fits yield stellar and orbital parameters and a period-eccentricity distribution.",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.37734",
+   "title": "Lorelight : a luminosity-to-21-cm light cone emulator",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-11-27T16:47:40Z",
+   "comment": "Prepared for submission to A&A. 18 pages, 20 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Romain Meriot",
+    "Jonathan R. Pritchard"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Transformer U-Net emulator predicts IGM temperature and ionization lightcones from galaxy luminosities, reproducing 21-cm power spectra within a few percent in-domain and below 10% out-of-domain.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.37243",
+   "title": "SuperSCRIPT: Reconstructing super-Nyquist ionization structure from coarse reionization lightcones with latent diffusion",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "published": "2026-11-27T10:53:27Z",
+   "comment": "Prepared for submission to JCAP",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Divesh Jain",
+    "Tirthankar Roy Choudhury",
+    "Caroline Heneka"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Latent diffusion model super-resolves 3D reionization lightcones by 8x, retaining 97% of high-resolution cylindrical power and running in seconds instead of hours.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.37042",
+   "title": "Machine-learned candidates for hidden repeaters among CHIME/FRB one-off bursts are often grating-lobe detections",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.IM"
+   ],
+   "published": "2026-11-27T08:05:43Z",
+   "comment": "Submitted to A&A",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Dany Vohl"
+   ],
+   "n_authors": 1,
+   "relevant": true,
+   "summary": "Published machine-learning repeater candidates among CHIME one-off bursts are over-represented by grating-lobe detections, where beam position truncates spectra and mimics narrowband repeater emission.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.36907",
+   "title": "Super-Resolved Merger Trees for Cosmic Dawn: Recovering Halo Assembly and Early Galaxy Populations with Machine Learning",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-11-27T05:10:56Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "John Brennan",
+    "Sreedhar Balu",
+    "Yuxiang Qin",
+    "John Regan",
+    "Chris Power"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "Super-resolution simulations reproduce high-resolution halo abundances and merger trees, and semi-analytic modelling recovers early stellar mass functions despite excess halo angular momentum.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.36689",
+   "title": "hcd_priya: A High-Column-Density Absorber Emulator for Lyman-$\\alpha$ Forest Cosmology",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "published": "2026-11-26T22:09:03Z",
+   "comment": "10 pages, 4 figures. Prepared for submission to the Journal of Open Source Software. Code: https://github.com/jibanCat/hcd_priya",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/jibanCat/hcd_priya"
+   ],
+   "authors": [
+    "Ming-Feng Ho",
+    "Shreyanshi Garg",
+    "Camille Avestruz"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Neural emulator jointly predicts high-column-density absorber class power spectra and population statistics from PRIYA simulations for Lyman-alpha forest cosmological inference.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.36686",
+   "title": "Prediction of the Initial Magnetic Field Properties of the CMEs Based on Simulated L1 Dynamics",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "physics.space-ph"
+   ],
+   "published": "2026-11-26T22:07:18Z",
+   "comment": "5 figures, 4 tables, accepted to SABID 2026: Workshop on Solar & Stellar Astronomy Big Data (co-located with International Conference on Big Data 2026, Dec 14-17, 2026, Phoenix, Arizona, USA)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Djalil Sawadogo",
+    "Dustin Kempton",
+    "Viacheslav M Sadykov",
+    "Elena Provornikova"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Transformers trained on 23,000 MHD simulations recover CME flux-rope strength, topology and orientation from L1 in-situ time series, reaching R2 up to 0.97 for strong events.",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.36675",
+   "title": "Disentangling Kinematic, Magnetic, and Solar Wind Contributions to CME Arrival Time Prediction Using a Large MHD Simulation Grid",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "physics.space-ph"
+   ],
+   "published": "2026-11-26T21:55:05Z",
+   "comment": "6 figures, 5 tables, accepted to SABID 2026: Workshop on Solar & Stellar Astronomy Big Data (co-located with International Conference on Big Data 2026, Dec 14-17, 2026, Phoenix, Arizona, USA)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Debosmita Mallick",
+    "Viacheslav M Sadykov",
+    "Dustin Kempton",
+    "Elena Provornikova"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Neural network trained on 23,058 MHD CME simulations predicts L1 arrival times from near-Sun initial conditions, reaching 6.5 h RMSE (R2=0.88).",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.36663",
+   "title": "Borrowed Models & Synthetic Pre-Training: Efficient Alternatives to Domain-Specific Foundation Models",
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "astro-ph.IM",
+    "hep-ph"
+   ],
+   "published": "2026-11-26T21:38:57Z",
+   "comment": "13 pages, 7 figures. Camera-ready version for the Workshop on Machine Learning and the Physical Sciences (ML4PS 2026)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Jianhao Wu",
+    "Vinicius Mikuni",
+    "Benjamin Nachman",
+    "Mariel Pettee"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Out-of-domain physics foundation models versus lightweight synthetic pre-training are compared on astrophysical and cosmological regression tasks with limited fine-tuning data.",
+   "topic": "Foundation Models and Representation Learning",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.36654",
+   "title": "Learning the cosmic-ray background of Imaging Atmospheric Cherenkov Telescopes with normalizing flows for simulation-based inference",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.IM"
+   ],
+   "published": "2026-11-26T21:17:17Z",
+   "comment": "21 pages (16 main text + 5 appendix), 8 figures; Comments are very welcome!",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Christopher Eckner",
+    "Francesca Calore",
+    "Jorge Martín Camalich",
+    "Sami Caroff",
+    "Miguel Molero Gonzalez"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "Conditional normalizing flow with deformation modes models IACT cosmic-ray background, enabling simulation-based inference of Crab and MSH 15-52 spectra and morphology.",
+   "topic": "Simulation-Based Inference",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-11-30T13:38:36+00:00",
+ "model": "deepseek-flash"
+}
