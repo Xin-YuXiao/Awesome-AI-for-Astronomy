@@ -17,7 +17,7 @@
 </div>
 
 > [!TIP]
-> The [searchable web page](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/) filters all 499 papers and 68 software packages by section, year, venue type, public code, model weights or data, and data modality, and shows a one-sentence summary for every paper. The full list can also be downloaded as [JSON](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/entries.json) or [CSV](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/papers.csv).
+> The [searchable web page](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/) filters all 501 papers and 68 software packages by section, year, venue type, public code, model weights or data, and data modality, and shows a one-sentence summary for every paper. The full list can also be downloaded as [JSON](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/entries.json) or [CSV](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/papers.csv).
 >
 > [AstroAI Today](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/today.html) collects new arXiv papers on machine learning in astronomy every day. A language model (DeepSeek V4.1 Flash) screens them and writes a one-line TL;DR for each paper and a TL;DR for each week and month. These papers are not reviewed; the curated list below is.
 >
@@ -305,6 +305,7 @@ Benchmarks are grouped by input type. Data and modality benchmarks provide obser
 
 | Date | Paper | Venue | Code | Links |
 |:--|:--|:--|:--|:--|
+| 2026.11 | [Beyond Point Photo-z Estimates: Normalizing Flows for Tomographic N(z) Reconstruction with DESI DR1](https://arxiv.org/abs/2611.00121 "Compares conditional normalizing flows with random-forest baselines for tomographic redshift-distribution reconstruction, using DESI DR1 spectroscopy and Legacy Surveys DR10 photometry over separate training and test sky regions.") | arXiv 2026 | - | - |
 | 2026.11 | [Curvature Mismatch and Local Errors in Galaxy Property Estimation](https://arxiv.org/abs/2611.29224 "Tests how embedding curvature affects local physical-property errors from linear probes across five pretrained galaxy encoders.") | arXiv 2026 | - | - |
 | 2026.11 | [Towards three-dimensional dark matter mapping in the extended solar neighbourhood with Gaia Data Release 3 and deep learning](https://arxiv.org/abs/2611.33660 "Trains VNet and ViT-VNet on FIRE-2 simulations to map stellar kinematics to three-dimensional dark matter density and applies the models to Gaia DR3.") | arXiv 2026 | - | - |
 | 2026.11 | [Cross-Dataset Inference of Central-Satellite Classification and Host Halo Masses from Galaxy neighbours with Machine Learning](https://arxiv.org/abs/2611.24803 "XGBoost models trained on IllustrisTNG use ten-neighbour distances and stellar masses with domain alignment to classify centrals and satellites and infer host halo masses in EAGLE.") | arXiv 2026 | - | - |
@@ -513,6 +514,7 @@ Benchmarks are grouped by input type. Data and modality benchmarks provide obser
 
 | Date | Paper | Venue | Code | Links |
 |:--|:--|:--|:--|:--|
+| 2026.11 | [Recovering Missing Degrees of Freedom in Simulation-Trained Field-Level Generative Models](https://arxiv.org/abs/2611.02627 "Adds physics-informed latent corrections to continuous normalizing flows to recover missing field variability and improve robustness to distribution shifts in weak-lensing inference.") | arXiv 2026 | - | - |
 | 2026.11 | [A Genetic Algorithm Approach to Reconstructing Scalar-Tensor Lagrangians](https://arxiv.org/abs/2611.34512 "A genetic algorithm evolves symbolic nonminimal couplings and scalar potentials ranked by DESI DR2 BAO, Pantheon+, CMB distance priors and fσ8 data, with the best of 64 runs improving the fit over ΛCDM by Δχ² = −16.6 compared with −10.6 for CPL.") | arXiv 2026 | [Code](https://github.com/Rivillion/ScalarTensor_GA/tree/v1.0.0) | - |
 | 2026.11 | [Scaling and Cross-Simulation Generalization of Graph Neural Networks for Cosmic-Web Classification in CAMELS](https://arxiv.org/abs/2611.34332 "Tests graph classifiers of cosmic-web environments on independent CAMELS realizations from IllustrisTNG, SIMBA, and Astrid.") | arXiv 2026 | - | - |
 | 2026.11 | [CosmoMap: Predicting Hot Gas Temperature and Density from Dark Matter with a Conditioned 3D U-Net](https://arxiv.org/abs/2611.31282 "A 3D U-Net conditioned on cosmological and feedback parameters predicts hot-gas temperature and electron density from dark matter density and velocity on the CAMELS IllustrisTNG Latin hypercube, reaching R² of 0.765 for log T and 0.934 for log n_e at z = 0 and cutting the error of gradient-boosted trees by 22–23 per cent.") | arXiv 2026 | [Code](https://github.com/amanbh1/CosmoMap) | - |

@@ -1154,6 +1154,11 @@ sections:
       desc: DINOv2 light-curve embeddings, isolation forests and multimodal LLM agents that vet anomaly candidates.
   - title: Physical Properties and Photometric Redshifts
     entries:
+    - title: 'Beyond Point Photo-z Estimates: Normalizing Flows for Tomographic N(z) Reconstruction with DESI DR1'
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2611.00121
+      desc: Compares conditional normalizing flows with random-forest baselines for tomographic redshift-distribution reconstruction, using DESI DR1 spectroscopy and Legacy Surveys DR10 photometry over separate training and test sky regions.
     - title: 'Curvature Mismatch and Local Errors in Galaxy Property Estimation'
       venue: arXiv 2026
       links:
@@ -2222,6 +2227,11 @@ sections:
     desc: Transformer world model trained on 16,499 Kepler light curves predicts stellar flux, with matched filtering on residuals reaching AUC 0.938 on DR25 and recovering 47 TESS planets zero-shot.
 - title: Cosmology and Large-Scale Structure
   entries:
+  - title: 'Recovering Missing Degrees of Freedom in Simulation-Trained Field-Level Generative Models'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.02627
+    desc: Adds physics-informed latent corrections to continuous normalizing flows to recover missing field variability and improve robustness to distribution shifts in weak-lensing inference.
   - title: A Genetic Algorithm Approach to Reconstructing Scalar-Tensor Lagrangians
     venue: arXiv 2026
     links:
