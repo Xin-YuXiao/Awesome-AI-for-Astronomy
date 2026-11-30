@@ -3639,6 +3639,9 @@ sections:
   - name: xVal
     url: https://github.com/PolymathicAI/xVal
     desc: encodes real numbers as continuous embeddings for language models on scientific data.
+  - name: AI Science Tracker
+    url: https://github.com/marcello-pichini/ai-science-tracker
+    desc: Open catalog of about 5,400 AI-enabled scientific results, including astronomy, each linked to its original source with an evidence level, with a read-only remote MCP server and a static JSON API.
   kind: links
 - title: Communities and Groups
   entries:
