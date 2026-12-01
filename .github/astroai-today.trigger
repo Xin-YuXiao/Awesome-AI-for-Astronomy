@@ -1,2 +1,2 @@
-2026-11-30
-Manual off-peak trigger for AstroAI Today.
+2026-12-01
+Manual trigger for AstroAI Today.
