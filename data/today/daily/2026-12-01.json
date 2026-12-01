@@ -1,0 +1,469 @@
+{
+ "date": "2026-12-01",
+ "papers": [
+  {
+   "id": "2611.41895",
+   "title": "A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-11-30T18:56:03Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Andy H.Y. Chen",
+    "Chia-Jui Chou",
+    "Kuo-Chuan Pan",
+    "Yi Yang",
+    "Shih-Chieh Hsu",
+    "Albert K.H. Kong"
+   ],
+   "n_authors": 13,
+   "relevant": true,
+   "summary": "CCSNet, a machine-learning classifier trained on 31 3D supernova simulations, distinguishes core-collapse supernova gravitational waves from glitches, preserving about 92% SNR sensitivity.",
+   "topic": "Gravitational Waves",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.41847",
+   "title": "New Methods of Cosmic Chronometer Identification Using Anomaly Detection",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.CO"
+   ],
+   "published": "2026-11-30T18:40:04Z",
+   "comment": "19 pages, 27 figures, accepted in MNRAS",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Laura J. Hunt",
+    "Kevin A. Pimbblet",
+    "David M. Benoit"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "A convolutional autoencoder with K-means flags cosmic-chronometer galaxy candidates in GAMA imaging, reaching about 0.82 accuracy and showing misclassified contaminants increase H0 uncertainty.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.41605",
+   "title": "A physical population model for Type Ia supernovae: implications for standardisation",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.CO"
+   ],
+   "published": "2026-11-30T16:46:34Z",
+   "comment": "To be submitted. Comments welcome! 13 pages, 7 figures. Posterior summaries and figures for every event available at https://nikhil-sarin.github.io/snia-physical-sed-catalogue/",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Nikhil Sarin",
+    "Matt Grayling",
+    "Lisa Kelsey"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "A physical population model with a learned CSP-trained SED infers Type Ia ejecta and nickel masses for 845 ZTF supernovae, matching SALT3 scatter.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.41500",
+   "title": "Is Dark Energy Dynamical? A Symbolic Regression Analysis",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-11-30T16:07:02Z",
+   "comment": "14 pages, 3 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Andressa Mouta",
+    "Agripino Sousa-Neto",
+    "Jailson Alcaniz"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Exhaustive symbolic regression constrained by supernovae, BAO and CMB data prefers constant dark-energy density, while nonconstant expressions remain viable within current observational limits.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.40777",
+   "title": "Simulation-based inference for neutron star pulse profile modeling",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.IM",
+    "astro-ph.SR",
+    "nucl-th"
+   ],
+   "published": "2026-11-30T09:34:41Z",
+   "comment": "Submitted to ApJ",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Mariska Hoogkamer",
+    "Devarshi Choudhury",
+    "Daniela Huppenkothen",
+    "Anna L. Watts",
+    "Sebastien Guillot"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "Truncated sequential neural posterior estimation recovers neutron-star pulse-profile parameters and evidence consistent with MultiNest at 33-242 times lower computational cost.",
+   "topic": "Simulation-Based Inference",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.40745",
+   "title": "Impact of source clustering on weak lensing higher-order statistics",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-11-30T09:16:23Z",
+   "comment": "submitted to A&A",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Seung-gyu Hwang",
+    "Natalia Porqueres",
+    "Andreas Tersenov",
+    "Jean-Luc Starck"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Source clustering can bias weak-lensing higher-order cosmological parameters by up to 3.3σ, with third-order moments most robust and wavelet ℓ1-norm giving highest figure of merit.",
+   "topic": "Simulation-Based Inference",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.40725",
+   "title": "Native Missing-Data Handling for Quasar Photometric Redshifts in Multiwavelength Surveys",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-11-30T09:04:45Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Mostafa Ahmed",
+    "John Y.H. Soo"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Masked neural networks and XGBoost handle missing photometric bands natively for quasar redshifts, degrading more gracefully than imputation baselines even at 30% missing data.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.40690",
+   "title": "Learning physical event representations by incorporating neural fields into autoencoders",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "cs.LG",
+    "physics.data-an"
+   ],
+   "published": "2026-11-30T08:38:44Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "R. Fitagdinov",
+    "I. Kharuk"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "A geometry-conditioned autoencoder with a neural-field decoder learns physical event representations from sparse detector data, enabling anomaly searches, super-resolution and faster simulations for Telescope Array.",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.40657",
+   "title": "Toward a Survey-Agnostic Representation for Strong Gravitational Lensing",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-11-30T08:19:16Z",
+   "comment": "5 pages, 3 figures, Accepted to the 9th annual workshop for Machine Learning $\\&$ the Physical Sciences",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Sreevani Jarugula",
+    "Aleksandra Ciprijanovic"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "A transformer with physical-unit positions and PSF cross-attention deconvolves strong-lens images across five surveys, recovering Einstein radii to 1.3–3.7% RMSE.",
+   "topic": "Gravitational Lensing",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.40499",
+   "title": "A machine learning model to predict proper orbital elements for main-belt asteroid family classification",
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "astro-ph.IM",
+    "cs.LG"
+   ],
+   "published": "2026-11-30T05:42:54Z",
+   "comment": "resubmitted to ApJ",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Yang Shen",
+    "Kavi Dey",
+    "Sam Hadden",
+    "Kathryn Volk",
+    "Daniel Tamayo"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "An XGBoost model predicts main-belt asteroid proper elements from catalogues, achieving 150,000-fold speedup and correctly assigning 95% of held-out asteroids to families.",
+   "topic": "Planetary Science and Small Bodies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.40260",
+   "title": "Short-Term Solar Proton Event Prediction with Energetic Electrons: Comparing Multivariate Interval-Based Ensembles and Neural Transformers",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.IM",
+    "physics.space-ph"
+   ],
+   "published": "2026-11-30T01:45:03Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Aatiya Ali",
+    "Viacheslav Sadykov",
+    "Berkay Aydin",
+    "Benedict Mervyn"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Sliding-window time-series forests and neural Transformers forecast solar proton events from electron and X-ray fluxes, with forests better at 6–12 hour windows.",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.39898",
+   "title": "When Does an E(2)-Steerable CNN Guarantee Invariant Galaxy Classification?",
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "astro-ph.IM",
+    "cs.CV"
+   ],
+   "published": "2026-11-29T17:19:15Z",
+   "comment": "9 pages, 2 figures, 5 tables. Code: https://github.com/aleetreny/steerable-galaxy-invariance",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/aleetreny/steerable-galaxy-invariance"
+   ],
+   "authors": [
+    "Alejandro Treny Ortega"
+   ],
+   "n_authors": 1,
+   "relevant": true,
+   "summary": "E(2)-steerable CNNs can flip galaxy labels under rotations because flattened heads break invariance; compact exact-D4 readouts restore invariance with fewer weights and 89.7–91.8% accuracy.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.38956",
+   "title": "Stable AGN/SFG classification with minimal labels: K-means sampling in the MIGHTEE-COSMOS field",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-11-28T16:23:34Z",
+   "comment": "9 pages, 7 figures and 5 tables. Comments are welcome, and the source code is available upon request",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Vahid Asadi"
+   ],
+   "n_authors": 1,
+   "relevant": true,
+   "summary": "Repeated K-means sampling plus CatBoost classifies radio AGN and star-forming galaxies with only 50 labels, reaching weighted F1 0.91 and preserving population trends.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.38633",
+   "title": "Borrowing Shapes Across Instruments: Synthetic Training Images for Solar Filament Instance Segmentation",
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "astro-ph.SR"
+   ],
+   "published": "2026-11-28T08:19:35Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Ikjoo Oh",
+    "Taegwon Kang",
+    "Seohee Min"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Synthetic training images combining GONG cutouts and CHASE filament shapes for YOLO plus U-Net segmentation raise GONG H-alpha filament panoptic quality to 0.48 from 0.47.",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.38417",
+   "title": "From Trees to Transformers: Semantic Segmentation of Stellar Streams in Cosmological Simulations",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-11-28T01:41:21Z",
+   "comment": "Accepted to MNRAS",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Viraj Ekanayaka",
+    "Foivos Diakogiannis",
+    "Smrithi Gireesh Babu",
+    "Geraint F. Lewis"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Benchmarking XGBoost, voxel and point-cloud segmentation, and a 6D transformer on stellar streams in Auriga-like simulations; transformer gives best precision, point clouds best recall.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.38229",
+   "title": "Spectroscopic heterogeneity and multiscale ribbon fine structure during a solar flare observed by DKIST",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "published": "2026-11-27T19:44:58Z",
+   "comment": "22 pages, 11 figures. Accepted to the Astrophysical Journal",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Cole A. Tamburri",
+    "Maria D. Kazachenko",
+    "Ryan J. French",
+    "Adam F. Kowalski",
+    "Sarah Riley",
+    "Graham S. Kerr"
+   ],
+   "n_authors": 9,
+   "relevant": true,
+   "summary": "Unsupervised clustering of DKIST ViSP spectra identifies four distinct flare-ribbon spectral profiles and links hundred-kilometre ribbon beads to tens-of-kilometre loop fragments.",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.38212",
+   "title": "The joint wavelet $\\ell_1$-norm matches neural compression for tomographic weak-lensing inference",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-11-27T19:36:29Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Andreas Tersenov",
+    "Jean-Luc Starck",
+    "Martin Kilbinger"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "A joint wavelet l1-norm statistic matches a trained neural compressor for tomographic weak-lensing inference on cosmoGRID simulations while requiring no training.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2611.38159",
+   "title": "Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres",
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "astro-ph.IM",
+    "stat.ML"
+   ],
+   "published": "2026-11-27T19:00:05Z",
+   "comment": "10 pages, 2 figures, 1 table. Accepted at the Machine Learning and the Physical Sciences Workshop (ML4PS), NeurIPS 2026",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Nicolas Waehner",
+    "Carolina Cuesta-Lazaro",
+    "Daniel Muthukrishna",
+    "Ana Glidden",
+    "Cecilia Garraffo"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "Neural ratio estimation yields molecular Bayes factors for exoplanet atmospheres in about 5 ms per spectrum, matching nested-sampling posteriors and staying calibrated to ln K of 10.",
+   "topic": "Exoplanets",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "2611.41828",
+   "title": "Gaia in Technicolor. II. Overlooked Post-Common-Envelope Hot Subdwarf Binary Candidates Identified from Their Variability-Encoded CMD Trajectories"
+  },
+  {
+   "id": "2611.40879",
+   "title": "Clustering leakage into estimated survey selection functions: a point-process framework generalising integral constraint"
+  },
+  {
+   "id": "2611.40755",
+   "title": "Field-level zero-lag statistics of the weak-lensing ratio: methodology and systematics in a CSST-like survey"
+  },
+  {
+   "id": "2611.38406",
+   "title": "Reduction of Multiplexer Amplification Noise in Dawn VIR Spectrometer Data"
+  },
+  {
+   "id": "2611.38207",
+   "title": "Direct Photometric Redshift Calibration of Weak Lensing Surveys for the DESI DR2 Analysis"
+  }
+ ],
+ "updated": "2026-12-01T10:45:09+00:00",
+ "model": "deepseek-flash"
+}

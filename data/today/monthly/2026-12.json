@@ -1,0 +1,37 @@
+{
+ "period": "2026-12",
+ "start": "2026-12-01",
+ "end": "2026-12-31",
+ "final": false,
+ "count": 18,
+ "topics": {
+  "Galaxies": 5,
+  "Solar Physics and Heliophysics": 3,
+  "Cosmology and Large-Scale Structure": 2,
+  "Simulation-Based Inference": 2,
+  "Gravitational Waves": 1,
+  "Time-Domain Astronomy and Transients": 1,
+  "High-Energy Astrophysics and Astroparticle Physics": 1,
+  "Gravitational Lensing": 1,
+  "Planetary Science and Small Bodies": 1,
+  "Exoplanets": 1
+ },
+ "overview": "December's papers centre on robust inference under real survey conditions: truncated sequential neural posterior estimation for neutron-star pulse profiles, neural ratio estimation for exoplanet atmospheric model comparison, and survey-agnostic transformers for strong lensing across five surveys. Missing photometric bands are handled natively by masked networks and XGBoost for quasar redshifts, while a training-free wavelet l1-norm matches neural compression for tomographic weak-lensing inference. Other work applies classifiers and segmentation to CCSN gravitational waves, GAMA cosmic chronometers, DKIST flare ribbons, Telescope Array events and Auriga-like stellar streams.",
+ "themes": [
+  "Simulation-based inference and amortized model comparison",
+  "Missing-data and survey-agnostic representations",
+  "Weak-lensing higher-order statistics",
+  "Solar and stellar image segmentation",
+  "Low-label classification and anomaly detection"
+ ],
+ "highlights": [
+  "2611.40777",
+  "2611.38159",
+  "2611.40657",
+  "2611.38212",
+  "2611.38417",
+  "2611.40725"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-01T10:46:54+00:00"
+}
