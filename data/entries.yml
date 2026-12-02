@@ -2263,6 +2263,7 @@ sections:
     links:
       Paper: https://arxiv.org/abs/2611.36907
       Code: https://github.com/brenjohn/DMSR-WGAN/tree/SR-trees
+      Data: https://zenodo.org/records/23293392
     desc: A WGAN super-resolves a low-resolution N-body volume whose merger trees, run through the MERAXES semi-analytic model, reproduce high-resolution halo abundances and Pop III and Pop II stellar mass functions at cosmic dawn.
   - title: 'SuperSCRIPT: Reconstructing super-Nyquist ionization structure from coarse reionization lightcones with latent diffusion'
     venue: arXiv 2026
