@@ -1154,6 +1154,16 @@ sections:
       desc: DINOv2 light-curve embeddings, isolation forests and multimodal LLM agents that vet anomaly candidates.
   - title: Physical Properties and Photometric Redshifts
     entries:
+    - title: Native Missing-Data Handling for Quasar Photometric Redshifts in Multiwavelength Surveys
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2611.40725
+      desc: Masked neural networks and XGBoost trained on raw SDSS, GALEX, WISE and Pan-STARRS photometry estimate quasar photometric redshifts with up to 30% injected missing data and outperform median, KNN and flux-interpolation imputation.
+    - title: Direct Photometric Redshift Calibration of Weak Lensing Surveys for the DESI DR2 Analysis
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2611.38207
+      desc: Neural-network importance weights trained with DESI and zCOSMOS spectroscopic redshifts calibrate the redshift distributions of DECADE, DES Y3, HSC Y3 and KiDS-Legacy with statistical mean-redshift uncertainties of about 0.01.
     - title: 'DEmP2026: calibrated photometric-redshift, stellar-mass and star-formation-rate distributions from a generative network, applied to the Hyper Suprime-Cam Public Data Release 3'
       venue: arXiv 2026
       links:
@@ -1344,6 +1354,12 @@ sections:
       desc: Semi-supervised network that combines contrastive, color and redshift losses on CANDELS images.
 - title: Gravitational Lensing
   entries:
+  - title: Toward a Survey-Agnostic Representation for Strong Gravitational Lensing
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.40657
+      Code: https://github.com/jsv1206/survey-invariant-lensnn
+    desc: A transformer with positions in arcseconds and PSF cross-attention deconvolves simulated strong lenses from five surveys spanning a 5.3× range of pixel scale and recovers Einstein radii with 1.3–3.7% RMSE.
   - name: Lens-Orchestra
     title: 'Toward Automated Strong-Lens Modeling with Agentic Workflows: An Application to Euclid Q1 Lenses'
     venue: arXiv 2026
@@ -1696,6 +1712,12 @@ sections:
     desc: Image-to-image Schrödinger bridge translates DESI Legacy Survey images of Bright Galaxy Survey targets into Euclid VIS-like images, recovering structure down to 0.37 arcsec and reducing the bias of structural measurements such as the Petrosian radius.
 - title: Stars and Stellar Spectroscopy
   entries:
+  - title: 'From Trees to Transformers: Semantic Segmentation of Stellar Streams in Cosmological Simulations'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.38417
+      Code: https://github.com/Viraj-E/ML-stellar-stream-classification
+    desc: XGBoost, voxel CNN, point-cloud and 6D-LitePT transformer models trained on synthetic 6D phase-space data segment stellar streams in six Auriga haloes, where the transformer reaches the highest mean precision (0.617) and MCC (0.326).
   - title: Heartbeat binary catalog identified via convolutional neural networks
     venue: arXiv 2026
     links:
@@ -2046,6 +2068,11 @@ sections:
     desc: Compares Conv1D-BiLSTM and Swin Transformer classifiers with fine-tuned LLM, multimodal LLM and audio LLM models on Kepler and K2 variable-star light curves; the Swin Transformer reaches 99% accuracy and the LLM-based models about 90%.
 - title: Exoplanets
   entries:
+  - title: 'Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.38159
+    desc: A Savage-Dickey density ratio built on neural ratio estimation returns molecule posteriors and Bayes factors in about 5 ms per spectrum, recovering ln K with an RMSE of 0.99 nats in a 21-parameter retrieval against nested-sampling runs of 2.5–11 hours.
   - title: 'NASA''s Pandora SmallSat Mission: Gaussian Processes for Simulated Stellar Heterogeneity Corrections under Imperfect Stellar Models'
     venue: arXiv 2026
     links:
@@ -2242,6 +2269,26 @@ sections:
     desc: Transformer world model trained on 16,499 Kepler light curves predicts stellar flux, with matched filtering on residuals reaching AUC 0.938 on DR25 and recovering 47 TESS planets zero-shot.
 - title: Cosmology and Large-Scale Structure
   entries:
+  - title: New Methods of Cosmic Chronometer Identification Using Anomaly Detection
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.41847
+    desc: Convolutional-autoencoder reconstruction losses on SDSS u-band images, combined with colours in a K-means classifier, flag GAMA cosmic chronometer candidates at 0.03<z<0.34 with accuracy 0.819 and recall 0.824.
+  - title: Is Dark Energy Dynamical? A Symbolic Regression Analysis
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.41500
+    desc: Exhaustive symbolic regression over 361,432 candidate expressions for the dark-energy density, fitted to Pantheon+, DESI DR2 BAO and CMB data and ranked by minimum description length, prefers a constant density.
+  - title: Impact of source clustering on weak lensing higher-order statistics
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.40745
+    desc: Neural posterior estimation on Gower Street convergence maps shows that neglecting source clustering biases cosmological parameters by up to 3.3σ when using third-order moments, wavelet peak counts or the wavelet ℓ1-norm.
+  - title: The joint wavelet ℓ1-norm matches neural compression for tomographic weak-lensing inference
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.38212
+    desc: A fixed wavelet ℓ1-norm statistic computed jointly across pairs of redshift bins matches a trained CNN compressor in simulation-based inference on cosmoGRID convergence maps, with a figure of merit of 3371±96 against 3326±30.
   - title: A Simple Analytic Distribution Function for Cosmological Dark Matter Haloes from Symbolic Regression
     venue: arXiv 2026
     links:
@@ -2800,6 +2847,17 @@ sections:
     desc: Unified interface over sbi, pydelfi and lampe with validation and calibration tools.
 - title: High-Energy Astrophysics and Astroparticle Physics
   entries:
+  - title: Simulation-based inference for neutron star pulse profile modeling
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.40777
+    desc: Truncated sequential neural posterior estimation recovers neutron star parameters from synthetic NICER pulse profiles consistently with MultiNest while needing 32.7–241.8 times fewer forward-model calls.
+  - title: Learning physical event representations by incorporating neural fields into autoencoders
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.40690
+      Code: https://github.com/fitagdinov/geometry-conditioned-autoencoders
+    desc: A geometry-conditioned autoencoder with a neural-field decoder predicts Telescope Array surface-detector responses more accurately than analytical reconstruction and, as an unsupervised anomaly score, keeps 79.3% of photon showers while rejecting 85.5% of protons.
   - title: Learning the cosmic-ray background of Imaging Atmospheric Cherenkov Telescopes with normalizing flows for simulation-based inference
     venue: arXiv 2026
     links:
@@ -2933,6 +2991,12 @@ sections:
     desc: Predicts hits on virtual optical modules between real ones to super-resolve neutrino telescope events, improving muon angular reconstruction.
 - title: Gravitational Waves
   entries:
+  - title: A Machine Learning Assist for Core-Collapse Supernovae Gravitational Wave Detection
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.41895
+      Code: https://github.com/AndyC80297/CCSNet
+    desc: CCSNet, trained on injections from 31 three-dimensional core-collapse simulations, separates supernova signals from detector glitches and keeps about 92% of its SNR sensitivity when glitches overlap the signal.
   - title: Joint Flow-Matching Posteriors for Overlapping LISA Galactic Binaries
     venue: arXiv 2026
     links:
@@ -3086,6 +3150,16 @@ sections:
     desc: Extends DINGO to lensed signals, reducing parameter estimation and lensing Bayes factor computation from weeks to seconds while matching Bilby.
 - title: Solar Physics and Heliophysics
   entries:
+  - title: 'Short-Term Solar Proton Event Prediction with Energetic Electrons: Comparing Multivariate Interval-Based Ensembles and Neural Transformers'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.40260
+    desc: A sliding-window multivariate time series forest and a transformer forecast S1-level solar proton events from ACE, SOHO and GOES electron fluxes over 1997–2020, with median true skill statistics of 0.702–0.897 and 0.586–0.873.
+  - title: Spectroscopic heterogeneity and multiscale ribbon fine structure during a solar flare observed by DKIST
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.38229
+    desc: k-means clustering of DKIST/ViSP Ca II H and Hβ profiles of a C4.7 flare identifies four spectral types and links 300–470 km ribbon beads to 40–60 km loop-like fragments with red-wing downflow signatures.
   - title: Disentangling Kinematic, Magnetic, and Solar Wind Contributions to CME Arrival Time Prediction Using a Large MHD Simulation Grid
     venue: arXiv 2026
     links:
@@ -3194,6 +3268,11 @@ sections:
     desc: Attention model on 13 co-aligned SDO AIA and HMI channels that forecasts daily 6.5 nm EVE irradiance over three days for 33 significant flares.
 - title: Radio Astronomy
   entries:
+  - title: 'Stable AGN/SFG classification with minimal labels: K-means sampling in the MIGHTEE-COSMOS field'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.38956
+    desc: Repeated K-means selection of 50 representative MIGHTEE-COSMOS radio sources trains a CatBoost classifier that separates AGN from star-forming galaxies with a weighted F1 of 0.911 on 1284 held-out sources, within 4% of a fully supervised model.
   - title: Distance-based classification of samples of unequal sensitivity can recover the signal-to-noise ratio instead of the physics
     venue: arXiv 2026
     links:
@@ -3318,6 +3397,13 @@ sections:
     desc: Fine-tunes multimodal LLMs on diagnostic plots, text and numerical features to classify pulsar candidates, outperforming earlier machine learning classifiers after a few training epochs.
 - title: Planetary Science and Small Bodies
   entries:
+  - title: A machine learning model to predict proper orbital elements for main-belt asteroid family classification
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2611.40499
+      Code: https://github.com/YangShen31/proper_elements_prediction
+      Model: https://doi.org/10.5281/zenodo.20693707
+    desc: An XGBoost model trained on 1.25 million numerically derived proper elements predicts proper eccentricity and inclination over 150,000 times faster than N-body integration and assigns 95% of held-out asteroids to the correct family or to none.
   - title: Improving On-board Shape Models Using Sun Sensors and Implicit Representations
     venue: SPAICE 2026
     links:
