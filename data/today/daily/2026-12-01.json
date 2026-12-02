@@ -99,6 +99,32 @@
    "model": "deepseek-flash"
   },
   {
+   "id": "2612.00087",
+   "title": "LensFusion: Joint Pixelated Reconstruction of Strong Lens Mass, Light and Sources with Diffusion Priors",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "published": "2026-11-30T14:58:39Z",
+   "comment": "42 pages, 24 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Brian C. K. Wan",
+    "Tsang Keung Chan",
+    "Samuel C. Lange",
+    "Otto A. Hannuksela"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "LensFusion combines guided diffusion with learned source and mass–light priors to jointly reconstruct strong-lens mass, light, and source pixels for mocks and 37 SLACS lenses.",
+   "topic": "Gravitational Lensing",
+   "model": "deepseek-flash"
+  },
+  {
    "id": "2611.40777",
    "title": "Simulation-based inference for neutron star pulse profile modeling",
    "primary": "astro-ph.HE",
@@ -440,6 +466,33 @@
    "summary": "Neural ratio estimation yields molecular Bayes factors for exoplanet atmospheres in about 5 ms per spectrum, matching nested-sampling posteriors and staying calibrated to ln K of 10.",
    "topic": "Exoplanets",
    "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.00007",
+   "title": "Evaluating Mars 2.0 Across Past and Present Climates: Interpolation, Extrapolation, and Reanalysis",
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "astro-ph.EP",
+    "astro-ph.IM",
+    "physics.ao-ph"
+   ],
+   "published": "2026-10-14T16:57:33Z",
+   "comment": "Accepted at NeurIPS 2026 Workshop on Sim2Science: ML with Imperfect Scientific Models. 2 figures, 1 table",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Kartik Karpenko",
+    "Karthik Kashinath",
+    "Thorsten Kurth",
+    "James W. Head III"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Mars 2.0, a HEALPix U-Net climate emulator, generalizes across obliquity regimes and, after fine-tuning on OpenMARS, reproduces present-day surface-temperature cycles accurately.",
+   "topic": "Planetary Science and Small Bodies",
+   "model": "deepseek-flash"
   }
  ],
  "excluded": [
@@ -464,6 +517,6 @@
    "title": "Direct Photometric Redshift Calibration of Weak Lensing Surveys for the DESI DR2 Analysis"
   }
  ],
- "updated": "2026-12-01T10:45:09+00:00",
+ "updated": "2026-12-02T13:59:29+00:00",
  "model": "deepseek-flash"
 }

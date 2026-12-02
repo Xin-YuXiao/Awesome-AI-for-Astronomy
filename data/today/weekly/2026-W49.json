@@ -3,37 +3,38 @@
  "start": "2026-11-30",
  "end": "2026-12-06",
  "final": false,
- "count": 29,
+ "count": 35,
  "topics": {
-  "Galaxies": 6,
-  "Cosmology and Large-Scale Structure": 6,
+  "Galaxies": 7,
+  "Cosmology and Large-Scale Structure": 7,
   "Solar Physics and Heliophysics": 5,
+  "Time-Domain Astronomy and Transients": 3,
   "Simulation-Based Inference": 3,
-  "Time-Domain Astronomy and Transients": 2,
+  "Gravitational Lensing": 2,
+  "Planetary Science and Small Bodies": 2,
   "Stars and Stellar Spectroscopy": 1,
   "Foundation Models and Representation Learning": 1,
   "Gravitational Waves": 1,
   "High-Energy Astrophysics and Astroparticle Physics": 1,
-  "Gravitational Lensing": 1,
-  "Planetary Science and Small Bodies": 1,
-  "Exoplanets": 1
+  "Exoplanets": 1,
+  "Benchmarks": 1
  },
- "overview": "Fast surrogates and emulators dominate: flow-matching AGN-jet models, transformer 21-cm lightcone emulators, latent-diffusion reionization super-resolution, and MHD-trained CME predictors. Simulation-based inference uses normalizing flows and neural posterior/ratio estimation for IACT backgrounds, neutron-star pulse profiles and exoplanet atmospheres. Solar and stellar work applies CNNs/transformers to DKIST, GONG and TESS data; lensing and photo-z papers target survey-agnostic representations and missing photometric bands.",
+ "overview": "The period is dominated by simulation emulators and surrogate models: flow-matching U-Nets for AGN jets, transformer and diffusion models for 21-cm and reionization lightcones, and neural emulators for Lyman-alpha absorbers and photometric-redshift calibration. Simulation-based inference appears in Cherenkov background modelling, neutron-star pulse profiles and exoplanet atmospheres, alongside benchmarks for spherical CMB networks, stellar-stream segmentation and transient classification.",
  "themes": [
-  "Surrogate models and emulators for cosmological and solar simulations",
-  "Simulation-based inference with normalizing flows and neural posterior/ratio estimation",
-  "Solar and heliospheric forecasting and segmentation",
-  "Survey-agnostic and missing-data-robust representations",
-  "Weak-lensing statistics and learned cosmological inference"
+  "Cosmological simulation emulators",
+  "Simulation-based inference",
+  "Solar and heliospheric forecasting",
+  "Strong-lensing reconstruction",
+  "Transient and survey classification benchmarks"
  ],
  "highlights": [
+  "2611.37734",
   "2611.36654",
-  "2611.40777",
   "2611.38159",
-  "2611.40657",
-  "2611.40725",
-  "2611.36663"
+  "2612.01044",
+  "2611.38417",
+  "2612.01157"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-01T10:46:42+00:00"
+ "updated": "2026-12-02T13:59:29+00:00"
 }

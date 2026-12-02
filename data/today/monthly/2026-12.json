@@ -3,35 +3,36 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 18,
+ "count": 24,
  "topics": {
-  "Galaxies": 5,
+  "Galaxies": 6,
+  "Cosmology and Large-Scale Structure": 3,
   "Solar Physics and Heliophysics": 3,
-  "Cosmology and Large-Scale Structure": 2,
+  "Time-Domain Astronomy and Transients": 2,
+  "Gravitational Lensing": 2,
   "Simulation-Based Inference": 2,
+  "Planetary Science and Small Bodies": 2,
   "Gravitational Waves": 1,
-  "Time-Domain Astronomy and Transients": 1,
   "High-Energy Astrophysics and Astroparticle Physics": 1,
-  "Gravitational Lensing": 1,
-  "Planetary Science and Small Bodies": 1,
-  "Exoplanets": 1
+  "Exoplanets": 1,
+  "Benchmarks": 1
  },
- "overview": "December's papers centre on robust inference under real survey conditions: truncated sequential neural posterior estimation for neutron-star pulse profiles, neural ratio estimation for exoplanet atmospheric model comparison, and survey-agnostic transformers for strong lensing across five surveys. Missing photometric bands are handled natively by masked networks and XGBoost for quasar redshifts, while a training-free wavelet l1-norm matches neural compression for tomographic weak-lensing inference. Other work applies classifiers and segmentation to CCSN gravitational waves, GAMA cosmic chronometers, DKIST flare ribbons, Telescope Array events and Auriga-like stellar streams.",
+ "overview": "December's papers center on simulation-based inference and emulation for expensive forward models, with neural posterior estimation for neutron-star pulse profiles and exoplanet atmospheres and a normalizing-flow emulator for photometric-redshift calibration. Strong lensing work introduces diffusion-prior joint reconstruction and a survey-agnostic transformer representation. Survey classification papers cover DESI transients, MIGHTEE radio AGN, galaxy morphology, and main-belt asteroids, while solar and heliospheric studies apply transformers, forests, and synthetic-image segmentation. Benchmarks target spherical neural networks for CMB non-Gaussianity and stellar-stream segmentation.",
  "themes": [
-  "Simulation-based inference and amortized model comparison",
-  "Missing-data and survey-agnostic representations",
-  "Weak-lensing higher-order statistics",
-  "Solar and stellar image segmentation",
-  "Low-label classification and anomaly detection"
+  "Simulation-based inference and emulation",
+  "Strong-lensing reconstruction",
+  "Survey classification and anomaly detection",
+  "Solar and heliospheric forecasting",
+  "Benchmarks for spherical and point-cloud networks"
  ],
  "highlights": [
+  "2612.01044",
   "2611.40777",
-  "2611.38159",
-  "2611.40657",
-  "2611.38212",
+  "2612.00497",
+  "2612.01157",
   "2611.38417",
-  "2611.40725"
+  "2611.38159"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-01T10:46:54+00:00"
+ "updated": "2026-12-02T13:59:36+00:00"
 }

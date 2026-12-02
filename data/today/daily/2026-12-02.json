@@ -1,0 +1,118 @@
+{
+ "date": "2026-12-02",
+ "papers": [
+  {
+   "id": "2612.01157",
+   "title": "Benchmarking spherical neural networks for CMB non-Gaussianity",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-01T07:16:40Z",
+   "comment": "33 pages, 6 figures, 15 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Suro Kim",
+    "Jinn-Ouk Gong",
+    "Sungwook E. Hong",
+    "Chunglee Kim"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Spherical neural networks are benchmarked against the KSW bispectrum estimator on simulated CMB maps, with best networks improving high-f_NL error but not Gaussian-limit sensitivity.",
+   "topic": "Benchmarks",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.01044",
+   "title": "The DESI Transients Survey. II: Convolutional Neural Networks and Transformers for the Automated Classification of Transients (CoNNTACT)",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-01T05:56:31Z",
+   "comment": "33 pages, 17 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Emma E. Yu",
+    "Xander J. Hall",
+    "Antonella Palmese",
+    "Ariel Amsellem",
+    "Segev BenZvi",
+    "Jessica Nicole Aguilar"
+   ],
+   "n_authors": 88,
+   "relevant": true,
+   "summary": "A CNN and a tokenized transformer classify DESI transient spectra, with the transformer reaching 80% weighted recall and yielding ~580 confirmed transients across five years.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.00497",
+   "title": "Gandalf - Emulating the Galaxy Survey Transfer Function for Photometric Redshift Calibration",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-11-30T22:51:28Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Patrick Gebhardt",
+    "Justin Myles",
+    "Daniel Gruen",
+    "Spencer Everett",
+    "Luca Tortorelli",
+    "Silvan Fischbacher"
+   ],
+   "n_authors": 41,
+   "relevant": true,
+   "summary": "Gandalf emulates Balrog synthetic source injection with a classifier and conditional normalizing flow, reproducing DES Year 3 tomographic mean redshifts for photometric-redshift calibration.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.00145",
+   "title": "A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "cs.LG"
+   ],
+   "published": "2026-11-30T19:00:21Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "David Harvey",
+    "Ismail Nejjar",
+    "Ethan Tregidga",
+    "Felix Vecchi",
+    "Matthieu Schaller",
+    "Joop Schaye"
+   ],
+   "n_authors": 7,
+   "relevant": true,
+   "summary": "A CNN classifies weak-lensing shear maps from independent simulations and JWST data, finding cluster A2744 inconsistent with CDM at 1.7σ and preferring self-interacting dark matter.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "2612.01499",
+   "title": "OrbitSift: Linking, Vetting and Archival Extension of Outer Solar System Orbits from Single-Night Catalogue Detections"
+  }
+ ],
+ "updated": "2026-12-02T13:59:29+00:00",
+ "model": "deepseek-flash"
+}
