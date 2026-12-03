@@ -3,38 +3,39 @@
  "start": "2026-11-30",
  "end": "2026-12-06",
  "final": false,
- "count": 35,
+ "count": 45,
  "topics": {
-  "Galaxies": 7,
+  "Galaxies": 9,
   "Cosmology and Large-Scale Structure": 7,
+  "Time-Domain Astronomy and Transients": 5,
   "Solar Physics and Heliophysics": 5,
-  "Time-Domain Astronomy and Transients": 3,
-  "Simulation-Based Inference": 3,
+  "Simulation-Based Inference": 4,
+  "Gravitational Waves": 3,
+  "Planetary Science and Small Bodies": 3,
+  "Foundation Models and Representation Learning": 2,
   "Gravitational Lensing": 2,
-  "Planetary Science and Small Bodies": 2,
   "Stars and Stellar Spectroscopy": 1,
-  "Foundation Models and Representation Learning": 1,
-  "Gravitational Waves": 1,
   "High-Energy Astrophysics and Astroparticle Physics": 1,
   "Exoplanets": 1,
-  "Benchmarks": 1
+  "Benchmarks": 1,
+  "Agents and Retrieval Systems": 1
  },
- "overview": "The period is dominated by simulation emulators and surrogate models: flow-matching U-Nets for AGN jets, transformer and diffusion models for 21-cm and reionization lightcones, and neural emulators for Lyman-alpha absorbers and photometric-redshift calibration. Simulation-based inference appears in Cherenkov background modelling, neutron-star pulse profiles and exoplanet atmospheres, alongside benchmarks for spherical CMB networks, stellar-stream segmentation and transient classification.",
+ "overview": "Emulators and generative surrogates (flow matching, diffusion, normalizing flows) target cosmology, reionization, CMEs and AGN feedback. Neural classifiers and representations handle Gaia DR4 variables, DESI transients and TESS binaries, while simulation-based inference addresses gravitational waves, 21-cm and exoplanet atmospheres. Robustness studies cover survey-agnostic lensing, missing photometry and steerable-CNN invariance.",
  "themes": [
-  "Cosmological simulation emulators",
-  "Simulation-based inference",
-  "Solar and heliospheric forecasting",
-  "Strong-lensing reconstruction",
-  "Transient and survey classification benchmarks"
+  "Generative emulators for cosmology, reionization and solar/AGN simulations",
+  "Survey-scale classification and representation learning (Gaia DR4, DESI, TESS)",
+  "Simulation-based inference for gravitational waves, 21-cm and exoplanet atmospheres",
+  "Robustness, benchmarks and missing-data handling",
+  "Diffusion and super-resolution for astrophysical fields"
  ],
  "highlights": [
-  "2611.37734",
-  "2611.36654",
-  "2611.38159",
+  "2611.36689",
+  "2612.00497",
+  "2611.38212",
   "2612.01044",
-  "2611.38417",
-  "2612.01157"
+  "2612.02893",
+  "2611.40777"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-02T13:59:29+00:00"
+ "updated": "2026-12-03T11:22:18+00:00"
 }

@@ -1,0 +1,286 @@
+{
+ "date": "2026-12-03",
+ "papers": [
+  {
+   "id": "2612.04193",
+   "title": "Gravitational-wave reconstruction of quark-matter equation of state",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-02T17:20:06Z",
+   "comment": "11 pages, 13 figures, comments welcome",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Anirudh S. Nemmani",
+    "J. Leszek Zdunik",
+    "Michał Bejger"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Symbolic regression maps gravitational-wave inspiral observables to quark-star equation-of-state parameters, and Bayesian inference shows LIGO-Virgo-KAGRA O5 and Einstein Telescope-Cosmic Explorer can constrain quark matter.",
+   "topic": "Gravitational Waves",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.03968",
+   "title": "Agentic program search for primordial black hole models in single-field inflation",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "cs.AI",
+    "cs.NE",
+    "gr-qc",
+    "hep-th"
+   ],
+   "published": "2026-12-02T15:03:48Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Ze-Yu Peng",
+    "Qing-Yu Lan",
+    "Zhan-He Wang",
+    "Gen Ye",
+    "Jun Zhang",
+    "Yun-Song Piao"
+   ],
+   "n_authors": 6,
+   "relevant": true,
+   "summary": "LLM-agent evolutionary program search with a numerical solver finds dozens of single-field inflation potentials producing asteroid-mass primordial black hole dark matter consistent with CMB constraints.",
+   "topic": "Agents and Retrieval Systems",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.03684",
+   "title": "Morphological classification of eclipsing binaries from the GAIA survey using a computer vision method",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-02T11:54:45Z",
+   "comment": "accepted for publication to Astronomy&Astrophisics",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Stefan Parimucha",
+    "Maxim Gabdeev",
+    "Martin. Vanko",
+    "Yana Markus",
+    "Olga Vozyakova"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "A fine-tuned ResNet-18 classifies Gaia DR3 eclipsing binaries as detached or overcontact and detects starspots, reaching 95.6% synthetic accuracy and classifying 2.18 million systems.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.03631",
+   "title": "Flow Matching-Based Surrogate Model for Solar-Perturbed Lunar Flyby Tours",
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "astro-ph.IM",
+    "math.OC"
+   ],
+   "published": "2026-12-02T11:17:39Z",
+   "comment": "Submitted to the Journal of Guidance, Control, and Dynamics. Project page: https://hiro-0110.github.io/lunar-flyby-surrogate/",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Hirotaka Okada",
+    "Naoya Ozaki",
+    "Yosuke Kawabata",
+    "Satoshi Ikari",
+    "Ryu Funase"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "Conditional flow matching generates lunar flyby legs under solar perturbation; beam search chains them into tours faster and better than retrieval on three mission benchmarks.",
+   "topic": "Planetary Science and Small Bodies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.03624",
+   "title": "Gaia Data Release 4: A neural network's view on organising 100 million variable sources using photometry and spectroscopy",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.GA",
+    "astro-ph.SR",
+    "cs.LG"
+   ],
+   "published": "2026-12-02T11:09:43Z",
+   "comment": "Submitted to A&A, revised version after referee report. 22 pages (13 main text, 9 appendix), 17 figures, 4 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "P. Huijse",
+    "J. De Ridder",
+    "C. Aerts",
+    "L. Rimoldini",
+    "B. Holl",
+    "N. Chornay"
+   ],
+   "n_authors": 16,
+   "relevant": true,
+   "summary": "Unsupervised neural networks compress Gaia DR4 photometry and spectra into 18 latent coordinates for 101.8 million variables, separating variability classes and recovering gamma Doradus pulsators.",
+   "topic": "Foundation Models and Representation Learning",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.03520",
+   "title": "Train Once, Refit Many: Free-Spectrum Normalizing Flows for Rapid Multi-Model Inference of Stochastic Gravitational-Wave Backgrounds with Pulsar Timing Arrays",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "published": "2026-12-02T09:49:29Z",
+   "comment": "18 pages, 9 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Junrong Lai",
+    "Changhong Li"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "A single 30-bin normalizing-flow free-spectrum model infers PTA stochastic gravitational-wave background parameters and is refit to multiple spectra without retraining.",
+   "topic": "Gravitational Waves",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.03222",
+   "title": "Effective-model approach to exotic heating with the 21-cm power spectrum",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "hep-ph"
+   ],
+   "published": "2026-12-02T06:02:11Z",
+   "comment": "25 pages, 14 figures, 2 tables. Submitted to MNRAS",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Daniela Montes-Doria",
+    "Yuxiang Qin",
+    "Laura Lopez-Honorez",
+    "Gaétan Facchinetti"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Simulation-based inference with DarkHistory and exo21cmFAST separates exotic 21-cm heating reconstruction from particle physics, recovering heating amplitude better than redshift evolution in mock SKA-Low data.",
+   "topic": "Simulation-Based Inference",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.03013",
+   "title": "A CNN-based Morphological Examination of Two Galaxy Mergers & their Observability Timescales in the High-Temporal-Resolution TNG50 Subboxes",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-02T02:32:27Z",
+   "comment": "22 pages, 9 figures, submitted to ApJ",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Austin D. Fraley",
+    "Laura Blecha",
+    "Aimee L. Schechter",
+    "Xuejian Shen",
+    "Julia M. Comerford"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "A pre-trained CNN classifies mock HST/CANDELS images from TNG50 to measure ~900 Myr merger observability timescales for two galaxy mergers.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.02893",
+   "title": "Gaia Data Release 4: Supervised Classification of Variable Sources",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-01T23:30:24Z",
+   "comment": "22 pages, 18 figures, submitted to Astronomy & Astrophysics",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "N. Chornay",
+    "B. Holl",
+    "L. Rimoldini",
+    "P. Gavras",
+    "P. Huijse",
+    "J. Merc"
+   ],
+   "n_authors": 15,
+   "relevant": true,
+   "summary": "Machine-learning classifiers trained on Gaia photometric time-series, spectrophotometry and astrometry assign variability classes to 278 million candidate variable sources.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.02576",
+   "title": "The DREAMS Mass-Varied Suite: Reconstructing Full-Box Scaling Relations Using only Zoom-in Simulations",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-01T19:00:03Z",
+   "comment": "7 Figures, 16 pages + 3 Appendices. To be submitted to ApJ. Comments Welcome",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Alex M. Garcia",
+    "Paul Torrey",
+    "Jonah C. Rose",
+    "Mariangela Lisanti",
+    "Ethan Fahimi",
+    "Jonathan Kho"
+   ],
+   "n_authors": 29,
+   "relevant": true,
+   "summary": "A normalizing-flow emulator trained on 1,580 zoom-in DREAMS simulations reconstructs TNG50 galaxy scaling relations and explores varied feedback scenarios.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "2612.04025",
+   "title": "Gaia Data Release 4: From the Magellanic Clouds to M31 and M33"
+  },
+  {
+   "id": "2612.02681",
+   "title": "Gaia Data Release 4: The second Gaia catalogue of variable active galactic nuclei"
+  },
+  {
+   "id": "2612.02659",
+   "title": "Gaia Data Release 4: Time delays in lensed quasars"
+  }
+ ],
+ "updated": "2026-12-03T11:22:10+00:00",
+ "model": "deepseek-flash"
+}

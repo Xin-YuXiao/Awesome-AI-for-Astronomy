@@ -3,36 +3,38 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 24,
+ "count": 34,
  "topics": {
-  "Galaxies": 6,
+  "Galaxies": 8,
+  "Time-Domain Astronomy and Transients": 4,
+  "Gravitational Waves": 3,
   "Cosmology and Large-Scale Structure": 3,
+  "Simulation-Based Inference": 3,
+  "Planetary Science and Small Bodies": 3,
   "Solar Physics and Heliophysics": 3,
-  "Time-Domain Astronomy and Transients": 2,
   "Gravitational Lensing": 2,
-  "Simulation-Based Inference": 2,
-  "Planetary Science and Small Bodies": 2,
-  "Gravitational Waves": 1,
   "High-Energy Astrophysics and Astroparticle Physics": 1,
   "Exoplanets": 1,
-  "Benchmarks": 1
+  "Benchmarks": 1,
+  "Agents and Retrieval Systems": 1,
+  "Foundation Models and Representation Learning": 1
  },
- "overview": "December's papers center on simulation-based inference and emulation for expensive forward models, with neural posterior estimation for neutron-star pulse profiles and exoplanet atmospheres and a normalizing-flow emulator for photometric-redshift calibration. Strong lensing work introduces diffusion-prior joint reconstruction and a survey-agnostic transformer representation. Survey classification papers cover DESI transients, MIGHTEE radio AGN, galaxy morphology, and main-belt asteroids, while solar and heliospheric studies apply transformers, forests, and synthetic-image segmentation. Benchmarks target spherical neural networks for CMB non-Gaussianity and stellar-stream segmentation.",
+ "overview": "December 2026 work centers on Gaia DR4, with unsupervised and supervised neural networks classifying and embedding hundreds of millions of variable sources. Strong lensing uses diffusion priors and survey-agnostic transformers, while DESI transient spectra are classified with CNNs and tokenized transformers. Simulation-based inference, normalizing flows and emulators accelerate gravitational-wave, pulsar, 21-cm, CMB and galaxy-formation inference; several papers address missing photometry and symmetry invariance.",
  "themes": [
-  "Simulation-based inference and emulation",
-  "Strong-lensing reconstruction",
-  "Survey classification and anomaly detection",
-  "Solar and heliospheric forecasting",
-  "Benchmarks for spherical and point-cloud networks"
+  "Gaia DR4 variability classification and latent representations",
+  "Strong-lensing reconstruction and survey-agnostic representations",
+  "Simulation-based inference and flow/emulator surrogates",
+  "Transient classification and anomaly detection",
+  "Missing-data and symmetry-invariant architectures"
  ],
  "highlights": [
+  "2612.03624",
+  "2612.02893",
   "2612.01044",
+  "2611.40657",
   "2611.40777",
-  "2612.00497",
-  "2612.01157",
-  "2611.38417",
-  "2611.38159"
+  "2612.00087"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-02T13:59:36+00:00"
+ "updated": "2026-12-03T11:22:27+00:00"
 }
