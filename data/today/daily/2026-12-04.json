@@ -1,0 +1,168 @@
+{
+ "date": "2026-12-04",
+ "papers": [
+  {
+   "id": "2612.05842",
+   "title": "Gaia Data Release 4: General variability detection",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-03T14:49:34Z",
+   "comment": "Part of Gaia DR4 release papers. Accepted by A&A",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Panagiotis Gavras",
+    "Lorenzo Rimoldini",
+    "Nicholas Chornay",
+    "Berry Holl",
+    "Krzysztof Nienartowicz",
+    "Grégory Jevardat de Fombelle"
+   ],
+   "n_authors": 14,
+   "relevant": true,
+   "summary": "Gaia DR4 general variability detection uses two machine-learning classifiers on variability metrics to assign probabilities to about 2 billion sources.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.05383",
+   "title": "Development of a Catalog and Statistical Analysis of the Parameters of Decaying Kink Oscillations in Near-Limb Solar Coronal Loops for 2020-2024 Using ResNet-18",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-03T10:01:15Z",
+   "comment": "24 pages, 7 figures, 2 tables. Accepted for publication in Astronomy Reports",
+   "journal_ref": "Astronomy Reports, 2026, Vol. 70, No. 11",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "A.B. Nechaeva",
+    "I.V. Zimovets",
+    "I.N. Sharykin"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "ResNet-18 detects decaying kink oscillations in SDO/AIA near-limb coronal loops, producing a 2020–2024 catalog of 335 events for statistical analysis.",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.05281",
+   "title": "Gaia Data Release 4: MACCHININOS: MAchine-learning Cascade Classification via HIerarchical Nested INference On variable Stars",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.IM",
+    "cs.AI"
+   ],
+   "published": "2026-12-03T09:01:29Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Lorenzo Monti",
+    "Alessia Garofalo",
+    "Gisella Clementini",
+    "Tatiana Murvaveva",
+    "Roberto Molinaro"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "MACCHININOS chains autoencoder, random forest, TabPFN and XGBoost to validate Gaia DR4 RR Lyrae candidates, reaching 0.94 precision and recall on rare subtypes.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.04703",
+   "title": "Statistical Analysis of Solar Wind Density Enhancements in Parker Solar Probe/WISPR-I Observations using Machine Learning",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "physics.space-ph"
+   ],
+   "published": "2026-12-02T22:39:54Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Greta M. Cappello",
+    "Manuela Temmer",
+    "Robert Jarolim",
+    "Paulett C. Liewer",
+    "Carlos R. Braga",
+    "Nicholeen Viall"
+   ],
+   "n_authors": 8,
+   "relevant": true,
+   "summary": "A supervised deep-learning detector plus tracking finds 3,173 coronal density enhancements in Parker Solar Probe/WISPR-I images, showing solar-cycle and distance-dependent occurrence rates.",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.04541",
+   "title": "Conditional latent factorisation for equation discovery: Discovering interpretable stellar mass equations from representations of galaxy spectra",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-02T19:22:23Z",
+   "comment": "Submitted to AJ",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Brian Rogers",
+    "Deaglan J. Bartlett",
+    "Chris J. Lintott",
+    "Peter Melchior",
+    "Steve Croft",
+    "Micah Bowles"
+   ],
+   "n_authors": 6,
+   "relevant": true,
+   "summary": "Conditional latent factorisation of galaxy-spectrum representations with symbolic regression discovers interpretable stellar-mass equations and shows flux-selection effects.",
+   "topic": "Foundation Models and Representation Learning",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.04532",
+   "title": "ContrAst: Factorized Representation Learning for Multimodal Astronomical Data",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.CO",
+    "cs.LG"
+   ],
+   "published": "2026-12-02T19:07:58Z",
+   "comment": "5 pages, 2 figures. Accepted at the 9th Workshop on Machine Learning and the Physical Sciences (ML4PS 2026)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Radha Mastandrea",
+    "Tom Hehir",
+    "Carolina Cuesta-Lazaro",
+    "Mariel Pettee"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "ContrAst self-supervised factorizes multimodal galaxy image and spectrum embeddings into shared and private components, improving k-NN morphology and redshift tasks over AION-1 in some settings.",
+   "topic": "Foundation Models and Representation Learning",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "2612.06031",
+   "title": "The rise of the Hubble sequence: bulge-disk growth and galaxy quenching from z=4 to z=0"
+  }
+ ],
+ "updated": "2026-12-04T13:23:41+00:00",
+ "model": "deepseek-flash"
+}

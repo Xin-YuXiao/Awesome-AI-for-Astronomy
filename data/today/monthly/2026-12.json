@@ -3,38 +3,39 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 34,
+ "count": 43,
  "topics": {
   "Galaxies": 8,
-  "Time-Domain Astronomy and Transients": 4,
+  "Time-Domain Astronomy and Transients": 7,
+  "Solar Physics and Heliophysics": 5,
   "Gravitational Waves": 3,
   "Cosmology and Large-Scale Structure": 3,
   "Simulation-Based Inference": 3,
   "Planetary Science and Small Bodies": 3,
-  "Solar Physics and Heliophysics": 3,
+  "Foundation Models and Representation Learning": 3,
   "Gravitational Lensing": 2,
+  "Benchmarks": 2,
   "High-Energy Astrophysics and Astroparticle Physics": 1,
   "Exoplanets": 1,
-  "Benchmarks": 1,
   "Agents and Retrieval Systems": 1,
-  "Foundation Models and Representation Learning": 1
+  "Datasets": 1
  },
- "overview": "December 2026 work centers on Gaia DR4, with unsupervised and supervised neural networks classifying and embedding hundreds of millions of variable sources. Strong lensing uses diffusion priors and survey-agnostic transformers, while DESI transient spectra are classified with CNNs and tokenized transformers. Simulation-based inference, normalizing flows and emulators accelerate gravitational-wave, pulsar, 21-cm, CMB and galaxy-formation inference; several papers address missing photometry and symmetry invariance.",
+ "overview": "The month was dominated by Gaia DR4 variability: unsupervised latent spaces for 101.8 million sources, supervised classification of 278 million candidates, and hierarchical cascades (MACCHININOS) for RR Lyrae. Strong lensing contributed a survey-agnostic transformer and LensAudit, a 400-system benchmark for auditing AI agents. DESI's CoNNTACT applied CNNs and transformers to transient spectra; simulation-based inference extended to neutron-star pulse profiles, 21-cm heating, pulsar-timing backgrounds and exoplanet atmospheres. ContrAst's self-supervised multimodal factorisation and emulators (Gandalf, DREAMS, Mars 2.0) also appeared.",
  "themes": [
-  "Gaia DR4 variability classification and latent representations",
-  "Strong-lensing reconstruction and survey-agnostic representations",
-  "Simulation-based inference and flow/emulator surrogates",
-  "Transient classification and anomaly detection",
-  "Missing-data and symmetry-invariant architectures"
+  "Gaia DR4 variability classification",
+  "strong-lensing reconstruction and agent benchmarks",
+  "simulation-based inference and emulators",
+  "transient and time-domain spectroscopy classification",
+  "self-supervised multimodal representations"
  ],
  "highlights": [
+  "2612.04426",
   "2612.03624",
   "2612.02893",
   "2612.01044",
   "2611.40657",
-  "2611.40777",
-  "2612.00087"
+  "2612.04532"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-03T11:22:27+00:00"
+ "updated": "2026-12-04T13:23:49+00:00"
 }

@@ -188,6 +188,32 @@
    "model": "deepseek-flash"
   },
   {
+   "id": "2612.04431",
+   "title": "Synthetic Training Sets No Easier Than the Survey: Difficulty-Calibrated TESS Light Curves for Machine Learning",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.SR",
+    "cs.LG"
+   ],
+   "published": "2026-12-02T04:13:21Z",
+   "comment": "24 pages, 8 figures, 8 tables. Code: https://github.com/AshishMahabal/TESSSyn",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/AshishMahabal/TESSSyn"
+   ],
+   "authors": [
+    "Tejas Lohia",
+    "Ashish Mahabal"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Difficulty-calibrated synthetic TESS light curves match survey class difficulty, and a period regressor trained on them recovers 73% versus 61% against catalogue periods.",
+   "topic": "Datasets",
+   "model": "deepseek-flash"
+  },
+  {
    "id": "2612.03013",
    "title": "A CNN-based Morphological Examination of Two Galaxy Mergers & their Observability Timescales in the High-Temporal-Resolution TNG50 Subboxes",
    "primary": "astro-ph.GA",
@@ -210,6 +236,30 @@
    "relevant": true,
    "summary": "A pre-trained CNN classifies mock HST/CANDELS images from TNG50 to measure ~900 Myr merger observability timescales for two galaxy mergers.",
    "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.04426",
+   "title": "LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "cs.AI",
+    "cs.LG"
+   ],
+   "published": "2026-12-02T00:50:50Z",
+   "comment": "22 pages, 5 figures. Also archived at Zenodo, doi:10.5281/zenodo.24734526",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Guancheng Chen",
+    "Yeyu Wang"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Presents LensAudit, a 400-system strong-lensing benchmark with four tiers and scorer to detect confidently wrong AI-agent fits; classical pipeline fails mass-sheet traps.",
+   "topic": "Benchmarks",
    "model": "deepseek-flash"
   },
   {
@@ -265,6 +315,34 @@
    "summary": "A normalizing-flow emulator trained on 1,580 zoom-in DREAMS simulations reconstructs TNG50 galaxy scaling relations and explores varied feedback scenarios.",
    "topic": "Galaxies",
    "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.04399",
+   "title": "Can We Regress Periods from Differential Representations?",
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-01T03:10:26Z",
+   "comment": "29 pages, 11 figures, 23 tables. Corresponding authors: Lohia and Mahabal. https://github.com/AshishMahabal/PeriodRegression",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/AshishMahabal/PeriodRegression"
+   ],
+   "authors": [
+    "Tejas Lohia",
+    "Matthew Graham",
+    "Pavlos Protopapas",
+    "Ashish Mahabal  ( Indian Institute of Technology Gandhinagar  California Institute of Technology",
+    "Harvard University)"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "Hybrid CNN-transformer regresses periods from 2D dm-dt images of paired observations, outperforming search methods on synthetic data and recovering stellar periods.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
   }
  ],
  "excluded": [
@@ -281,6 +359,6 @@
    "title": "Gaia Data Release 4: Time delays in lensed quasars"
   }
  ],
- "updated": "2026-12-03T11:22:10+00:00",
+ "updated": "2026-12-04T13:23:41+00:00",
  "model": "deepseek-flash"
 }
