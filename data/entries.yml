@@ -381,6 +381,14 @@ sections:
       - Tabular
   - title: Multimodal
     entries:
+    - title: 'ContrAst: Factorized Representation Learning for Multimodal Astronomical Data'
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.04532
+      desc: 'A self-supervised framework factorizes galaxy image and spectrum representations into shared and modality-specific components, improving selected k-nearest-neighbour morphology and redshift estimates over AION-1 while matching linear-probe performance.'
+      modality:
+      - Images
+      - Spectra
     - name: AstroCLIP
       title: 'AstroCLIP: A Cross-Modal Foundation Model for Galaxies'
       venue: MNRAS 2024
@@ -645,6 +653,14 @@ sections:
   subsections:
   - title: Data and Modality Benchmarks
     entries:
+    - title: 'LensAudit: Auditing Scientific AI Agents for Confidently Wrong Answers'
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.04426
+      desc: 'A 400-system strong-lensing benchmark evaluates calibration under parameter degeneracies and model mismatch; a classical pipeline is confidently wrong on 98% of mass-sheet traps despite a median reduced chi-squared of 0.999, and this version does not evaluate LLM agents.'
+      modality:
+      - Images
+      - Simulations
     - name: SDC3b
       title: 'Square Kilometre Array Science Data Challenge 3b: EoR inference'
       venue: arXiv 2026
@@ -933,6 +949,11 @@ sections:
   subsections:
   - title: Morphology and Catalogues
     entries:
+    - title: 'The rise of the Hubble sequence: bulge-disk growth and galaxy quenching from z=4 to z=0'
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.06031
+      desc: 'Random forest classification of quenched and star-forming galaxies in the JWST COSMOS-Web morphological catalogue identifies bulge mass as the strongest predictor of quenching.'
     - title: A CNN-based Morphological Examination of Two Galaxy Mergers & their Observability Timescales in the High-Temporal-Resolution TNG50 Subboxes
       venue: arXiv 2026
       links:
@@ -1159,6 +1180,12 @@ sections:
       desc: DINOv2 light-curve embeddings, isolation forests and multimodal LLM agents that vet anomaly candidates.
   - title: Physical Properties and Photometric Redshifts
     entries:
+    - title: 'Conditional latent factorisation for equation discovery: Discovering interpretable stellar mass equations from representations of galaxy spectra'
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.04541
+        Code: https://github.com/Birr0/wwdc_symbolic_regression
+      desc: 'Conditioning pretrained galaxy-spectrum representations on redshift and spectral normalisation enables symbolic regression to discover interpretable stellar-mass equations linked to a galaxy''s position on the colour-magnitude diagram.'
     - title: 'The DREAMS Mass-Varied Suite: Reconstructing Full-Box Scaling Relations Using only Zoom-in Simulations'
       venue: arXiv 2026
       links:
@@ -1735,6 +1762,22 @@ sections:
     desc: Image-to-image Schrödinger bridge translates DESI Legacy Survey images of Bright Galaxy Survey targets into Euclid VIS-like images, recovering structure down to 0.37 arcsec and reducing the bias of structural measurements such as the Petrosian radius.
 - title: Stars and Stellar Spectroscopy
   entries:
+  - title: 'Gaia Data Release 4: General variability detection'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.05842
+    desc: 'Two machine-learning classifiers using Gaia variability metrics assign variability probabilities to about 2 billion sources and publish classifier features and posterior probabilities for about 403 million sources.'
+  - title: 'Gaia Data Release 4: MACCHININOS: MAchine-learning Cascade Classification via HIerarchical Nested INference On variable Stars'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.05281
+      Code: https://github.com/LorenzoMonti/macchininos
+    desc: A funnel cascade of an autoencoder gate, a balanced random forest, TabPFN and XGBoost trained on about 188,000 confirmed RR Lyrae stars and 11,939 contaminants reaches 0.94 precision and recall on rare subtypes and rejects more than 99.8% of contaminants.
+  - title: 'Synthetic Training Sets No Easier Than the Survey: Difficulty-Calibrated TESS Light Curves for Machine Learning'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.04431
+    desc: Difficulty statistics measured on 68,818 two-minute TESS light curves calibrate a generator that delivers 165,000 labelled synthetic curves matching the survey's fold quality, residual scatter, noise ratio and period recoverability, improving pooled period recovery on real stars from 61% to 73%.
   - title: Morphological classification of eclipsing binaries from the GAIA survey using a computer vision method
     venue: arXiv 2026
     links:
@@ -3239,6 +3282,17 @@ sections:
     desc: Extends DINGO to lensed signals, reducing parameter estimation and lensing Bayes factor computation from weeks to seconds while matching Bilby.
 - title: Solar Physics and Heliophysics
   entries:
+  - title: Development of a Catalog and Statistical Analysis of the Parameters of Decaying Kink Oscillations in Near-Limb Solar Coronal Loops for 2020-2024 Using ResNet-18
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.05383
+    desc: 'A ResNet-18 detector applied to SDO/AIA 171 Angstrom images achieves about 0.82 test accuracy, with automated detection and subsequent visual verification producing a catalog of 335 flare-associated decaying kink oscillations in near-limb coronal loops from 2020 to 2024.'
+  - title: Statistical Analysis of Solar Wind Density Enhancements in Parker Solar Probe/WISPR-I Observations using Machine Learning
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.04703
+      Code: https://github.com/gretacappello/Blob_detection/tree/main
+    desc: 'A supervised deep-learning detector and tracking algorithm identify 3,173 coronal density enhancements in 28,724 WISPR-I images with precision 0.77, finding an order-of-magnitude rise in occurrence rate from solar minimum to maximum.'
   - title: 'Short-Term Solar Proton Event Prediction with Energetic Electrons: Comparing Multivariate Interval-Based Ensembles and Neural Transformers'
     venue: arXiv 2026
     links:
