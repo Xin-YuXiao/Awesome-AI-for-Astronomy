@@ -382,7 +382,7 @@ sections:
   - title: Multimodal
     entries:
     - title: 'ContrAst: Factorized Representation Learning for Multimodal Astronomical Data'
-      venue: arXiv 2026
+      venue: ML4PS 2026 Workshop
       links:
         Paper: https://arxiv.org/abs/2612.04532
       desc: 'A self-supervised framework factorizes galaxy image and spectrum representations into shared and modality-specific components, improving selected k-nearest-neighbour morphology and redshift estimates over AION-1 while matching linear-probe performance.'
@@ -1777,7 +1777,7 @@ sections:
     venue: arXiv 2026
     links:
       Paper: https://arxiv.org/abs/2612.04431
-    desc: Difficulty statistics measured on 68,818 two-minute TESS light curves calibrate a generator that delivers 165,000 labelled synthetic curves matching the survey's fold quality, residual scatter, noise ratio and period recoverability, improving pooled period recovery on real stars from 61% to 73%.
+    desc: Difficulty statistics measured on 68,818 two-minute TESS light curves calibrate a generator that delivers 165,000 labelled synthetic curves matching the survey's fold quality, residual scatter, noise ratio and period recoverability, improving pooled period recovery against catalogue periods on real held-out stars from 61% to 73%.
   - title: Morphological classification of eclipsing binaries from the GAIA survey using a computer vision method
     venue: arXiv 2026
     links:
@@ -1788,7 +1788,7 @@ sections:
     venue: arXiv 2026
     links:
       Paper: https://arxiv.org/abs/2612.03624
-    desc: Two unsupervised neural networks compress epoch photometry, BP/RP and RVS spectra of Gaia variables into 18 latent coordinates published for 101,836,005 sources, separating major variability classes and resolving structure such as RR Lyrae pulsation modes.
+    desc: Two unsupervised neural networks encode Gaia epoch photometry and BP/RP spectra, with RVS spectra for bright sources only, into 18 latent coordinates published for 101,836,005 sources, separating major variability classes and resolving RR Lyrae pulsation modes.
   - title: 'Gaia Data Release 4: Supervised Classification of Variable Sources'
     venue: arXiv 2026
     links:
@@ -2373,7 +2373,7 @@ sections:
     venue: arXiv 2026
     links:
       Paper: https://arxiv.org/abs/2612.03222
-    desc: Simulation-based inference with DarkHistory priors and exo21cmFAST models separates the reconstruction of exotic heating from its particle-physics mapping, constraining the heating amplitude to ~0.17 dex for detectable dark-matter decay in mock SKA-Low data.
+    desc: Neural ratio estimation with DarkHistory priors and exo21cmFAST simulations separates exotic-heating reconstruction from its particle-physics mapping, yielding a typical 68% credible interval width of ~0.17 dex for detectable dark-matter decay in mock SKA-Low data.
   - title: An emulator-based halo model for galaxy assembly bias
     venue: arXiv 2026
     links:
