@@ -1154,6 +1154,11 @@ sections:
       desc: DINOv2 light-curve embeddings, isolation forests and multimodal LLM agents that vet anomaly candidates.
   - title: Physical Properties and Photometric Redshifts
     entries:
+    - title: Gandalf - Emulating the Galaxy Survey Transfer Function for Photometric Redshift Calibration
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.00497
+      desc: 'A probabilistic classifier and conditional normalizing flow emulate the Balrog synthetic-source injection pipeline, reproducing DES Year 3 tomographic mean redshifts with absolute differences of 0.0028–0.0123 across four bins.'
     - title: Native Missing-Data Handling for Quasar Photometric Redshifts in Multiwavelength Surveys
       venue: arXiv 2026
       links:
@@ -1354,6 +1359,13 @@ sections:
       desc: Semi-supervised network that combines contrastive, color and redshift losses on CANDELS images.
 - title: Gravitational Lensing
   entries:
+  - title: 'LensFusion: Joint Pixelated Reconstruction of Strong Lens Mass, Light and Sources with Diffusion Priors'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.00087
+      Code: https://github.com/spilopelia/LensFusion
+      Model: https://doi.org/10.5281/zenodo.24577053
+    desc: Guided diffusion priors learned from HST COSMOS images and IllustrisTNG simulations, combined with a differentiable lens model, reconstruct lens convergence, lens light and source brightness jointly, recovering the Einstein radius within 10% for 95.9% of 5000 mock systems.
   - title: Toward a Survey-Agnostic Representation for Strong Gravitational Lensing
     venue: arXiv 2026
     links:
@@ -1884,6 +1896,11 @@ sections:
     desc: Fine-tunes a large language model on LAMOST low-resolution spectra in two stages to infer stellar parameters and elemental abundances, validated against Gaia-ESO and GALAH DR4.
 - title: Time-Domain Astronomy and Transients
   entries:
+  - title: 'The DESI Transients Survey. II: Convolutional Neural Networks and Transformers for the Automated Classification of Transients (CoNNTACT)'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.01044
+    desc: A convolutional network and a tokenized transformer classify eight classes of DESI transient spectra, with the transformer reaching 80% weighted recall and 79% weighted F1 on 1563 confirmed spectra and identifying 318 newly classified transients in the first five years of DESI data.
   - title: Machine-learned candidates for hidden repeaters among CHIME/FRB one-off bursts are often grating-lobe detections
     venue: arXiv 2026
     links:
@@ -2276,6 +2293,21 @@ sections:
     desc: Transformer world model trained on 16,499 Kepler light curves predicts stellar flux, with matched filtering on residuals reaching AUC 0.938 on DR25 and recovering 47 TESS planets zero-shot.
 - title: Cosmology and Large-Scale Structure
   entries:
+  - title: An emulator-based halo model for galaxy assembly bias
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.02407
+    desc: 'An emulator-based halo model using Dark Quest II simulations recovers an input assembly-bias amplitude of 0.10 as 0.103 ± 0.005 in mocks with host-mass-split number densities, k ≤ 0.5 h/Mpc and fixed Alcock–Paczynski parameters.'
+  - title: Benchmarking spherical neural networks for CMB non-Gaussianity
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.01157
+    desc: A pixel-based HEALPix CNN, DeepSphere and a HEALPix graph transformer are benchmarked against the KSW bispectrum estimator on N_side=64 simulated CMB maps, where KSW is most accurate near f_NL = 0 and the networks win only at amplitudes far beyond current constraints.
+  - title: A deep learning measurement of self-interacting dark matter in the massive galaxy cluster A2744
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.00145
+    desc: A convolutional network trained on two independent self-interacting dark matter simulation suites with domain-adversarial adaptation classifies binned JWST weak-lensing shear maps of A2744 and infers σ_DM/m = 1.36(+2.87/−0.86) cm²/g, inconsistent with collisionless dark matter at 1.7σ.
   - title: New Methods of Cosmic Chronometer Identification Using Anomaly Detection
     venue: arXiv 2026
     links:
