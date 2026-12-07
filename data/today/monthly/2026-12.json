@@ -3,14 +3,14 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 43,
+ "count": 44,
  "topics": {
   "Galaxies": 8,
   "Time-Domain Astronomy and Transients": 7,
   "Solar Physics and Heliophysics": 5,
+  "Simulation-Based Inference": 4,
   "Gravitational Waves": 3,
   "Cosmology and Large-Scale Structure": 3,
-  "Simulation-Based Inference": 3,
   "Planetary Science and Small Bodies": 3,
   "Foundation Models and Representation Learning": 3,
   "Gravitational Lensing": 2,
@@ -20,22 +20,22 @@
   "Agents and Retrieval Systems": 1,
   "Datasets": 1
  },
- "overview": "The month was dominated by Gaia DR4 variability: unsupervised latent spaces for 101.8 million sources, supervised classification of 278 million candidates, and hierarchical cascades (MACCHININOS) for RR Lyrae. Strong lensing contributed a survey-agnostic transformer and LensAudit, a 400-system benchmark for auditing AI agents. DESI's CoNNTACT applied CNNs and transformers to transient spectra; simulation-based inference extended to neutron-star pulse profiles, 21-cm heating, pulsar-timing backgrounds and exoplanet atmospheres. ContrAst's self-supervised multimodal factorisation and emulators (Gandalf, DREAMS, Mars 2.0) also appeared.",
+ "overview": "Gaia DR4 dominated the period: supervised and hierarchical classifiers assigned variability classes to hundreds of millions of sources, and unsupervised networks organised 101.8 million variables. Strong lensing produced survey-agnostic transformer representations, diffusion-prior reconstructions, and the LensAudit benchmark; simulation-based inference advanced PTA backgrounds, neutron-star pulse profiles and exoplanet model comparison. Time-domain work added DESI transient transformers and difficulty-calibrated TESS synthetic sets, while solar papers applied ResNet and deep detection to coronal oscillations and solar-wind structures.",
  "themes": [
   "Gaia DR4 variability classification",
-  "strong-lensing reconstruction and agent benchmarks",
-  "simulation-based inference and emulators",
-  "transient and time-domain spectroscopy classification",
-  "self-supervised multimodal representations"
+  "Strong-lensing benchmarks and reconstruction",
+  "Simulation-based inference",
+  "Time-domain transient and light-curve ML",
+  "Solar image detection and segmentation"
  ],
  "highlights": [
   "2612.04426",
   "2612.03624",
   "2612.02893",
-  "2612.01044",
-  "2611.40657",
-  "2612.04532"
+  "2612.05281",
+  "2612.04431",
+  "2612.01044"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-04T13:23:49+00:00"
+ "updated": "2026-12-07T13:11:06+00:00"
 }

@@ -1,0 +1,22 @@
+{
+ "period": "2026-W50",
+ "start": "2026-12-07",
+ "end": "2026-12-13",
+ "final": false,
+ "count": 1,
+ "topics": {
+  "Simulation-Based Inference": 1
+ },
+ "overview": "The period has one paper: AmoRET applies amortised simulation-based inference to atmospheric retrievals for six JWST hot Jupiter transmission spectra. It reports agreement with nested sampling while reducing retrieval time to milliseconds, indicating a route to fast multi-target exoplanet atmospheric characterisation.",
+ "themes": [
+  "simulation-based inference",
+  "hot Jupiter atmospheric retrieval",
+  "JWST transmission spectroscopy",
+  "amortised neural inference"
+ ],
+ "highlights": [
+  "2612.06445"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-07T13:11:04+00:00"
+}

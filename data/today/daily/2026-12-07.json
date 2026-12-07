@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-07",
+ "papers": [
+  {
+   "id": "2612.06445",
+   "title": "AmoRET: Amortised Multi-Target Retrievals of hot Jupiters with Simulation-Based Inference",
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-03T19:17:00Z",
+   "comment": "22 pages, 15 figures, 3 tables. Submitted to MNRAS",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Matthias Heim",
+    "Konstantin Karchev",
+    "Anna Lueber",
+    "Jake Taylor",
+    "Chloe Fisher",
+    "Roberto Trotta"
+   ],
+   "n_authors": 7,
+   "relevant": true,
+   "summary": "AmoRET applies amortised simulation-based inference to six JWST hot Jupiter transmission spectra, matching nested sampling while reducing retrieval time to milliseconds.",
+   "topic": "Simulation-Based Inference",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-07T13:11:04+00:00",
+ "model": "deepseek-flash"
+}

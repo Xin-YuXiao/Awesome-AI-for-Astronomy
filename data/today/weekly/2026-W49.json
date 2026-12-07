@@ -2,7 +2,7 @@
  "period": "2026-W49",
  "start": "2026-11-30",
  "end": "2026-12-06",
- "final": false,
+ "final": true,
  "count": 54,
  "topics": {
   "Galaxies": 9,
@@ -38,5 +38,5 @@
   "2612.02576"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-04T13:23:41+00:00"
+ "updated": "2026-12-07T13:11:04+00:00"
 }
