@@ -1424,7 +1424,7 @@ sections:
     desc: Five independently developed CNN and vision-transformer lens finders applied to about 68 million Euclid DR1 galaxies show distinct preferences in Einstein radius and compactness, and their combination recovers over 500 candidates in a 50 deg² calibration set within a 2,000-object inspection budget.
   - name: Blind-FlowSGS
     title: Probabilistic Inversion of Strong Gravitational Lenses with Flow Matching Priors
-    venue: NeurIPS 2026 Workshop (ML4PS)
+    venue: ML4PS 2026 Workshop
     links:
       Paper: https://arxiv.org/abs/2611.28983
       Project: https://nubivlab.github.io/Blind-FlowSGS/
