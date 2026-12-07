@@ -2162,6 +2162,12 @@ sections:
     desc: Compares Conv1D-BiLSTM and Swin Transformer classifiers with fine-tuned LLM, multimodal LLM and audio LLM models on Kepler and K2 variable-star light curves; the Swin Transformer reaches 99% accuracy and the LLM-based models about 90%.
 - title: Exoplanets
   entries:
+  - title: 'AmoRET: Amortised Multi-Target Retrievals of hot Jupiters with Simulation-Based Inference'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.06445
+    desc: An autoregressive neural ratio estimator trained once for about 45 minutes on simulated JWST NIRSpec/G395H transmission spectra retrieves six BOWIE-ALIGN hot Jupiters in roughly 50 ms per spectrum, with marginal constraints consistent with nested sampling and more than four orders of magnitude less compute for repeated inference.
+
   - title: 'Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres'
     venue: arXiv 2026
     links:
