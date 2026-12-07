@@ -17,7 +17,7 @@
 </div>
 
 > [!TIP]
-> The [searchable web page](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/) filters all 557 papers and 69 software packages by section, year, venue type, public code, model weights or data, and data modality, and shows a one-sentence summary for every paper. The full list can also be downloaded as [JSON](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/entries.json) or [CSV](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/papers.csv).
+> The [searchable web page](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/) filters all 558 papers and 69 software packages by section, year, venue type, public code, model weights or data, and data modality, and shows a one-sentence summary for every paper. The full list can also be downloaded as [JSON](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/entries.json) or [CSV](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/papers.csv).
 >
 > [AstroAI Today](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/today.html) collects new arXiv papers on machine learning in astronomy every day. A language model (DeepSeek V4.1 Flash) screens them and writes a one-line TL;DR for each paper and a TL;DR for each week and month. These papers are not reviewed; the curated list below is.
 >
@@ -499,6 +499,7 @@ Benchmarks are grouped by input type. Data and modality benchmarks provide obser
 
 | Date | Paper | Venue | Code | Links |
 |:--|:--|:--|:--|:--|
+| 2026.12 | [AmoRET: Amortised Multi-Target Retrievals of hot Jupiters with Simulation-Based Inference](https://arxiv.org/abs/2612.06445 "An autoregressive neural ratio estimator trained once for about 45 minutes on simulated JWST NIRSpec/G395H transmission spectra retrieves six BOWIE-ALIGN hot Jupiters in roughly 50 ms per spectrum, with marginal constraints consistent with nested sampling and more than four orders of magnitude less compute for repeated inference.") | arXiv 2026 | - | - |
 | 2026.11 | [Beyond Nested Sampling: Amortized Bayesian Model Comparison for Exoplanet Atmospheres](https://arxiv.org/abs/2611.38159 "A Savage-Dickey density ratio built on neural ratio estimation returns molecule posteriors and Bayes factors in about 5 ms per spectrum, recovering ln K with an RMSE of 0.99 nats in a 21-parameter retrieval against nested-sampling runs of 2.5–11 hours.") | arXiv 2026 | - | - |
 | 2026.11 | [NASA's Pandora SmallSat Mission: Gaussian Processes for Simulated Stellar Heterogeneity Corrections under Imperfect Stellar Models](https://arxiv.org/abs/2611.34720 "Gaussian processes learn wavelength-dependent deviations from photosphere and spot model grids in simulated Pandora data, improving composite stellar spectrum recovery across eight K- and M-dwarf scenarios and propagating stellar contamination into planetary atmospheric retrievals.") | arXiv 2026 | - | - |
 | 2026.11 | [Predicting the Orbital Retention of Habitable-Zone Planets Following Stellar Flybys Using Machine Learning](https://arxiv.org/abs/2611.29816 "An XGBoost classifier trained on three-body N-body simulations of stellar flybys predicts whether habitable-zone planets keep fully habitable orbits with a test ROC-AUC of 0.97, about 74 times faster than direct integration.") | arXiv 2026 | - | - |
