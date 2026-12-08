@@ -1,0 +1,260 @@
+{
+ "date": "2026-12-08",
+ "papers": [
+  {
+   "id": "2612.11414",
+   "title": "Recovering the missing $\\gamma$ Doradus stars in $\\textit{Gaia}$ Data Release 4",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.GA",
+    "astro-ph.SR",
+    "cs.LG"
+   ],
+   "published": "2026-12-07T16:28:00Z",
+   "comment": "Submitted to A&A. 14 pages (9 in the main body), 11 figures, 3 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "P. Huijse",
+    "M. Kliapets",
+    "J. De Ridder",
+    "D. J. Fritzewski",
+    "N. Chornay",
+    "L. Eyer"
+   ],
+   "n_authors": 7,
+   "relevant": true,
+   "summary": "Gradient-boosted classifier on Gaia DR4 latent representations and frequencies recovers 22,315 γ Doradus candidates, 85% new, validated with TESS light curves.",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.11320",
+   "title": "Label-efficient active learning for early transient classification",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-07T15:37:59Z",
+   "comment": "12 pages, 6 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Dimitrios Kourtesis",
+    "Argyro Sasli",
+    "Benny Border",
+    "Nikolaos Stergioulas",
+    "Niharika Sravan",
+    "Antoine Le Calloch"
+   ],
+   "n_authors": 16,
+   "relevant": true,
+   "summary": "Active learning around AstroMiNN on ZTF early alerts reaches full-data macro-F1 with about 30% of labels, with BALD best.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.10627",
+   "title": "Enhanced Background Rejection and Direction Reconstruction for LHAASO-WCDA Using Physics-Guided Deep Learning",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.IM",
+    "cs.AI"
+   ],
+   "published": "2026-12-07T08:53:15Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Bingke Zhu",
+    "Xiaoxiao Wang",
+    "Shicong Hu",
+    "Yunxiang Bai",
+    "Yingying Chen",
+    "Jinqiao Wang"
+   ],
+   "n_authors": 6,
+   "relevant": true,
+   "summary": "Physics-guided deep-learning model LHAASO-MoE improves gamma/hadron background rejection by ~2.5× and angular resolution by 1.6–2.0× over traditional LHAASO-WCDA methods.",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.10394",
+   "title": "PhyTS: A Benchmark for Weak-Signal Recovery in Physics Time Series",
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "astro-ph.IM",
+    "gr-qc",
+    "hep-ex",
+    "nucl-ex"
+   ],
+   "published": "2026-12-07T05:55:46Z",
+   "comment": "Accepted at NeurIPS 2026 (Evaluations and Datasets Track). 24 pages, 3 figures, 14 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "PhyTS Collaboration: Benedict Armstrong",
+    "Jeroen Audenaert",
+    "Hannah P. Binney",
+    "Alice Cheng",
+    "Maarten De Vos",
+    "Luis Felipe Koehler Domingues"
+   ],
+   "n_authors": 26,
+   "relevant": true,
+   "summary": "PhyTS benchmark provides precision physics time-series tasks across gravitational waves, dark matter, neutrino mass, and stellar variability, with standardized splits, protocols, and baselines.",
+   "topic": "Benchmarks",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.10219",
+   "title": "Strong Gravitational Lensing at Faint Magnitudes in Euclid DR1 using a Multi-Stage Machine-Learning Search",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-07T02:37:21Z",
+   "comment": "12 pages, 5 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Rui Li",
+    "Xu Huang",
+    "Hui Li",
+    "Xiaoyue Cao",
+    "Ran Li",
+    "Liqing Chen"
+   ],
+   "n_authors": 11,
+   "relevant": true,
+   "summary": "Multi-stage machine-learning search of 320.7 million Euclid DR1 detections yields 4,432 strong-lens candidates, recovering 93.86% of ECLIPSE grade-A references in top 20,000.",
+   "topic": "Gravitational Lensing",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.09506",
+   "title": "Helium-silicate miscibility in super-Earths and sub-Neptunes",
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "physics.chem-ph",
+    "physics.comp-ph",
+    "physics.geo-ph"
+   ],
+   "published": "2026-12-06T08:22:47Z",
+   "comment": "32 pages, 11 figures and 4 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Akash Gupta",
+    "Jie Deng"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Machine-learning interatomic potential simulations show helium becomes miscible with silicate melt at high temperatures, with compression restoring separation and solubility exceeding current model assumptions.",
+   "topic": "Planetary Science and Small Bodies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.09470",
+   "title": "A Physics-guided Deep Learning Approach to Reconstructing Photospheric Vector Magnetograms of Solar Active Regions for SOHO/MDI with Uncertainty Estimation",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "cs.LG"
+   ],
+   "published": "2026-12-06T07:17:36Z",
+   "comment": "21 pages, 11 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Chunhui Xu",
+    "Yan Xu",
+    "Jason T. L. Wang",
+    "Haimin Wang",
+    "Manolis K. Georgoulis",
+    "Ying Wang"
+   ],
+   "n_authors": 8,
+   "relevant": true,
+   "summary": "DeepMag reconstructs solar active-region transverse magnetic fields from line-of-sight magnetograms and H-alpha images with uncertainty estimation, validated on HMI, MDI, and other observatory data.",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.10544",
+   "title": "Validating Autonomous Scientific Modeling: Agent Skills and Black-Hole Recoil Prediction",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-02T16:13:48Z",
+   "comment": "Accepted in Proc. 2026 IEEE International Conference on Big Data (IEEE BigData), 1st Workshop on AI for Autonomous Experimental Science; Basic tutorial is given in https://github.com/tousifislam/kickbench-tutorial/",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/tousifislam/kickbench-tutorial/"
+   ],
+   "authors": [
+    "Tousif Islam",
+    "Digvijay Wadekar"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "AI coding agents using scientific skills and validation loops predict black-hole recoil speeds from merger simulations, reducing errors and passing physical checks.",
+   "topic": "Agents and Retrieval Systems",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.10543",
+   "title": "gwskills: Curated skills and low-cost Jev routing close the weak-to-frontier agent gap in gravitational-wave research",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM",
+    "cs.AI"
+   ],
+   "published": "2026-12-02T16:03:02Z",
+   "comment": "Skills will be public in. : https://github.com/tousifislam/gwSkills/",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/tousifislam/gwSkills/"
+   ],
+   "authors": [
+    "Tousif Islam",
+    "Zihan Zhou",
+    "Digvijay Wadekar"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Curated skills and an automated Jev router help smaller LLM agents approach frontier performance on four gravitational-wave research tasks by improving skill selection.",
+   "topic": "Agents and Retrieval Systems",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "2612.11600",
+   "title": "Generating a synthetic population of gamma-ray pulsar wind nebulae and halos"
+  },
+  {
+   "id": "2612.11239",
+   "title": "Galaxy quenching in the mass--structure--environment space"
+  }
+ ],
+ "updated": "2026-12-08T13:46:30+00:00",
+ "model": "deepseek-flash"
+}

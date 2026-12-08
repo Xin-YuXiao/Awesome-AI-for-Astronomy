@@ -3,39 +3,40 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 44,
+ "count": 53,
  "topics": {
   "Galaxies": 8,
-  "Time-Domain Astronomy and Transients": 7,
-  "Solar Physics and Heliophysics": 5,
+  "Time-Domain Astronomy and Transients": 8,
+  "Solar Physics and Heliophysics": 6,
   "Simulation-Based Inference": 4,
+  "Planetary Science and Small Bodies": 4,
   "Gravitational Waves": 3,
   "Cosmology and Large-Scale Structure": 3,
-  "Planetary Science and Small Bodies": 3,
+  "Gravitational Lensing": 3,
+  "Benchmarks": 3,
+  "Agents and Retrieval Systems": 3,
   "Foundation Models and Representation Learning": 3,
-  "Gravitational Lensing": 2,
-  "Benchmarks": 2,
-  "High-Energy Astrophysics and Astroparticle Physics": 1,
+  "High-Energy Astrophysics and Astroparticle Physics": 2,
   "Exoplanets": 1,
-  "Agents and Retrieval Systems": 1,
-  "Datasets": 1
+  "Datasets": 1,
+  "Stars and Stellar Spectroscopy": 1
  },
- "overview": "Gaia DR4 dominated the period: supervised and hierarchical classifiers assigned variability classes to hundreds of millions of sources, and unsupervised networks organised 101.8 million variables. Strong lensing produced survey-agnostic transformer representations, diffusion-prior reconstructions, and the LensAudit benchmark; simulation-based inference advanced PTA backgrounds, neutron-star pulse profiles and exoplanet model comparison. Time-domain work added DESI transient transformers and difficulty-calibrated TESS synthetic sets, while solar papers applied ResNet and deep detection to coronal oscillations and solar-wind structures.",
+ "overview": "The period is dominated by Gaia DR4 variability classification at scale, with unsupervised latent representations, supervised catalogues and hierarchical cascades covering hundreds of millions to billions of sources. Simulation-based inference and emulation advance exoplanet retrievals (AmoRET), neutron-star pulse profiles, pulsar-timing backgrounds, 21-cm heating and supernova gravitational waves. Benchmarks and agent tooling appear for weak-signal physics (PhyTS), strong-lensing audits (LensAudit) and gravitational-wave research (gwskills), alongside DESI transient classification and Euclid DR1 lens searches.",
  "themes": [
   "Gaia DR4 variability classification",
-  "Strong-lensing benchmarks and reconstruction",
-  "Simulation-based inference",
-  "Time-domain transient and light-curve ML",
-  "Solar image detection and segmentation"
+  "Simulation-based inference and emulation",
+  "Benchmarks and agent evaluation",
+  "Strong-lensing and transient classification",
+  "Solar and heliospheric deep learning"
  ],
  "highlights": [
+  "2612.10394",
   "2612.04426",
-  "2612.03624",
+  "2612.10543",
+  "2612.06445",
   "2612.02893",
-  "2612.05281",
-  "2612.04431",
-  "2612.01044"
+  "2612.10219"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-07T13:11:06+00:00"
+ "updated": "2026-12-08T13:46:35+00:00"
 }

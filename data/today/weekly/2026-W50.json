@@ -3,20 +3,34 @@
  "start": "2026-12-07",
  "end": "2026-12-13",
  "final": false,
- "count": 1,
+ "count": 10,
  "topics": {
-  "Simulation-Based Inference": 1
+  "Agents and Retrieval Systems": 2,
+  "Simulation-Based Inference": 1,
+  "Stars and Stellar Spectroscopy": 1,
+  "Time-Domain Astronomy and Transients": 1,
+  "High-Energy Astrophysics and Astroparticle Physics": 1,
+  "Benchmarks": 1,
+  "Gravitational Lensing": 1,
+  "Planetary Science and Small Bodies": 1,
+  "Solar Physics and Heliophysics": 1
  },
- "overview": "The period has one paper: AmoRET applies amortised simulation-based inference to atmospheric retrievals for six JWST hot Jupiter transmission spectra. It reports agreement with nested sampling while reducing retrieval time to milliseconds, indicating a route to fast multi-target exoplanet atmospheric characterisation.",
+ "overview": "This period centres on simulation-based inference for exoplanet spectra (AmoRET), machine-learning catalogues from Gaia DR4 and Euclid DR1, and physics-guided deep learning for LHAASO-WCDA and solar magnetograms. New resources include the PhyTS weak-signal benchmark and gwskills for gravitational-wave agents; active learning and ML interatomic potentials also appear.",
  "themes": [
-  "simulation-based inference",
-  "hot Jupiter atmospheric retrieval",
-  "JWST transmission spectroscopy",
-  "amortised neural inference"
+  "Amortised simulation-based inference",
+  "ML catalogues and searches in Gaia DR4 and Euclid DR1",
+  "Physics-guided deep learning for detectors and solar data",
+  "Benchmarks and agent skills for physics",
+  "Active learning and ML interatomic potentials"
  ],
  "highlights": [
-  "2612.06445"
+  "2612.10394",
+  "2612.10543",
+  "2612.06445",
+  "2612.10627",
+  "2612.10219",
+  "2612.11414"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-07T13:11:04+00:00"
+ "updated": "2026-12-08T13:46:30+00:00"
 }
