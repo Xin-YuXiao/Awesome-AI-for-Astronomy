@@ -1180,6 +1180,11 @@ sections:
       desc: DINOv2 light-curve embeddings, isolation forests and multimodal LLM agents that vet anomaly candidates.
   - title: Physical Properties and Photometric Redshifts
     entries:
+    - title: 'Subgrid Invariant Simulation Inference of Lyman Continuum Escape Utilizing Nebular Diagnostics'
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.09128
+      desc: Regression and classification models trained on MEGATRON radiation-hydrodynamic simulations show that leaker/non-leaker classification (f_esc at least 0.1) survives subgrid variations while quantitative f_esc regression does not, and applied to 19,281 DESI spectra identify at most about 3% leakers among low-mass, dust- and metal-poor dwarfs.
     - title: 'Conditional latent factorisation for equation discovery: Discovering interpretable stellar mass equations from representations of galaxy spectra'
       venue: arXiv 2026
       links:
@@ -1762,6 +1767,12 @@ sections:
     desc: Image-to-image Schrödinger bridge translates DESI Legacy Survey images of Bright Galaxy Survey targets into Euclid VIS-like images, recovering structure down to 0.37 arcsec and reducing the bias of structural measurements such as the Petrosian radius.
 - title: Stars and Stellar Spectroscopy
   entries:
+  - title: 'Physically Motivated Gaussian Processes for Stellar Variability I: A Starspot Kernel with Differential Rotation'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.08333
+      Code: https://github.com/jbirky/spotgp
+    desc: A Gaussian-process kernel derived from an analytic starspot flux model encodes rotation period, differential rotation, inclination and spot lifetime parameters for photometric light curves, collapsing spot size, contrast and emergence rate into a single amplitude while the spotgp package provides a JAX implementation.
   - title: 'Gaia Data Release 4: General variability detection'
     venue: arXiv 2026
     links:
@@ -3118,6 +3129,11 @@ sections:
     desc: Predicts hits on virtual optical modules between real ones to super-resolve neutrino telescope events, improving muon angular reconstruction.
 - title: Gravitational Waves
   entries:
+  - title: 'GW-FALCON II: An Enhanced Feature-Driven Framework for Early Detection and Time-to-Merger Estimation of BNS and NSBH Inspirals in Next-Generation GW Detector Networks'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.08908
+    desc: Compact feed-forward ANNs trained on simulated ET/CE coincidence windows classify BNS and NSBH inspiral signals across detector networks above 97% and 98% accuracy with false-alarm rates below 1%, and regression ANNs estimate the residual time to merger with median absolute relative errors of 1.41% and 2.88%.
   - title: 'Train Once, Refit Many: Free-Spectrum Normalizing Flows for Rapid Multi-Model Inference of Stochastic Gravitational-Wave Backgrounds with Pulsar Timing Arrays'
     venue: arXiv 2026
     links:
@@ -3288,6 +3304,11 @@ sections:
     desc: Extends DINGO to lensed signals, reducing parameter estimation and lensing Bayes factor computation from weeks to seconds while matching Bilby.
 - title: Solar Physics and Heliophysics
   entries:
+  - title: 'A Physics-guided Deep Learning Approach to Reconstructing Photospheric Vector Magnetograms of Solar Active Regions for SOHO/MDI with Uncertainty Estimation'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.09470
+    desc: DeepMag reconstructs transverse photospheric fields Bx and By from line-of-sight magnetograms and H-alpha images with a physics-guided network and uncertainty estimates, trained on HMI and KSO data and tested on MDI plus Mees, BBSO and GONG observations with nonlinear force-free extrapolation checks.
   - title: Development of a Catalog and Statistical Analysis of the Parameters of Decaying Kink Oscillations in Near-Limb Solar Coronal Loops for 2020-2024 Using ResNet-18
     venue: arXiv 2026
     links:
