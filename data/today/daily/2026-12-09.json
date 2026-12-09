@@ -1,0 +1,132 @@
+{
+ "date": "2026-12-09",
+ "papers": [
+  {
+   "id": "2612.13687",
+   "title": "DESIgning the Multimodal Cosmos: constrained realization of CMB lensing, galaxy weak lensing, and kSZ from neural reconstruction of DESI DR1 LRGs",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-08T18:57:46Z",
+   "comment": "40 pages, 12 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Adrian E. Bayer",
+    "Daniel J. Eisenstein",
+    "Liam Parker"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Neural reconstruction of DESI LRGs feeds an N-body constrained realization whose predicted CMB lensing, shear and kSZ signals are detected in Planck, ACT and HSC.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.13527",
+   "title": "Solving the Herbig lifetime problem with replenishment and suppressed mm-continuum emission",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.EP",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-08T17:10:14Z",
+   "comment": "23 pages, 6 figures, resubmitted A&A (minor corrections)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Andrew J. Winter",
+    "Lucas M. Stapper",
+    "Miguel Vioque",
+    "Myriam Benisty",
+    "Alice S. Booth",
+    "Sierra L. Grant"
+   ],
+   "n_authors": 10,
+   "relevant": true,
+   "summary": "Surrogate CNN coupled with nested sampling fits Herbig disc populations, finding late-stage infall and suppressed mm-continuum emission, not MHD wind or viscous models, explain disc lifetimes.",
+   "topic": "Exoplanets",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.12707",
+   "title": "Simulation-Based Expectation-Maximization with Diffusion Models for Inferring Structured Backgrounds in Astronomical Images",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "stat.AP"
+   ],
+   "published": "2026-12-08T08:16:36Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Gabriel Alfonso Patron Herrera",
+    "Jeffrey Regier"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Simulation-based expectation-maximization with a conditional diffusion background model estimates structured backgrounds in crowded Galactic-plane images, beating three comparators in flux bias and matching far-infrared dust maps.",
+   "topic": "Source Detection, Deblending and Image Simulation",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.12692",
+   "title": "Automated Spiral-Arm Pitch-Angle Estimation in Galaxy Images Using Deep Learning",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-08T08:04:12Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Ramil R. Yavaev",
+    "Maxim V. Polyakov"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Deep-learning regression on synthetic images plus supervised adaptation to 79 observed galaxies estimates spiral-arm pitch angles, reaching 5.36° cross-validated MAE but limited synthetic-to-real transfer.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.12055",
+   "title": "Faithful Reconstruction of Spectral Line Features in Neural Codecs for Astronomical Foundation Models",
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "astro-ph.IM",
+    "cs.CE"
+   ],
+   "published": "2026-12-07T20:35:39Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Anagh Pandya",
+    "Anirban Samaddar",
+    "Aidan Simpson",
+    "Zhongyuan Zhang",
+    "Alexander P. Ji",
+    "Michael Maire"
+   ],
+   "n_authors": 9,
+   "relevant": true,
+   "summary": "Spectrum autoencoders trained with noise-weighted Gaussian likelihood plus peak and line losses improve SDSS emission-line reconstruction by up to 73% and downstream galaxy property prediction.",
+   "topic": "Foundation Models and Representation Learning",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-09T05:35:33+00:00",
+ "model": "deepseek-flash"
+}

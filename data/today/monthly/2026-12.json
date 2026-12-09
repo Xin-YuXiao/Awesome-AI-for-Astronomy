@@ -3,40 +3,41 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 53,
+ "count": 58,
  "topics": {
-  "Galaxies": 8,
+  "Galaxies": 9,
   "Time-Domain Astronomy and Transients": 8,
   "Solar Physics and Heliophysics": 6,
+  "Cosmology and Large-Scale Structure": 4,
   "Simulation-Based Inference": 4,
   "Planetary Science and Small Bodies": 4,
+  "Foundation Models and Representation Learning": 4,
   "Gravitational Waves": 3,
-  "Cosmology and Large-Scale Structure": 3,
   "Gravitational Lensing": 3,
   "Benchmarks": 3,
   "Agents and Retrieval Systems": 3,
-  "Foundation Models and Representation Learning": 3,
   "High-Energy Astrophysics and Astroparticle Physics": 2,
-  "Exoplanets": 1,
+  "Exoplanets": 2,
   "Datasets": 1,
-  "Stars and Stellar Spectroscopy": 1
+  "Stars and Stellar Spectroscopy": 1,
+  "Source Detection, Deblending and Image Simulation": 1
  },
- "overview": "The period is dominated by Gaia DR4 variability classification at scale, with unsupervised latent representations, supervised catalogues and hierarchical cascades covering hundreds of millions to billions of sources. Simulation-based inference and emulation advance exoplanet retrievals (AmoRET), neutron-star pulse profiles, pulsar-timing backgrounds, 21-cm heating and supernova gravitational waves. Benchmarks and agent tooling appear for weak-signal physics (PhyTS), strong-lensing audits (LensAudit) and gravitational-wave research (gwskills), alongside DESI transient classification and Euclid DR1 lens searches.",
+ "overview": "December 2026 centred on Gaia DR4: unsupervised and supervised classifiers, including MACCHININOS cascades, assigned variability classes to hundreds of millions of sources. Strong lensing advanced through a multi-stage Euclid DR1 search yielding 4,432 candidates, survey-agnostic transformers, and LensFusion diffusion reconstruction. Simulation-based inference and emulators covered JWST hot-Jupiter spectra, neutron-star pulse profiles, 21-cm heating, weak lensing and Mars climate. New benchmarks included PhyTS for weak-signal physics time series and LensAudit for auditing lensing agents; gwskills packaged gravitational-wave agent skills.",
  "themes": [
   "Gaia DR4 variability classification",
-  "Simulation-based inference and emulation",
-  "Benchmarks and agent evaluation",
-  "Strong-lensing and transient classification",
-  "Solar and heliospheric deep learning"
+  "Strong-lensing search and reconstruction",
+  "Simulation-based inference and emulators",
+  "Physics benchmarks and agent skills",
+  "Time-domain and solar machine learning"
  ],
  "highlights": [
   "2612.10394",
   "2612.04426",
-  "2612.10543",
-  "2612.06445",
-  "2612.02893",
-  "2612.10219"
+  "2612.10219",
+  "2612.03624",
+  "2612.05281",
+  "2612.10543"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-08T13:46:35+00:00"
+ "updated": "2026-12-09T05:35:42+00:00"
 }
