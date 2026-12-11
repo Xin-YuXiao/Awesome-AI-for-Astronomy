@@ -1,2 +1,2 @@
 2026-12-11
-Recover missed arXiv announcements with peak-hour-safe collection and the seven-day rolling window.
+Off-peak monitor: complete screening and summaries for 19 provisional papers from December 10–11.
