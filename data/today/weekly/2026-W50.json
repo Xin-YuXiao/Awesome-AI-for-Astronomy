@@ -3,39 +3,28 @@
  "start": "2026-12-07",
  "end": "2026-12-13",
  "final": false,
- "count": 15,
+ "count": 34,
  "topics": {
+  "Stars and Stellar Spectroscopy": 7,
+  "High-Energy Astrophysics and Astroparticle Physics": 5,
+  "Cosmology and Large-Scale Structure": 4,
+  "Galaxies": 3,
+  "Simulation-Based Inference": 2,
+  "Time-Domain Astronomy and Transients": 2,
   "Agents and Retrieval Systems": 2,
-  "Simulation-Based Inference": 1,
-  "Stars and Stellar Spectroscopy": 1,
-  "Time-Domain Astronomy and Transients": 1,
-  "High-Energy Astrophysics and Astroparticle Physics": 1,
   "Benchmarks": 1,
   "Gravitational Lensing": 1,
   "Planetary Science and Small Bodies": 1,
   "Solar Physics and Heliophysics": 1,
-  "Cosmology and Large-Scale Structure": 1,
   "Exoplanets": 1,
   "Source Detection, Deblending and Image Simulation": 1,
-  "Galaxies": 1,
-  "Foundation Models and Representation Learning": 1
+  "Foundation Models and Representation Learning": 1,
+  "Radio Astronomy": 1,
+  "Gravitational Waves": 1
  },
- "overview": "This period centers on amortised simulation-based inference for JWST spectra, ML catalog searches in Gaia DR4 and Euclid DR1, and physics-guided networks for LHAASO-WCDA and SOHO/MDI. Other work introduces the PhyTS benchmark, LLM-agent skills for gravitational-wave tasks, diffusion-based background modeling, and likelihood-aware spectral autoencoders for SDSS.",
- "themes": [
-  "Amortised simulation-based inference",
-  "Gaia DR4 and Euclid DR1 catalog searches",
-  "Physics-guided deep learning",
-  "LLM agents and curated skills",
-  "Benchmarks and spectral autoencoders"
- ],
- "highlights": [
-  "2612.10394",
-  "2612.10219",
-  "2612.11414",
-  "2612.10543",
-  "2612.06445",
-  "2612.10627"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-09T05:35:33+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-11T09:53:45+00:00"
 }

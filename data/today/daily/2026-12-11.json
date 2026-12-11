@@ -1,0 +1,381 @@
+{
+ "date": "2026-12-11",
+ "papers": [
+  {
+   "id": "2612.17117",
+   "title": "GlycINN: Stellar Population Inference from Optical Spectra with Conditional Invertible Neural Networks",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-10T17:07:28Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "N. Candebat",
+    "S. Zibetti",
+    "G. G. Sacco",
+    "F. Belfiore",
+    "E. Rossi"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "Understanding galaxy stellar populations is crucial for tracing their evolution."
+  },
+  {
+   "id": "2612.17110",
+   "title": "Identifying Expert Labelling for Rubin Difference Detectives",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-10T17:04:31Z",
+   "comment": "Submitted to ApJ",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "J.G. Weston",
+    "T. Acero-Cuellar",
+    "S.J. Smartt",
+    "F. Bianco",
+    "E.Bellm",
+    "M. Sako"
+   ],
+   "n_authors": 16,
+   "relevant": null,
+   "summary": "",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": null,
+   "excerpt": "With the upcoming Legacy Survey of Space and Time (LSST) expected to produce $>>10^6$ transient alerts per night, automated classification is required to accurately filter real alerts for analysis."
+  },
+  {
+   "id": "2612.17108",
+   "title": "Testing Statistical Isotropy in the Cosmic Microwave Background with aGNNostic",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-10T17:02:40Z",
+   "comment": "12+6 pages, 4+6 figures, comments welcome, code available at https://github.com/oscarbrdn/aGNNostic",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/oscarbrdn/aGNNostic"
+   ],
+   "authors": [
+    "Óscar Marzal Bardón",
+    "Javier Carrón Duque"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "Statistical isotropy is a foundational assumption of $\\Lambda$CDM, but persistent unexplained features in the largest scales of the cosmic microwave background (CMB) motivate the search for models that break it."
+  },
+  {
+   "id": "2612.16920",
+   "title": "A Comparative Study of Deep Learning Strategies to Mitigate Simulation-Data Discrepancy in Imaging Atmospheric Cherenkov Telescope Observations: A Case Study with the CTAO LST-1",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-10T15:22:51Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Michaël Dell'aiera",
+    "Cyann Plard",
+    "Thomas Vuillaume",
+    "Sami Caroff",
+    "Alexandre Benoit"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "The Cherenkov Telescope Array Observatory is the next generation of observatories using the Imaging Atmospheric Cherenkov Technique for the study of very high energy gamma-rays."
+  },
+  {
+   "id": "2612.16503",
+   "title": "Gaia Data Release 4: Surface brightness profiles of galaxies and the host galaxies of quasars",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-10T10:29:07Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "C. Ducourant",
+    "L. Galluccio",
+    "R. Teixeira",
+    "J.-F. Le Campion",
+    "I. Oreshina-slezak",
+    "A. Krone-Martins"
+   ],
+   "n_authors": 17,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "We present the \\gaia DPAC CU4 surface brightness profile pipeline, developed to analyse the morphology of nearby galaxies ($z<0.45$) and to detect and measure the host galaxies of quasars."
+  },
+  {
+   "id": "2612.16297",
+   "title": "The Age Machine: A tool for estimating asteroseismically calibrated stellar ages for Gaia DR3 main-sequence stars. A data-driven machine learning approach",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-10T07:56:04Z",
+   "comment": "Accepted for publication in A&A",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "G. Valle",
+    "M. Dell'Omodarme",
+    "P.G. Prada Moroni",
+    "S. Degl'Innocenti"
+   ],
+   "n_authors": 4,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "Using the APOKASC catalogue data for MS and SGB stars, we compared stellar masses and ages derived from global asteroseismic data supplemented by APOGEE spectroscopy, against those from Gaia DR3 absolute magnitudes combined with APOGEE metallicities."
+  },
+  {
+   "id": "2612.16172",
+   "title": "Extending Pretrained Gravitational-Wave Inference to Higher-Dimensional Parameter Spaces",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-10T05:54:36Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Qianyun Yun",
+    "Wenbiao Han",
+    "Haiguang Xu"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Waves",
+   "model": null,
+   "excerpt": "Neural posterior estimation (NPE) enables rapid gravitational-wave inference, but extending pretrained models to additional physical parameters typically requires retraining."
+  },
+  {
+   "id": "2612.15859",
+   "title": "Can peculiar flows drive apparent phantom dark energy?",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-09T22:25:34Z",
+   "comment": "15 pages, 4 figures, 4 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Orlando Luongo",
+    "Marco Muccino"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "We investigate whether the Hubble tension and the departures from the $\\Lambda$CDM expansion history can be interpreted in terms of peculiar motions."
+  },
+  {
+   "id": "2612.15858",
+   "title": "A Comparison of Machine-Learning Methods to Identify Rare PeV Cosmic-Ray Photons in Simulated Fluorescence-Detector Data",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.IM",
+    "hep-ex"
+   ],
+   "published": "2026-12-09T22:23:17Z",
+   "comment": "20 pages, 5 figures, to be submitted to JHEP",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Anna Lynne Christopherson",
+    "Jamie Zvirzdin",
+    "Lucas Pavlicek",
+    "Robert John D'Avignon",
+    "Charles Jui"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "Recent detections of PeV gamma rays from Galactic sources have motivated searches for cosmic-ray photon primaries in fluorescence-detector (FD) data."
+  },
+  {
+   "id": "2612.15712",
+   "title": "Effective temperature prediction for Gaia eclipsing binaries using ensemble of random forest models",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.GA",
+    "astro-ph.IM",
+    "cs.LG"
+   ],
+   "published": "2026-12-09T19:23:57Z",
+   "comment": "16 pages, 11 figures, 5 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Maksim Gabdeev",
+    "Štafan Parimucha"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "Eclipsing binaries (EBs) are essential benchmarks for stellar physics, providing precise measurements of stellar masses and radii while serving as vital indicators for the cosmic distance scale."
+  },
+  {
+   "id": "2612.15691",
+   "title": "Deep H$\\alpha$ Imaging Survey of IC 348 with the Hubble Space Telescope: II. Demographics of Accreting Protoplanets on Wide Orbits",
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-09T19:09:14Z",
+   "comment": "Accepted for publication in The Astronomical Journal (AJ)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Lillian Jiang",
+    "Brendan P. Bowler",
+    "Yifan Zhou",
+    "Adam L. Kraus",
+    "Sean M. Andrews",
+    "Gregory J. Herczeg"
+   ],
+   "n_authors": 9,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "Traditional direct imaging surveys are limited by their reliance on thermal emission, potentially biasing our understanding of planet demographics at wide separations if a substantial fraction of giant planets lose energy during accretion and form with low..."
+  },
+  {
+   "id": "2612.15674",
+   "title": "Emulating Disk Ejecta from Black Hole - Neutron Star Mergers",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.SR",
+    "gr-qc",
+    "nucl-th"
+   ],
+   "published": "2026-12-09T19:00:38Z",
+   "comment": "Accepted by PRD. Emulators and training data available at https://github.com/jbardwel13/bhns-disk-emulator",
+   "journal_ref": "",
+   "doi": "10.1103/kgq4-t663",
+   "links": [
+    "https://github.com/jbardwel13/bhns-disk-emulator"
+   ],
+   "authors": [
+    "Joseph Bardwell",
+    "Rodrigo Fernández"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "The accretion disk that forms in neutron star (NS) mergers is a major source of ejecta for the kilonova transient."
+  },
+  {
+   "id": "2612.15670",
+   "title": "From Halos to Galaxies. XIV: Why Central Pure Disk Galaxies Survive: Halo Mass, Disk Stability, and Weak Quenching Pathways",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-09T19:00:08Z",
+   "comment": "21 pages, 7 figures. Accepted for publication in The Astrophysical Journal",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Xingye Zhu",
+    "Yingjie Peng",
+    "Dingyi Zhao",
+    "Luis C. Ho",
+    "Houjun Mo",
+    "Fangzhou Jiang"
+   ],
+   "n_authors": 24,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "Pure disk (bulgeless) galaxies are structurally extreme systems whose origin remains unclear in hierarchical galaxy formation."
+  },
+  {
+   "id": "2612.15637",
+   "title": "Bridging Imaging and Spectroscopy: A Probabilistic Multi-Modal Framework for Galaxy Property Inference",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.GA",
+    "cs.LG"
+   ],
+   "published": "2026-12-09T19:00:01Z",
+   "comment": "Submitted to A&A after internal review at LSST DESC. 18 pages, 15 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Kirill A. Grishin",
+    "Cecile Roucelle",
+    "Eric Aubourg",
+    "Alexandre Boucaud",
+    "Cyrille Rosset",
+    "Michel Aguena"
+   ],
+   "n_authors": 8,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "Recent advances in wide-area astronomical imaging surveys, such as DES, HSC-SSP, KiDS, and the current LSST, have enabled systematic cosmological studies based on large samples of galaxies and their observed properties."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-11T09:53:45+00:00",
+ "model": null
+}

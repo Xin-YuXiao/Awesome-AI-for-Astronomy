@@ -1,0 +1,141 @@
+{
+ "date": "2026-12-10",
+ "papers": [
+  {
+   "id": "2612.15243",
+   "title": "Mapping Compact Stars Through Dimensionality Reduction and Clustering",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA",
+    "astro-ph.IM",
+    "astro-ph.SR",
+    "nucl-th"
+   ],
+   "published": "2026-12-09T16:23:27Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "D. Neraki",
+    "Th. Diakonidis",
+    "Ch.C. Moustakidis"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "In previous work, we demonstrated that supervised machine-learning methods can distinguish hadronic and quark-star configurations with high accuracy."
+  },
+  {
+   "id": "2612.15198",
+   "title": "Large Language Models in Fast Radio Burst Cosmology: A Multi-Agent Search for Dispersion Measure Distributions",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-09T15:54:32Z",
+   "comment": "15 pages, 5 figures, 3 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Tian-Yang Sun",
+    "Ji-Guo Zhang",
+    "Wan-Peng Sun",
+    "Tian-Nuo Li",
+    "He Wang",
+    "Jing-Fei Zhang"
+   ],
+   "n_authors": 7,
+   "relevant": null,
+   "summary": "",
+   "topic": "Radio Astronomy",
+   "model": null,
+   "excerpt": "Fast radio bursts probe cosmic baryons through their dispersion measures, but the inference depends on models of the free-electron columns in host galaxies and the intergalactic medium."
+  },
+  {
+   "id": "2612.14579",
+   "title": "A Transformer for Wide-Field Star Identification and Astrometric Initialization",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-09T08:45:49Z",
+   "comment": "Submitted to RASTI",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Zhenye Li",
+    "Cunshi Wang",
+    "Tongyu Liu",
+    "Jifeng Liu",
+    "Song Wang"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "Astrometric Initialization requires reliable associations between detected stars and catalog sources, which is challenging for wide-angle images with unknown camera characteristics and pointing."
+  },
+  {
+   "id": "2612.14067",
+   "title": "Probing the Diffuse Gamma-Ray Background with Neural Posterior Estimation and AEGIS",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-08T22:51:19Z",
+   "comment": "19 pages, 5 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Ian DSouza",
+    "Katharena Christy",
+    "Eric J. Baxter",
+    "Chris Gordon",
+    "Jason Kumar"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "Simulation-Based Inference",
+   "model": null,
+   "excerpt": "We present a mock analysis of the diffuse gamma-ray background (DGRB) using neural posterior estimation (NPE), a form of simulation-based inference."
+  },
+  {
+   "id": "2612.13838",
+   "title": "Machine learning methods for astronomical time series analysis",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-08T19:00:13Z",
+   "comment": "73 pages, 12 figures, to be published in \"The Astronomy and Astrophysics Review\"",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Laurent Eyer",
+    "Nicholas Chornay"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "One way to understand and unveil the mysteries of the Universe is to observe the same set of sources several times."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-11T09:53:45+00:00",
+ "model": null
+}

@@ -3,41 +3,29 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 58,
+ "count": 77,
  "topics": {
-  "Galaxies": 9,
-  "Time-Domain Astronomy and Transients": 8,
+  "Galaxies": 11,
+  "Time-Domain Astronomy and Transients": 9,
+  "Cosmology and Large-Scale Structure": 7,
+  "Stars and Stellar Spectroscopy": 7,
+  "High-Energy Astrophysics and Astroparticle Physics": 6,
   "Solar Physics and Heliophysics": 6,
-  "Cosmology and Large-Scale Structure": 4,
-  "Simulation-Based Inference": 4,
+  "Simulation-Based Inference": 5,
+  "Gravitational Waves": 4,
   "Planetary Science and Small Bodies": 4,
   "Foundation Models and Representation Learning": 4,
-  "Gravitational Waves": 3,
   "Gravitational Lensing": 3,
   "Benchmarks": 3,
   "Agents and Retrieval Systems": 3,
-  "High-Energy Astrophysics and Astroparticle Physics": 2,
   "Exoplanets": 2,
   "Datasets": 1,
-  "Stars and Stellar Spectroscopy": 1,
-  "Source Detection, Deblending and Image Simulation": 1
+  "Source Detection, Deblending and Image Simulation": 1,
+  "Radio Astronomy": 1
  },
- "overview": "December 2026 centred on Gaia DR4: unsupervised and supervised classifiers, including MACCHININOS cascades, assigned variability classes to hundreds of millions of sources. Strong lensing advanced through a multi-stage Euclid DR1 search yielding 4,432 candidates, survey-agnostic transformers, and LensFusion diffusion reconstruction. Simulation-based inference and emulators covered JWST hot-Jupiter spectra, neutron-star pulse profiles, 21-cm heating, weak lensing and Mars climate. New benchmarks included PhyTS for weak-signal physics time series and LensAudit for auditing lensing agents; gwskills packaged gravitational-wave agent skills.",
- "themes": [
-  "Gaia DR4 variability classification",
-  "Strong-lensing search and reconstruction",
-  "Simulation-based inference and emulators",
-  "Physics benchmarks and agent skills",
-  "Time-domain and solar machine learning"
- ],
- "highlights": [
-  "2612.10394",
-  "2612.04426",
-  "2612.10219",
-  "2612.03624",
-  "2612.05281",
-  "2612.10543"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-09T05:35:42+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-11T09:53:45+00:00"
 }
