@@ -3,29 +3,43 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 77,
+ "count": 73,
  "topics": {
-  "Galaxies": 11,
-  "Time-Domain Astronomy and Transients": 9,
-  "Cosmology and Large-Scale Structure": 7,
-  "Stars and Stellar Spectroscopy": 7,
+  "Galaxies": 9,
+  "Time-Domain Astronomy and Transients": 8,
+  "Simulation-Based Inference": 6,
   "High-Energy Astrophysics and Astroparticle Physics": 6,
   "Solar Physics and Heliophysics": 6,
-  "Simulation-Based Inference": 5,
+  "Cosmology and Large-Scale Structure": 5,
+  "Foundation Models and Representation Learning": 5,
   "Gravitational Waves": 4,
   "Planetary Science and Small Bodies": 4,
-  "Foundation Models and Representation Learning": 4,
+  "Agents and Retrieval Systems": 4,
   "Gravitational Lensing": 3,
   "Benchmarks": 3,
-  "Agents and Retrieval Systems": 3,
+  "Stars and Stellar Spectroscopy": 3,
   "Exoplanets": 2,
-  "Datasets": 1,
+  "Datasets": 2,
   "Source Detection, Deblending and Image Simulation": 1,
-  "Radio Astronomy": 1
+  "Observing and Instrumentation": 1,
+  "Surveys and Reviews": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-11T09:53:45+00:00"
+ "overview": "December's work is dominated by Gaia DR4: unsupervised latent compression of 101.8 million variables, supervised classification of 278 million candidates, and cascade validation of rare RR Lyrae and gamma Doradus subtypes. Strong lensing scaled up with a multi-stage Euclid DR1 search yielding 4,432 candidates and diffusion-prior joint mass/light/source reconstruction. Simulation-based inference moved toward amortization and reuse: truncated sequential NPE for pulse profiles, millisecond exoplanet retrievals, and low-rank adapters extending pretrained gravitational-wave estimators. Benchmarks (PhyTS, LensAudit), LLM-agent workflows, and simulation-to-data domain adaptation for CTAO LST-1 round out the period.",
+ "themes": [
+  "Gaia DR4 variability classification and latent representations",
+  "Amortized and reusable simulation-based inference",
+  "Strong-lens searches and physics-informed reconstruction",
+  "Benchmarks and evaluation of scientific AI agents",
+  "Simulation-to-observation domain adaptation"
+ ],
+ "highlights": [
+  "2612.10394",
+  "2612.04426",
+  "2612.10219",
+  "2612.00087",
+  "2611.40777",
+  "2612.16172"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-11T10:41:07+00:00"
 }

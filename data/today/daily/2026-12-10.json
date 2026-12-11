@@ -23,11 +23,10 @@
     "Ch.C. Moustakidis"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "In previous work, we demonstrated that supervised machine-learning methods can distinguish hadronic and quark-star configurations with high accuracy."
+   "relevant": true,
+   "summary": "Clustering with UMAP and Gaussian mixtures separates hadronic and quark-star configurations from 37,528 equations-of-state models, reaching 98.69% accuracy and ARI 0.948.",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.15198",
@@ -50,11 +49,10 @@
     "Jing-Fei Zhang"
    ],
    "n_authors": 7,
-   "relevant": null,
-   "summary": "",
-   "topic": "Radio Astronomy",
-   "model": null,
-   "excerpt": "Fast radio bursts probe cosmic baryons through their dispersion measures, but the inference depends on models of the free-electron columns in host galaxies and the intergalactic medium."
+   "relevant": true,
+   "summary": "A two-agent large language model framework proposes and checks dispersion-measure models for 120 localized fast radio bursts, raising log evidence by 7.69 over the reference intergalactic distribution.",
+   "topic": "Agents and Retrieval Systems",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.14579",
@@ -76,11 +74,10 @@
     "Song Wang"
    ],
    "n_authors": 5,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "Astrometric Initialization requires reliable associations between detected stars and catalog sources, which is challenging for wide-angle images with unknown camera characteristics and pointing."
+   "relevant": true,
+   "summary": "Transformer models predict catalog star identifiers for wide-field astrometric initialization, achieving 95–96% accuracy and cutting WCS pipeline runtime by 52–70% versus Astrometry.net.",
+   "topic": "Observing and Instrumentation",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.14067",
@@ -104,11 +101,10 @@
     "Jason Kumar"
    ],
    "n_authors": 5,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Neural posterior estimation separates dark matter subhalo emission from Poisson background in mock diffuse gamma-ray data, tightening constraints about six times versus approximate Bayesian computation.",
    "topic": "Simulation-Based Inference",
-   "model": null,
-   "excerpt": "We present a mock analysis of the diffuse gamma-ray background (DGRB) using neural posterior estimation (NPE), a form of simulation-based inference."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.13838",
@@ -128,11 +124,10 @@
     "Nicholas Chornay"
    ],
    "n_authors": 2,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "One way to understand and unveil the mysteries of the Universe is to observe the same set of sources several times."
+   "relevant": true,
+   "summary": "Review of machine-learning methods for multi-epoch astronomical time-series photometry, centered on Gaia variable-star catalogues and major surveys.",
+   "topic": "Surveys and Reviews",
+   "model": "deepseek-flash"
   }
  ],
  "excluded": [],
