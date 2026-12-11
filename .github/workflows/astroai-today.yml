@@ -10,23 +10,21 @@ on:
     branches: [main]
     paths:
       - .github/astroai-today.trigger
-  # arXiv announces new papers at 20:00 US Eastern time (00:00 or 01:00 UTC). GitHub often starts
-  # scheduled runs hours late, so the workflow is scheduled every hour and the first run in DeepSeek
-  # off-peak hours after the announcement does the work. Peak pricing applies 01:00-04:00 and
-  # 06:00-10:00 UTC on weekdays; a run in those hours exits before calling the model, and a run
-  # with nothing new commits nothing.
+  # GitHub may delay or drop scheduled runs, so keep hourly triggers and a rolling
+  # seven-day harvest window. Peak pricing only defers model enrichment: arXiv collection
+  # proceeds at any hour, and a later off-peak run fills in provisional summaries.
   schedule:
     - cron: "7 * * * *"
   workflow_dispatch:
     inputs:
       backfill:
-        description: Collect the last N days (first run only)
+        description: Collect at least the last seven days, or N days if greater
         default: "0"
       lookup:
         description: Only print arXiv metadata for these comma-separated ids
         default: ""
       force:
-        description: Run even during DeepSeek peak hours
+        description: Allow model calls during DeepSeek peak hours
         type: boolean
         default: false
 
