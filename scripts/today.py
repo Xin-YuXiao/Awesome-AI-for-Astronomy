@@ -769,9 +769,9 @@ def period_papers(start, end):
 def digest(writer, kind, key, start, end, final, context=""):
     path = DATA / kind / f"{key}.json"
     old = load(path)
-    if old and old.get("final") and (old.get("overview") or not writer.name):
-        return
     papers = period_papers(start, end)
+    if old and old.get("final") and old.get("count") == len(papers) and (old.get("overview") or not writer.name):
+        return
     if not papers:
         return
     topics = {}
@@ -838,10 +838,11 @@ def lookup(ids):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--backfill", type=int, default=0, help="collect the last N days instead of the last four")
+    ap.add_argument("--backfill", type=int, default=0, help="collect at least the last seven days, or N days if greater")
     ap.add_argument("--lookup", help="comma-separated arXiv ids to print; nothing is written")
     ap.add_argument("--date", help="file today's papers under this date (YYYY-MM-DD) instead of the current UTC date")
-    ap.add_argument("--force", action="store_true", help="run even during DeepSeek peak hours")
+    ap.add_argument("--force", action="store_true", help="allow model calls even during DeepSeek peak hours")
+    ap.add_argument("--collect-only", action="store_true", help="collect papers without calling language models or Semantic Scholar")
     args = ap.parse_args()
 
     if args.lookup:
@@ -852,16 +853,23 @@ def main():
     writer = Writer()
     thinking = f", reasoning effort {writer.effort}" if writer.name and writer.openai and "deepseek.com" in writer.base else ""
     print(f"model: {writer.name or 'none'}{thinking}")
-    if writer.name and writer.openai and "deepseek.com" in writer.base and deepseek_peak() and not args.force:
-        print("DeepSeek peak hours (01:00-04:00 and 06:00-10:00 UTC on weekdays): nothing is done in this run, "
-              "and the next off-peak run collects the papers.")
-        return
-    window = max(args.backfill, 4)
+    model_configured = bool(writer.name)
+    defer_model = args.collect_only or (
+        writer.name and writer.openai and "deepseek.com" in writer.base
+        and deepseek_peak() and not args.force
+    )
+    if defer_model:
+        print("Collection-only mode: harvest arXiv now; defer model screening and summaries to a later run.")
+        writer.name = None
+    window = max(args.backfill, 7)
     since = (today - dt.timedelta(days=window)).isoformat()
     known = known_ids()
-    new = [p for p in candidates(since, today.isoformat(), loose=bool(writer.name)) if p["id"] not in known]
+    # Retain the loose screen when a model is configured, even if its calls are deferred.
+    # The provisional records have relevant=null and can be screened again off-peak.
+    new = [p for p in candidates(since, today.isoformat(), loose=model_configured) if p["id"] not in known]
     print(f"{len(new)} new candidate papers since {since}")
-    assess(writer, new)
+    if writer.name:
+        assess(writer, new)
     # Papers are filed under the date of the arXiv listing that announced them.
     now = dt.datetime.now(dt.timezone.utc)
     by_day = {}
@@ -871,9 +879,20 @@ def main():
             by_day.setdefault(day, []).append(p)
     for day, papers in sorted(by_day.items()):
         print("wrote", write_day(day, papers, writer))
-    resummarise(writer, days=max(7, args.backfill))
-    refresh_tldrs()
-    digests(writer, today)
+    # Optional enrichment must not prevent collected records from reaching the data commit.
+    if not defer_model:
+        try:
+            resummarise(writer, days=max(14, args.backfill))
+        except Exception as exc:
+            print(f"warning: deferred model enrichment failed ({exc}); collection is retained", file=sys.stderr)
+        try:
+            refresh_tldrs()
+        except Exception as exc:
+            print(f"warning: Semantic Scholar enrichment failed ({exc}); collection is retained", file=sys.stderr)
+    try:
+        digests(writer, today)
+    except Exception as exc:
+        print(f"warning: digest refresh failed ({exc}); collection is retained", file=sys.stderr)
 
 
 if __name__ == "__main__":
