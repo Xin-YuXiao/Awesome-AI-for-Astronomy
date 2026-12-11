@@ -1,2 +1,2 @@
-2026-12-08
-Trigger the off-peak AstroAI Today collection for the latest arXiv announcement.
+2026-12-11
+Recover missed arXiv announcements with peak-hour-safe collection and the seven-day rolling window.
