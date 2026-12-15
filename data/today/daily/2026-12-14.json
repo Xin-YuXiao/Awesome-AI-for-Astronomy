@@ -146,6 +146,62 @@
    "summary": "Edelweiss uses a normalizing flow conditioned on residuals to propose sources in reversible-jump sampling of overlapping LISA Galactic binaries, recovering exact posteriors in benchmark tests.",
    "topic": "Gravitational Waves",
    "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.19127",
+   "title": "Solar Radio Burst Detection Based on Multi-Prototype Guided Semi-Supervised DETR",
+   "primary": "cs.CV",
+   "categories": [
+    "cs.CV",
+    "astro-ph.IM",
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-05T12:13:18Z",
+   "comment": "32 pages, 12 figures",
+   "journal_ref": "",
+   "doi": "10.1007/s11207-026-02786-z",
+   "links": [],
+   "authors": [
+    "Qiao Cheng",
+    "Hao Zhou",
+    "Hao Wu",
+    "Liang Dong",
+    "Guowu Yuan"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "A multi-prototype-guided semi-supervised detection transformer identifies solar radio bursts in spectrometer spectra, reaching 87.9% mAP50 and improving recall from 83.3% to 91.7%.",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.19091",
+   "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "astro-ph.IM",
+    "astro-ph.SR",
+    "cs.CV"
+   ],
+   "published": "2026-11-16T16:05:44Z",
+   "comment": "Accepted at NeurIPS 2026",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Sujit Roy",
+    "Johannes Schmude",
+    "Ata Akbari Asanjan",
+    "Thorsten Kurth",
+    "Rohit Lal",
+    "Kshitiz Mandal"
+   ],
+   "n_authors": 16,
+   "relevant": true,
+   "summary": "A 4K-resolution multimodal vision foundation model trained on 15 years of SDO data scales beyond 3 million tokens for heliophysics reconstruction and downstream tasks.",
+   "topic": "Foundation Models and Representation Learning",
+   "model": "deepseek-flash"
   }
  ],
  "excluded": [
@@ -154,6 +210,6 @@
    "title": "Conditional random field sampling for high-redshift extensions of lightcone simulations with application to CMB lensing"
   }
  ],
- "updated": "2026-12-14T07:43:05+00:00",
- "model": null
+ "updated": "2026-12-15T04:57:24+00:00",
+ "model": "deepseek-flash"
 }

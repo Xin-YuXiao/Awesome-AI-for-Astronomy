@@ -3,43 +3,43 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 80,
+ "count": 87,
  "topics": {
   "Galaxies": 10,
-  "Time-Domain Astronomy and Transients": 8,
-  "Solar Physics and Heliophysics": 8,
+  "Time-Domain Astronomy and Transients": 9,
+  "Solar Physics and Heliophysics": 9,
+  "Cosmology and Large-Scale Structure": 8,
   "Gravitational Waves": 6,
-  "Cosmology and Large-Scale Structure": 6,
   "Simulation-Based Inference": 6,
   "High-Energy Astrophysics and Astroparticle Physics": 6,
-  "Foundation Models and Representation Learning": 5,
-  "Planetary Science and Small Bodies": 4,
+  "Foundation Models and Representation Learning": 6,
+  "Planetary Science and Small Bodies": 5,
   "Agents and Retrieval Systems": 4,
   "Gravitational Lensing": 3,
+  "Exoplanets": 3,
   "Benchmarks": 3,
   "Stars and Stellar Spectroscopy": 3,
-  "Exoplanets": 2,
   "Datasets": 2,
   "Source Detection, Deblending and Image Simulation": 2,
   "Observing and Instrumentation": 1,
   "Surveys and Reviews": 1
  },
- "overview": "December work is dominated by Gaia DR4 variability: autoencoder latent spaces, hierarchical classifiers and ResNet models assign variability types across hundreds of millions of sources. Simulation-based inference and normalizing flows appear in gravitational-wave, pulsar, exoplanet-atmosphere, gamma-ray and weak-lensing analyses. Neural operators and convolutional-Transformer models target solar wind and CMB reconstruction, while strong-lensing searches and reconstruction use diffusion priors and multi-stage classifiers on Euclid DR1 and SLACS. New resources include the PhyTS and LensAudit benchmarks, ContrAst multimodal representations, Euclid DR1 lens candidates and DESI transient classifications.",
+ "overview": "December is dominated by Gaia DR4 variability work: autoencoder latent spaces, TabPFN/XGBoost cascades and ResNet classifiers for hundreds of millions of variable sources. Simulation-based inference and learned surrogates target neutron-star pulse profiles, exoplanet atmospheres, 21-cm heating, pulsar-timing backgrounds and CMB lensing, while strong-lensing work combines diffusion priors, survey-agnostic transformers and a Euclid DR1 candidate search. Heliophysics adds Surya 2.0 and solar-wind neural operators; benchmarks and agent tools include PhyTS, LensAudit, gwskills and a Rubin Real/Bogus classifier.",
  "themes": [
-  "Gaia DR4 variability classification and latent representations",
-  "Simulation-based inference and normalizing flows",
-  "Strong-lensing search and reconstruction",
-  "Solar, CMB and time-series neural reconstruction",
-  "Agent benchmarks and multimodal representations"
+  "Gaia DR4 variable-source classification",
+  "Simulation-based inference and learned surrogates",
+  "Strong-lensing reconstruction and candidate searches",
+  "Solar and heliospheric foundation models",
+  "Agent benchmarks and validation"
  ],
  "highlights": [
   "2612.10394",
+  "2612.19091",
+  "2612.10543",
   "2612.04426",
-  "2612.03624",
-  "2612.04532",
-  "2612.16172",
-  "2612.10219"
+  "2612.10219",
+  "2612.17547"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-14T10:40:38+00:00"
+ "updated": "2026-12-15T04:57:27+00:00"
 }

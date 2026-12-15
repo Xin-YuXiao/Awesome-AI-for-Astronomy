@@ -1,0 +1,136 @@
+{
+ "date": "2026-12-15",
+ "papers": [
+  {
+   "id": "2612.21029",
+   "title": "Halo Mass Prediction Across Multi-Scale Cosmological Simulations with Domain-Adaptive GNNs",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "physics.data-an"
+   ],
+   "published": "2026-12-13T18:08:42Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Abdelrahman Helal",
+    "Karla Tame Narvaez",
+    "Aleksandra Ćiprijanović"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Domain-adaptive graph neural networks transfer halo-mass prediction between cosmological simulations, reducing average error by ~50% on an unlabeled target suite.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.20407",
+   "title": "Gas concentration reduces scatter in Sunyaev-Zel'dovich and gas-mass proxies for galaxy cluster masses in MillenniumTNG",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-13T04:14:55Z",
+   "comment": "26 pages, 13 figures. Accepted in ML4PS workshop, 2026. Code: https://github.com/ChaseE-17/mtng-cluster-mass-proxies",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/ChaseE-17/mtng-cluster-mass-proxies"
+   ],
+   "authors": [
+    "Chase Enlowsmith",
+    "Digvijay Wadekar",
+    "Tibor Rothschild",
+    "Leander Thiele",
+    "Daisuke Nagai"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "Random forests, symbolic regression and an LLM agent identify gas concentration as reducing scatter in Sunyaev-Zel'dovich and gas-mass cluster mass proxies in MillenniumTNG.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.20405",
+   "title": "Mars-ENS: a lightweight ensemble model for probabilistic weather and dust forecasts on Mars",
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "astro-ph.EP",
+    "physics.ao-ph"
+   ],
+   "published": "2026-12-13T04:02:04Z",
+   "comment": "22 pages, 11 figures, 1 table",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Minjong Cheon"
+   ],
+   "n_authors": 1,
+   "relevant": true,
+   "summary": "A 20-million-parameter ensemble emulator trained on OpenMARS predicts Martian winds, temperature and dust up to 10 sols, outperforming persistence and neural baselines probabilistically.",
+   "topic": "Planetary Science and Small Bodies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.19266",
+   "title": "Deep-learning recovery of the projected shapes of transiting objects from light curves",
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-11T19:00:19Z",
+   "comment": "23 pages, 18 figures, submitted to ApJ",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Gitika Shukla",
+    "Vikram Khaire",
+    "Obasho M.",
+    "Shambhavi Jaiswal",
+    "Abraham Mathews",
+    "Isabel Angelo"
+   ],
+   "n_authors": 7,
+   "relevant": true,
+   "summary": "A convolutional neural network trained on simulated transit light curves reconstructs projected object shapes and flags non-circular transits, including an exocomet and Kepler planets.",
+   "topic": "Exoplanets",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.19241",
+   "title": "Identifying Two Branches behind Type Ia Supernovae with Unsupervised Machine Learning",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA",
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-11T19:00:00Z",
+   "comment": "22 pages, 10 figures, 2 tables. submitted",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Kohki Uno",
+    "Keiichi Maeda",
+    "Mao Ogawa"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "UMAP and HDBSCAN clustering of 119 Type Ia supernova spectra identifies two normal-velocity subpopulations with distinct host environments, decline rates and possible progenitor sequences.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-15T04:57:24+00:00",
+ "model": "deepseek-flash"
+}
