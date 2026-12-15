@@ -3888,6 +3888,9 @@ sections:
   - name: MuyGPyS
     url: https://github.com/LLNL/MuyGPyS
     desc: provides scalable Gaussian process estimation used for star-galaxy separation.
+  - name: NEB
+    url: https://github.com/SilasEigen/neb
+    desc: trains 1D CNN classifiers for Kepler and TESS light curve signals through proof-of-work mining; model snapshots are on Hugging Face.
   - name: ParSNIP
     url: https://github.com/kboone/parsnip
     desc: builds generative models of transient light curves with physics-enabled deep learning.

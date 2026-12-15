@@ -17,7 +17,7 @@
 </div>
 
 > [!TIP]
-> The [searchable web page](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/) filters all 558 papers and 69 software packages by section, year, venue type, public code, model weights or data, and data modality, and shows a one-sentence summary for every paper. The full list can also be downloaded as [JSON](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/entries.json) or [CSV](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/papers.csv).
+> The [searchable web page](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/) filters all 558 papers and 70 software packages by section, year, venue type, public code, model weights or data, and data modality, and shows a one-sentence summary for every paper. The full list can also be downloaded as [JSON](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/entries.json) or [CSV](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/papers.csv).
 >
 > [AstroAI Today](https://xin-yuxiao.github.io/Awesome-AI-for-Astronomy/today.html) collects new arXiv papers on machine learning in astronomy every day. A language model (DeepSeek V4.1 Flash) screens them and writes a one-line TL;DR for each paper and a TL;DR for each week and month. These papers are not reviewed; the curated list below is.
 >
@@ -874,6 +874,7 @@ Benchmarks are grouped by input type. Data and modality benchmarks provide obser
 | [MLZ](https://github.com/mgckind/MLZ) | estimates photometric redshifts with TPZ random forests. |
 | [Morpheus](https://github.com/morpheus-project/morpheus) | performs pixel-level morphological classification of astronomical images. |
 | [MuyGPyS](https://github.com/LLNL/MuyGPyS) | provides scalable Gaussian process estimation used for star-galaxy separation. |
+| [NEB](https://github.com/SilasEigen/neb) | trains 1D CNN classifiers for Kepler and TESS light curve signals through proof-of-work mining; model snapshots are on Hugging Face. |
 | [ParSNIP](https://github.com/kboone/parsnip) | builds generative models of transient light curves with physics-enabled deep learning. |
 | [PICS](https://github.com/zhuww/ubc_AI) | classifies pulsar candidates with image pattern recognition. |
 | [pmwd](https://github.com/eelregit/pmwd) | implements differentiable particle-mesh N-body simulation in JAX. |
