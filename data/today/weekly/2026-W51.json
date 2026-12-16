@@ -3,34 +3,23 @@
  "start": "2026-12-14",
  "end": "2026-12-20",
  "final": false,
- "count": 13,
+ "count": 18,
  "topics": {
-  "Solar Physics and Heliophysics": 3,
+  "Solar Physics and Heliophysics": 4,
   "Cosmology and Large-Scale Structure": 3,
-  "Galaxies": 1,
+  "Galaxies": 2,
+  "High-Energy Astrophysics and Astroparticle Physics": 2,
   "Source Detection, Deblending and Image Simulation": 1,
   "Gravitational Waves": 1,
   "Foundation Models and Representation Learning": 1,
   "Planetary Science and Small Bodies": 1,
   "Exoplanets": 1,
-  "Time-Domain Astronomy and Transients": 1
+  "Time-Domain Astronomy and Transients": 1,
+  "Stars and Stellar Spectroscopy": 1
  },
- "overview": "This period centers on physics-constrained and foundation models for solar and heliospheric data, including neural operators, spatio-temporal transformers, and Surya 2.0. Cosmology work applies neural Wiener filtering, domain-adaptive graph networks, and symbolic/LLM analysis to CMB and cluster masses. Other contributions include Rubin alert classification, LISA binary sampling, Martian weather emulation, transit-shape recovery, and unsupervised Type Ia subtyping.",
- "themes": [
-  "Heliophysics foundation models and solar-wind forecasting",
-  "Neural operators and physics-constrained reconstruction",
-  "Cosmological inference and simulation transfer",
-  "Survey alert classification and photometric redshifts",
-  "Probabilistic forecasting and Bayesian sampling"
- ],
- "highlights": [
-  "2612.19091",
-  "2612.17547",
-  "2612.17535",
-  "2612.21029",
-  "2612.20405",
-  "2612.18367"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-15T04:57:24+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-16T01:02:59+00:00"
 }

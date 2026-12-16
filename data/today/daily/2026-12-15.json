@@ -2,6 +2,111 @@
  "date": "2026-12-15",
  "papers": [
   {
+   "id": "2612.22566",
+   "title": "Discrepancy between boron-to-carbon ratio and the spectra of primary cosmic rays",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-14T15:57:18Z",
+   "comment": "13 pages, 7 figures, 5 tables. Accepted for publication in The Astrophysical Journal",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Ankit Hariram Yadav",
+    "Satyendra Thoudam"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "New space-based measurements of cosmic rays up to energies of $\\sim\\,10^5$ GeV/nucleon by the AMS-02, CALET and DAMPE experiments have revealed puzzling features in the energy spectra and secondary-to-primary flux ratios of cosmic rays."
+  },
+  {
+   "id": "2612.22531",
+   "title": "Supervised inversion of Stokes profiles in Hanle-Zeeman regime",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-14T15:43:31Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Pietro Benedusi",
+    "Melanie Tonarelli",
+    "Simone Riva",
+    "Gioele Janett",
+    "Fabio Riva",
+    "Luca Belluzzi"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "Solar Physics and Heliophysics",
+   "model": null,
+   "excerpt": "Inferring the magnetic fields of the outer solar atmosphere is a major challenge."
+  },
+  {
+   "id": "2612.22152",
+   "title": "Identifying groups and recovering their member galaxies in cluster infall regions",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-14T12:45:32Z",
+   "comment": "Accepted for publication in MNRAS. 20 pages, 17 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Rhys Jordan",
+    "Meghan E. Gray",
+    "Alfonso Aragón-Salamanca",
+    "Steven P. Bamford",
+    "Frazer R. Pearce",
+    "Roan Haggar"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "Galaxy groups in cluster infall regions are key laboratories for studying \"pre-processing\", whereby the group environment influences galaxy evolution before accretion into the cluster."
+  },
+  {
+   "id": "2612.21947",
+   "title": "Toward a Central Trigger Processor for the CTAO LST Advanced Camera",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "physics.ins-det"
+   ],
+   "published": "2026-12-14T10:41:08Z",
+   "comment": "13 pages, 10 figures. Accepted for publication in IEEE Transactions on Nuclear Science",
+   "journal_ref": "",
+   "doi": "10.1109/TNS.2026.3753192",
+   "links": [],
+   "authors": [
+    "María Molina-Delicado",
+    "Alejandro Pérez-Aguilera",
+    "Jorge Buces Sáez",
+    "Luis Ángel Tejedor Álvarez",
+    "Juan Abel Barrio Uña",
+    "Daniel Nieto Castaño"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "The Advanced Silicon Photomultiplier-based Camera for the Cherenkov Telescope Array Observatory Large-Sized Telescopes adopts a fully digital readout architecture that imposes stringent bandwidth and latency requirements on the Central Trigger Processor..."
+  },
+  {
    "id": "2612.21029",
    "title": "Halo Mass Prediction Across Multi-Scale Cosmological Simulations with Domain-Adaptive GNNs",
    "primary": "astro-ph.IM",
@@ -128,9 +233,36 @@
    "summary": "UMAP and HDBSCAN clustering of 119 Type Ia supernova spectra identifies two normal-velocity subpopulations with distinct host environments, decline rates and possible progenitor sequences.",
    "topic": "Time-Domain Astronomy and Transients",
    "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.22940",
+   "title": "SNR 0548--70.4: Mixture-Model Assessment of the Explosion Center and Implications for the Progenitor System",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA",
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-11T12:09:19Z",
+   "comment": "15 pages, 10 figures, Accepted for publication in ApJ",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Chuan-Jui Li",
+    "Wing-Ying Eaudrie Wan",
+    "Yu-Kai Lin",
+    "Kuo-Chuan Pan"
+   ],
+   "n_authors": 4,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "We develop a machine-learning-based framework to assess the explosion center of a supernova remnant (SNR) and quantify its positional uncertainty."
   }
  ],
  "excluded": [],
- "updated": "2026-12-15T04:57:24+00:00",
- "model": "deepseek-flash"
+ "updated": "2026-12-16T01:02:59+00:00",
+ "model": null
 }
