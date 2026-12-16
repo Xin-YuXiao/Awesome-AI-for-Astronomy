@@ -1,0 +1,205 @@
+{
+ "date": "2026-12-16",
+ "papers": [
+  {
+   "id": "2612.25090",
+   "title": "Learning AGN Properties from Redshift to Black Hole Mass with Low-Resolution Gaia XP Spectra",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-15T18:42:55Z",
+   "comment": "To be submitted to AAS journals; comments welcome",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Paul Gontard",
+    "Kate Storey-Fisher",
+    "Risa H. Wechsler",
+    "Andjelka Kovačević",
+    "Dragana Ilić",
+    "Nandita Das"
+   ],
+   "n_authors": 6,
+   "relevant": true,
+   "summary": "Transformer models predict AGN redshifts, luminosities, line properties and black hole masses from low-resolution Gaia XP spectra, reducing catastrophic redshift outliers about 3.5-fold versus Gaia.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.25086",
+   "title": "CMB cosmology with simulation-based inference",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-15T18:42:26Z",
+   "comment": "46 pages, 14 figures, 13 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Xing Li",
+    "Alan F. Heavens",
+    "Andrew H. Jaffe"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Simulation-based inference learns a neural likelihood for Planck PR4 high-ell temperature and polarization power spectra, recovering posteriors agreeing within 0.15 sigma with a Gaussian likelihood.",
+   "topic": "Simulation-Based Inference",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.25031",
+   "title": "Sample Size Requirements for Detecting Age Evolution of the Planet Radius Distribution",
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-15T18:16:48Z",
+   "comment": "14 pages, 2 tables, 8 figures, complete figure set included in ancillary data. Submitted to AAS journals",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Anne Dattilo",
+    "Eric B. Ford"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Simulation-based inference with a neural posterior estimator models exoplanet radius distributions and transit completeness, finding about 1,000 detected planets needed to resolve predicted age evolution.",
+   "topic": "Exoplanets",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.25004",
+   "title": "Training Convolutional Neural Networks on morphological annotations to automate the classification of double-lobed radio galaxies",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-15T18:03:29Z",
+   "comment": "Accepted for publication in RAS Techniques and Instruments (RASTI). 20 pages, 10 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "A. Alam",
+    "K. A. Pimbblet",
+    "Y. A. Gordon"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "A convolutional neural network trained on morphological annotations classifies double-lobed radio galaxies in RACS, reaching 86% accuracy and 0.92 AUC on held-out sources.",
+   "topic": "Radio Astronomy",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.23529",
+   "title": "A novel six-dimensional micro-vibration measurement platform calibrated by transfer learning DNN",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-15T01:17:34Z",
+   "comment": "13 pages, 18 figures, 4 tables, publised in Measurement 2025",
+   "journal_ref": "",
+   "doi": "10.1016/j.measurement.2025.117206",
+   "links": [],
+   "authors": [
+    "Haodong Cui",
+    "Mingming Xu",
+    "Jiangpei Dou"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "A six-dimensional micro-vibration measurement platform using five piezoelectric sensors is calibrated by transfer-learning deep neural networks, accurately measuring generalized forces from 10 to 600 Hz.",
+   "topic": "Observing and Instrumentation",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.23227",
+   "title": "JADES: How Star Formation Histories Trend with Large-Scale Environment Across 0.1 < z < 14",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-14T19:30:36Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Tristen Shields",
+    "Yongda Zhu",
+    "Marcia Rieke",
+    "Andrew J. Bunker",
+    "Qiao Duan",
+    "Kevin Hainline"
+   ],
+   "n_authors": 8,
+   "relevant": true,
+   "summary": "Simulation-based SED fitting of about 105,000 JADES GOODS-S galaxies with JWST/NIRCam photometry finds stellar mass, quenching and star-formation burstiness trends with large-scale environment across redshift.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.23151",
+   "title": "pop-cosmos: Bayesian spectral energy distribution modeling for all KiDS weak-lensing sources",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-14T19:00:06Z",
+   "comment": "15 pages, 9 figures. For submission to ApJ. Results available at https://doi.org/10.5281/zenodo.25056416 and https://doi.org/10.5281/zenodo.25055168",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Stephen Thorp",
+    "Anik Halder",
+    "Hiranya V. Peiris",
+    "Gurjeet Jagwani",
+    "Boris Leistedt",
+    "Daniel J. Mortlock"
+   ],
+   "n_authors": 11,
+   "relevant": true,
+   "summary": "Neural-emulator Bayesian SED fitting with pop-cosmos prior yields redshift and stellar-population posteriors for 62 million KiDS weak-lensing sources, reducing scatter and catastrophic outliers versus BPZ.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.24580",
+   "title": "A Machine Learning Approach to Meteorite Spectral Classification",
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "cs.LG"
+   ],
+   "published": "2026-12-14T05:46:23Z",
+   "comment": "16 pages, 5 figures, 3 tables. Submitted to PSJ",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Tanish Parida",
+    "Sulagna Saha",
+    "Thomas H. Burbine",
+    "M. Darby Dyar"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Machine-learning classifiers including ROCKET distinguish 16 meteorite groups in 1,310 RELAB reflectance spectra, reaching 0.812 balanced accuracy with PCA augmentation.",
+   "topic": "Planetary Science and Small Bodies",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-16T12:16:30+00:00",
+ "model": "deepseek-flash"
+}

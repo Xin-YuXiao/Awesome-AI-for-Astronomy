@@ -3,23 +3,38 @@
  "start": "2026-12-14",
  "end": "2026-12-20",
  "final": false,
- "count": 18,
+ "count": 25,
  "topics": {
+  "Galaxies": 5,
   "Solar Physics and Heliophysics": 4,
   "Cosmology and Large-Scale Structure": 3,
-  "Galaxies": 2,
-  "High-Energy Astrophysics and Astroparticle Physics": 2,
+  "Observing and Instrumentation": 2,
+  "Planetary Science and Small Bodies": 2,
+  "Exoplanets": 2,
   "Source Detection, Deblending and Image Simulation": 1,
   "Gravitational Waves": 1,
   "Foundation Models and Representation Learning": 1,
-  "Planetary Science and Small Bodies": 1,
-  "Exoplanets": 1,
   "Time-Domain Astronomy and Transients": 1,
-  "Stars and Stellar Spectroscopy": 1
+  "High-Energy Astrophysics and Astroparticle Physics": 1,
+  "Simulation-Based Inference": 1,
+  "Radio Astronomy": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-16T01:02:59+00:00"
+ "overview": "Heliophysics work centers on physics-constrained neural operators, convolutional-transformers and the Surya 2.0 multimodal SDO foundation model. Cosmology uses neural Wiener filtering, simulation-based inference for Planck spectra and domain-adaptive GNNs; survey pipelines apply photo-z, emulator-based SED fitting and CNNs to WAVES, KiDS, Rubin and RACS data.",
+ "themes": [
+  "Solar and heliophysics foundation models",
+  "Simulation-based cosmological inference",
+  "Survey-scale photometric redshifts and SED fitting",
+  "Transient and radio source classification",
+  "Graph and domain-adaptive models for structure"
+ ],
+ "highlights": [
+  "2612.19091",
+  "2612.25086",
+  "2612.18551",
+  "2612.18367",
+  "2612.23151",
+  "2612.17547"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-16T12:16:53+00:00"
 }

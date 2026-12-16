@@ -2,29 +2,6 @@
  "date": "2026-12-15",
  "papers": [
   {
-   "id": "2612.22566",
-   "title": "Discrepancy between boron-to-carbon ratio and the spectra of primary cosmic rays",
-   "primary": "astro-ph.HE",
-   "categories": [
-    "astro-ph.HE"
-   ],
-   "published": "2026-12-14T15:57:18Z",
-   "comment": "13 pages, 7 figures, 5 tables. Accepted for publication in The Astrophysical Journal",
-   "journal_ref": "",
-   "doi": "",
-   "links": [],
-   "authors": [
-    "Ankit Hariram Yadav",
-    "Satyendra Thoudam"
-   ],
-   "n_authors": 2,
-   "relevant": null,
-   "summary": "",
-   "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "New space-based measurements of cosmic rays up to energies of $\\sim\\,10^5$ GeV/nucleon by the AMS-02, CALET and DAMPE experiments have revealed puzzling features in the energy spectra and secondary-to-primary flux ratios of cosmic rays."
-  },
-  {
    "id": "2612.22531",
    "title": "Supervised inversion of Stokes profiles in Hanle-Zeeman regime",
    "primary": "astro-ph.SR",
@@ -45,11 +22,10 @@
     "Luca Belluzzi"
    ],
    "n_authors": 6,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Supervised neural network inverts Ca I 4227 scattering polarization Stokes profiles from synthetic TRIP data to recover stratified solar magnetic fields with uncertainty estimates.",
    "topic": "Solar Physics and Heliophysics",
-   "model": null,
-   "excerpt": "Inferring the magnetic fields of the outer solar atmosphere is a major challenge."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.22152",
@@ -72,11 +48,10 @@
     "Roan Haggar"
    ],
    "n_authors": 6,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Random forest classifier identifies group central galaxies in simulated cluster infall regions, followed by friends-of-friends membership recovery, achieving 78% completeness and 89% purity.",
    "topic": "Galaxies",
-   "model": null,
-   "excerpt": "Galaxy groups in cluster infall regions are key laboratories for studying \"pre-processing\", whereby the group environment influences galaxy evolution before accretion into the cluster."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.21947",
@@ -100,11 +75,10 @@
     "Daniel Nieto Castaño"
    ],
    "n_authors": 6,
-   "relevant": null,
-   "summary": "",
-   "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "The Advanced Silicon Photomultiplier-based Camera for the Cherenkov Telescope Array Observatory Large-Sized Telescopes adopts a fully digital readout architecture that imposes stringent bandwidth and latency requirements on the Central Trigger Processor..."
+   "relevant": true,
+   "summary": "CNN-based trigger algorithm implemented on FPGA for CTAO LST camera achieves sub-2-microsecond latency and 10 Gbps optical link performance for the central trigger processor prototype.",
+   "topic": "Observing and Instrumentation",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.21029",
@@ -255,14 +229,18 @@
     "Kuo-Chuan Pan"
    ],
    "n_authors": 4,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "We develop a machine-learning-based framework to assess the explosion center of a supernova remnant (SNR) and quantify its positional uncertainty."
+   "relevant": true,
+   "summary": "Gaussian mixture-model decomposition of Hα brightness maps estimates the explosion center and positional uncertainty of supernova remnant SNR 0548−70.4, constraining surviving companion candidates.",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": "deepseek-flash"
   }
  ],
- "excluded": [],
+ "excluded": [
+  {
+   "id": "2612.22566",
+   "title": "Discrepancy between boron-to-carbon ratio and the spectra of primary cosmic rays"
+  }
+ ],
  "updated": "2026-12-16T01:02:59+00:00",
  "model": null
 }
