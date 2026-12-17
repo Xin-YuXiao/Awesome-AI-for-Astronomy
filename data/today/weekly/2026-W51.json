@@ -7,23 +7,36 @@
  "topics": {
   "Galaxies": 6,
   "Solar Physics and Heliophysics": 4,
-  "Cosmology and Large-Scale Structure": 3,
+  "Cosmology and Large-Scale Structure": 4,
   "Gravitational Waves": 3,
-  "Time-Domain Astronomy and Transients": 3,
-  "Source Detection, Deblending and Image Simulation": 2,
-  "Observing and Instrumentation": 2,
+  "Observing and Instrumentation": 3,
+  "Foundation Models and Representation Learning": 2,
   "Planetary Science and Small Bodies": 2,
   "Exoplanets": 2,
-  "High-Energy Astrophysics and Astroparticle Physics": 2,
-  "Foundation Models and Representation Learning": 1,
+  "Agents and Retrieval Systems": 2,
+  "Source Detection, Deblending and Image Simulation": 1,
+  "Time-Domain Astronomy and Transients": 1,
+  "High-Energy Astrophysics and Astroparticle Physics": 1,
   "Simulation-Based Inference": 1,
   "Radio Astronomy": 1,
-  "Stars and Stellar Spectroscopy": 1,
-  "Agents and Retrieval Systems": 1
+  "Benchmarks": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-17T09:42:29+00:00"
+ "overview": "Work centers on foundation models for solar (SDO) and time-domain (ZTF) data, simulation-based inference for CMB and exoplanet demographics, and neural emulators and classifiers for cosmology, clusters and survey processing. New catalogues and pipelines target WAVES, KiDS (62M SED posteriors), Euclid anomalies and Rubin Real/Bogus; LISA binary sampling and Mars weather emulation also advance.",
+ "themes": [
+  "Heliophysics and time-domain foundation models",
+  "Simulation-based and neural posterior inference",
+  "Survey classification, anomaly detection and catalogues",
+  "Graph and domain-adaptive models for cosmology and galaxies",
+  "Gravitational-wave and planetary emulation and sampling"
+ ],
+ "highlights": [
+  "2612.19091",
+  "2612.26645",
+  "2612.17547",
+  "2612.23151",
+  "2612.25535",
+  "2612.25086"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-17T16:29:59+00:00"
 }

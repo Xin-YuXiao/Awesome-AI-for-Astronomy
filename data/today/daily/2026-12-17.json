@@ -22,11 +22,10 @@
     "Anarya Ray"
    ],
    "n_authors": 5,
-   "relevant": null,
-   "summary": "",
-   "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "The neutron star equation of state (EoS) can be probed through observations of binary neutron star coalescences in gravitational waves (GWs), as well as through electromagnetic (EM) observations of pulsars."
+   "relevant": true,
+   "summary": "Normalizing-flow likelihood approximation in GWXtreme speeds neutron-star equation-of-state inference from gravitational-wave and electromagnetic data while recovering identical constraints.",
+   "topic": "Gravitational Waves",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.27122",
@@ -49,11 +48,10 @@
     "Martin G. Haehnelt"
    ],
    "n_authors": 9,
-   "relevant": null,
-   "summary": "",
-   "topic": "Galaxies",
-   "model": null,
-   "excerpt": "The thermal state of the intergalactic medium (IGM) offers a complementary, indirect probe of the timing of reionisation and the spectral shape of the ionising sources."
+   "relevant": true,
+   "summary": "Deep-learning framework infers intergalactic-medium temperature and density in quasar proximity zones during reionisation, matching traditional statistics and testing systematic uncertainties.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.26645",
@@ -71,11 +69,10 @@
     "Torsha Majumder"
    ],
    "n_authors": 1,
-   "relevant": null,
-   "summary": "",
-   "topic": "Time-Domain Astronomy and Transients",
-   "model": null,
-   "excerpt": "Next-generation surveys like the Vera C."
+   "relevant": true,
+   "summary": "Attention-based foundation model READit, trained by student-teacher self-distillation on 2.1 million ZTF light curves, speeds representation learning and outperforms baselines on classification and transfer.",
+   "topic": "Foundation Models and Representation Learning",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.26627",
@@ -98,11 +95,10 @@
     "Noé Brucy"
    ],
    "n_authors": 5,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "Feedback-driven bubbles produced by stellar winds and supernovae are ubiquitous in galaxies and constitute a key channel for energy transfer from stars to the ISM; in clustered environments, their interactions produce superbubbles."
+   "relevant": true,
+   "summary": "Graph-neural-network framework froth identifies feedback-driven bubbles and superbubbles in Arepo simulations and JWST/MIRI images without retraining.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.26299",
@@ -120,11 +116,10 @@
     "Antonio Pagliaro"
    ],
    "n_authors": 1,
-   "relevant": null,
-   "summary": "",
-   "topic": "Time-Domain Astronomy and Transients",
-   "model": null,
-   "excerpt": "Expert-mask plausibility, the intersection-over-union (IoU) between the features an attribution selects and those an expert deems relevant, was one of the five axes of our transient-classification benchmark (Paper I), which introduced chance, ceiling, and..."
+   "relevant": true,
+   "summary": "Calibration protocol for expert-mask intersection-over-union plausibility scores in explainable AI, showing selected-set size and projection effects on transient-classification benchmarks.",
+   "topic": "Benchmarks",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.25668",
@@ -149,11 +144,10 @@
     "Barry McKernan"
    ],
    "n_authors": 9,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "HERON combines matched-filter search, normalizing flow and Bayesian refinement to detect and localize massive black-hole binary mergers before LISA merger.",
    "topic": "Gravitational Waves",
-   "model": null,
-   "excerpt": "The Laser Interferometer Space Antenna will observe massive black-hole binaries for days to weeks before merger, opening a window for early electromagnetic follow-up."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.25627",
@@ -173,11 +167,10 @@
     "James Alvey"
    ],
    "n_authors": 2,
-   "relevant": null,
-   "summary": "",
-   "topic": "Gravitational Waves",
-   "model": null,
-   "excerpt": "Gravitational-wave (GW) inference pipelines currently rely on experts to inspect events, choose follow-ups, and curate GW catalogues."
+   "relevant": true,
+   "summary": "Open-weight large language models autonomously request gravitational-wave follow-ups and evaluate outcomes across 10^4 simulated events, from parameter estimation to mass-distribution recovery.",
+   "topic": "Agents and Retrieval Systems",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.25535",
@@ -201,11 +194,10 @@
     "X. Lopez Lopez"
    ],
    "n_authors": 693,
-   "relevant": null,
-   "summary": "",
-   "topic": "Source Detection, Deblending and Image Simulation",
-   "model": null,
-   "excerpt": "The Near-Infrared Spectrometer and Photometer of \\Euclid observes in slitless mode, which means that it is susceptible to technical challenges different from those in ground-based data."
+   "relevant": true,
+   "summary": "Unsupervised variational-autoencoder framework Anomalus ranks 2.86 million Euclid spectra by anomaly, combining spectral, latent and photometric scores to flag technical and rare sources.",
+   "topic": "Observing and Instrumentation",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.25370",
