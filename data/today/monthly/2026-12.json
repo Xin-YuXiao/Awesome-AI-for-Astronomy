@@ -3,44 +3,31 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 99,
+ "count": 103,
  "topics": {
   "Galaxies": 14,
   "Solar Physics and Heliophysics": 10,
   "Time-Domain Astronomy and Transients": 9,
+  "Gravitational Waves": 8,
   "Cosmology and Large-Scale Structure": 8,
   "Simulation-Based Inference": 7,
   "High-Energy Astrophysics and Astroparticle Physics": 7,
-  "Gravitational Waves": 6,
   "Planetary Science and Small Bodies": 6,
   "Foundation Models and Representation Learning": 6,
+  "Agents and Retrieval Systems": 5,
   "Exoplanets": 4,
-  "Agents and Retrieval Systems": 4,
   "Gravitational Lensing": 3,
   "Benchmarks": 3,
   "Stars and Stellar Spectroscopy": 3,
+  "Source Detection, Deblending and Image Simulation": 3,
   "Observing and Instrumentation": 3,
   "Datasets": 2,
-  "Source Detection, Deblending and Image Simulation": 2,
   "Surveys and Reviews": 1,
   "Radio Astronomy": 1
  },
- "overview": "Gaia DR4 variability work continued with latent-space representations, hierarchical classifier cascades and supervised classification of hundreds of millions of sources. Survey pipelines applied CNNs and transformers to DESI transient spectra, Euclid DR1 strong-lens searches, Rubin Real-Bogus filtering and WAVES photo-z selection. Simulation-based inference with normalizing flows and neural posterior estimation advanced for gravitational waves, exoplanet atmospheres, CMB and gamma-ray backgrounds. New resources include the PhyTS benchmark, gwskills agent skills, LensAudit, and the Surya 2.0 heliophysics foundation model.",
- "themes": [
-  "Gaia DR4 variability classification and latent representations",
-  "Strong-lensing searches and survey transient pipelines",
-  "Simulation-based inference and neural posterior estimation",
-  "Foundation models, multimodal representation learning and benchmarks",
-  "Physics-guided and domain-adaptive ML for solar, cosmology and detectors"
- ],
- "highlights": [
-  "2612.10394",
-  "2612.10543",
-  "2612.10219",
-  "2612.02893",
-  "2612.01044",
-  "2612.19091"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-16T12:16:56+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-17T02:15:46+00:00"
 }

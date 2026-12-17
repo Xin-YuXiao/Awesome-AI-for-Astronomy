@@ -1,0 +1,119 @@
+{
+ "date": "2026-12-17",
+ "papers": [
+  {
+   "id": "2612.25668",
+   "title": "LISA as a continuous early-warning instrument for massive black-hole binary mergers",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE",
+    "gr-qc"
+   ],
+   "published": "2026-12-16T00:14:27Z",
+   "comment": "23 pages, 9 figures. An earlier version of this work was completed and presented in August 2026. This manuscript presents the full methodology, implementation, and validation of the HERON framework",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Argyro Sasli",
+    "Nikolaos Karnesis",
+    "Michael L. Katz",
+    "Minas Karamanis",
+    "K. E. Saavik Ford",
+    "Barry McKernan"
+   ],
+   "n_authors": 9,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Waves",
+   "model": null,
+   "excerpt": "The Laser Interferometer Space Antenna will observe massive black-hole binaries for days to weeks before merger, opening a window for early electromagnetic follow-up."
+  },
+  {
+   "id": "2612.25627",
+   "title": "Adaptive gravitational-wave inference and decision-making at catalogue scale",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-15T23:33:57Z",
+   "comment": "Comments welcome! 5 pages, 3 figures + end matter + supplement",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Nikhil Sarin",
+    "James Alvey"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Waves",
+   "model": null,
+   "excerpt": "Gravitational-wave (GW) inference pipelines currently rely on experts to inspect events, choose follow-ups, and curate GW catalogues."
+  },
+  {
+   "id": "2612.25535",
+   "title": "Euclid: Anomalus, a deep learning framework for anomaly detection in Euclid's spectroscopic and photometric data",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-15T21:51:30Z",
+   "comment": "27 pages, 13 figures, submitted to A&A",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "P. A. C. Cunha",
+    "M. Bolzonella",
+    "G. Stevens",
+    "A. Enia",
+    "A. Humphrey",
+    "X. Lopez Lopez"
+   ],
+   "n_authors": 693,
+   "relevant": null,
+   "summary": "",
+   "topic": "Source Detection, Deblending and Image Simulation",
+   "model": null,
+   "excerpt": "The Near-Infrared Spectrometer and Photometer of \\Euclid observes in slitless mode, which means that it is susceptible to technical challenges different from those in ground-based data."
+  },
+  {
+   "id": "2612.25370",
+   "title": "Bayesian Agentic Equation Discovery for Marginalizing over Uncertain Subgrid Physics",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.CO",
+    "astro-ph.GA",
+    "astro-ph.SR",
+    "cs.AI"
+   ],
+   "published": "2026-12-15T19:17:39Z",
+   "comment": "13 pages + 10 pages of appendix, 10 figures. Accepted to the Machine Learning and the Physical Sciences Workshop (ML4PS) 2026. Comments welcome. Reproduction code: https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/chinmayAmbasht/marginalizing-subgrid-astrophysics-in-cosmology"
+   ],
+   "authors": [
+    "Chinmay Ambasht",
+    "Digvijay Wadekar",
+    "Shivam Pandey"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Agents and Retrieval Systems",
+   "model": null,
+   "excerpt": "Scientific inference often relies on simulators that make different assumptions about uncertain small-scale (subgrid) physics, so none can be treated as ground truth."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-17T02:15:46+00:00",
+ "model": null
+}
