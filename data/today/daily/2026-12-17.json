@@ -223,11 +223,10 @@
     "Shivam Pandey"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "LLM agent discovers compact equations for baryonic effects across CAMELS simulations, with hierarchical Bayesian fitting reducing held-out loss sevenfold.",
    "topic": "Agents and Retrieval Systems",
-   "model": null,
-   "excerpt": "Scientific inference often relies on simulators that make different assumptions about uncertain small-scale (subgrid) physics, so none can be treated as ground truth."
+   "model": "deepseek-flash"
   }
  ],
  "excluded": [],
