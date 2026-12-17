@@ -3,26 +3,27 @@
  "start": "2026-12-14",
  "end": "2026-12-20",
  "final": false,
- "count": 29,
+ "count": 34,
  "topics": {
-  "Galaxies": 5,
+  "Galaxies": 6,
   "Solar Physics and Heliophysics": 4,
   "Cosmology and Large-Scale Structure": 3,
   "Gravitational Waves": 3,
+  "Time-Domain Astronomy and Transients": 3,
   "Source Detection, Deblending and Image Simulation": 2,
   "Observing and Instrumentation": 2,
   "Planetary Science and Small Bodies": 2,
   "Exoplanets": 2,
+  "High-Energy Astrophysics and Astroparticle Physics": 2,
   "Foundation Models and Representation Learning": 1,
-  "Time-Domain Astronomy and Transients": 1,
-  "High-Energy Astrophysics and Astroparticle Physics": 1,
   "Simulation-Based Inference": 1,
   "Radio Astronomy": 1,
+  "Stars and Stellar Spectroscopy": 1,
   "Agents and Retrieval Systems": 1
  },
  "overview": "",
  "themes": [],
  "highlights": [],
  "model": null,
- "updated": "2026-12-17T02:15:46+00:00"
+ "updated": "2026-12-17T09:42:29+00:00"
 }

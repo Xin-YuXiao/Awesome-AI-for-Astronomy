@@ -2,6 +2,131 @@
  "date": "2026-12-17",
  "papers": [
   {
+   "id": "2612.27124",
+   "title": "Accelerating Inference of the Neutron Star Equation of State with Normalizing Flows",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-16T18:24:34Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Joseph David Quinn-Vitabile",
+    "Caleb Ogle",
+    "Jolien Creighton",
+    "Shaon Ghosh",
+    "Anarya Ray"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "The neutron star equation of state (EoS) can be probed through observations of binary neutron star coalescences in gravitational waves (GWs), as well as through electromagnetic (EM) observations of pulsars."
+  },
+  {
+   "id": "2612.27122",
+   "title": "Uncovering the intergalactic medium temperature in quasar proximity zones during reionisation with machine learning",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-16T18:23:49Z",
+   "comment": "Submitted to MNRAS; 19 pages, 15 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Fiona Sawyer",
+    "James S. Bolton",
+    "Luke Conaboy",
+    "George D. Becker",
+    "Frederick B. Davies",
+    "Martin G. Haehnelt"
+   ],
+   "n_authors": 9,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "The thermal state of the intergalactic medium (IGM) offers a complementary, indirect probe of the timing of reionisation and the spectral shape of the ionising sources."
+  },
+  {
+   "id": "2612.26645",
+   "title": "READit: Rapid and Efficient Attention-based Distillation for Irregularly Sampled Light Curves",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-16T14:25:28Z",
+   "comment": "23 pages, 16 figures, 9 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Torsha Majumder"
+   ],
+   "n_authors": 1,
+   "relevant": null,
+   "summary": "",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": null,
+   "excerpt": "Next-generation surveys like the Vera C."
+  },
+  {
+   "id": "2612.26627",
+   "title": "froth: Superbubble identification with graph neural networks",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-16T14:17:38Z",
+   "comment": "Submitted to A&A; 23 pages, 20 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Shuyu Tan",
+    "Ralf S. Klessen",
+    "Simon C. O. Glover",
+    "Philipp Girichidis",
+    "Noé Brucy"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "Feedback-driven bubbles produced by stellar winds and supernovae are ubiquitous in galaxies and constitute a key channel for energy transfer from stars to the ISM; in clustered environments, their interactions produce superbubbles."
+  },
+  {
+   "id": "2612.26299",
+   "title": "Calibrating intersection-over-union plausibility scores for explainable artificial intelligence",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-16T10:24:58Z",
+   "comment": "16 pages, 4 figures, 13 tables. Submitted to Astronomy & Astrophysics",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Antonio Pagliaro"
+   ],
+   "n_authors": 1,
+   "relevant": null,
+   "summary": "",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": null,
+   "excerpt": "Expert-mask plausibility, the intersection-over-union (IoU) between the features an attribution selects and those an expert deems relevant, was one of the five axes of our transient-classification benchmark (Paper I), which introduced chance, ceiling, and..."
+  },
+  {
    "id": "2612.25668",
    "title": "LISA as a continuous early-warning instrument for massive black-hole binary mergers",
    "primary": "astro-ph.IM",
@@ -114,6 +239,6 @@
   }
  ],
  "excluded": [],
- "updated": "2026-12-17T02:15:46+00:00",
+ "updated": "2026-12-17T09:42:29+00:00",
  "model": null
 }
