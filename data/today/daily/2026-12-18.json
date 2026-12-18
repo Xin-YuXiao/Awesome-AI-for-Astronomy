@@ -20,11 +20,10 @@
     "Natalia Stylianou"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
-   "topic": "Cosmology and Large-Scale Structure",
-   "model": null,
-   "excerpt": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering."
+   "relevant": true,
+   "summary": "Neural posterior estimation infers galaxy-halo connection parameters from clustering and kNN statistics in COSMOS/XMM-LSS, shrinking posterior volume 3.6-fold.",
+   "topic": "Simulation-Based Inference",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.29400",
@@ -45,11 +44,10 @@
     "Wayne Hu"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Normalizing-flow effective CMB likelihood constrains reionization history, giving optical depth 0.063±0.006 and disfavoring step-like transition at 2.5σ with astrophysical data.",
    "topic": "Cosmology and Large-Scale Structure",
-   "model": null,
-   "excerpt": "The standard cosmological analysis of the cosmic microwave background (CMB) models reionization as a step-like transition."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.29317",
@@ -67,11 +65,10 @@
     "Natalie E. P. Lines"
    ],
    "n_authors": 1,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Machine-learning lens finder applied to Roman commissioning data identifies 197 probable and 382 possible galaxy-scale strong lenses and measures discovery dependence on depth and wavelength.",
    "topic": "Gravitational Lensing",
-   "model": null,
-   "excerpt": "We present the first look at the population of galaxy-scale strong gravitational lenses discoverable with the Nancy Grace Roman Space Telescope, using 31 deg$^2$ of commissioning data."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.28964",
@@ -94,11 +91,10 @@
     "Alexander Vinokurov"
    ],
    "n_authors": 7,
-   "relevant": null,
-   "summary": "",
-   "topic": "Galaxies",
-   "model": null,
-   "excerpt": "Deep-learning detectors can find planetary nebulae (PNe) in broad-band Hubble Space Telescope images, but most galaxies have too few known PNe to train one."
+   "relevant": true,
+   "summary": "Deep-learning detector trained on M31 finds planetary nebula candidates in M33 HST images; spectroscopy confirms two new bright PNe.",
+   "topic": "Source Detection, Deblending and Image Simulation",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.28877",
@@ -122,43 +118,10 @@
     "Martin G. Haehnelt"
    ],
    "n_authors": 7,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "3D U-Net trained on Sherwood-Relics reconstructs neutral hydrogen fields from galaxy surveys across simulations, achieving smoothed correlations 0.92 and 0.87 without retraining.",
    "topic": "Cosmology and Large-Scale Structure",
-   "model": null,
-   "excerpt": "The recent demonstration that a three-dimensional U-Net, TORRCH, can reconstruct the patchy ionization field from mock galaxy surveys opens the prospect of observational reionization tomography, moving beyond constraints on the mean neutral hydrogen fraction."
-  },
-  {
-   "id": "2612.28780",
-   "title": "What's the speed limit for classical gravitational wave inference?",
-   "primary": "gr-qc",
-   "categories": [
-    "gr-qc",
-    "astro-ph.HE",
-    "astro-ph.IM"
-   ],
-   "published": "2026-12-17T14:28:15Z",
-   "comment": "8 pages, 3 figures. Code available at https://github.com/speed-limits/gw-speed-limit. Data available at https://huggingface.co/speed-limits/datasets",
-   "journal_ref": "",
-   "doi": "",
-   "links": [
-    "https://github.com/speed-limits/gw-speed-limit",
-    "https://huggingface.co/speed-limits/datasets"
-   ],
-   "authors": [
-    "James Alvey",
-    "Lawrence Berry",
-    "Chiara Cecchini",
-    "Robin Chan",
-    "Iman Faisal",
-    "Will Handley"
-   ],
-   "n_authors": 16,
-   "relevant": null,
-   "summary": "",
-   "topic": "Gravitational Waves",
-   "model": null,
-   "excerpt": "Parameter estimation and model comparison underpin many of the results in gravitational wave (GW) astronomy."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.28291",
@@ -180,11 +143,10 @@
     "Alice Humpage"
    ],
    "n_authors": 4,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Multi-layer perceptron networks classify main-belt asteroid family membership; adding physical or compositional features recovers over 85% of core asteroids and finds halo candidates.",
    "topic": "Planetary Science and Small Bodies",
-   "model": null,
-   "excerpt": "Identification of Main Belt asteroid families is challenged by the increasing volume and diversity of available data that traditional clustering algorithms such as the Hierarchical Clustering Method (HCM) are not optimised to exploit."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.28171",
@@ -204,11 +166,10 @@
     "Diogo Ramalho Fernandes"
    ],
    "n_authors": 2,
-   "relevant": null,
-   "summary": "",
-   "topic": "Source Detection, Deblending and Image Simulation",
-   "model": null,
-   "excerpt": "Smartphone photography has advanced considerably over the years, particularly in low-light conditions."
+   "relevant": true,
+   "summary": "AstroSmartphoneDataset of widefield smartphone night-sky images trains YOLO and RET-DETR deep-learning models to detect satellite trails, using HPC for robustness evaluation.",
+   "topic": "Observing and Instrumentation",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.27966",
@@ -233,11 +194,10 @@
     "Takumi Ogawa"
    ],
    "n_authors": 6,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "E(2)-equivariant steerable convolutional network trained on about 10,000 synthetic black hole images recovers black hole spin and inclination angle, including blurred observations.",
    "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "To estimate the black hole (BH) spin and the inclination angle from images, we construct a neural network based on the E(2)-Equivariant Steerable Convolutional Neural Network (CNN) architecture."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.27752",
@@ -260,11 +220,10 @@
     "Benjamin D. Wandelt"
    ],
    "n_authors": 5,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Transformer emulator maps low-resolution Particle-Mesh dark matter fields to high-resolution halo catalogues across cosmologies, accelerating generation and yielding unbiased cosmological constraints.",
    "topic": "Cosmology and Large-Scale Structure",
-   "model": null,
-   "excerpt": "We present a transformer-based emulator that maps 3D low-resolution dark matter fields generated via computationally efficient Particle-Mesh simulations to phase-matched high-resolution catalogues of haloes with $M > 5\\times..."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.27730",
@@ -286,11 +245,10 @@
     "Rachel S. Somerville"
    ],
    "n_authors": 4,
-   "relevant": null,
-   "summary": "",
-   "topic": "Cosmology and Large-Scale Structure",
-   "model": null,
-   "excerpt": "Line intensity mapping (LIM) probes galaxy formation and large-scale structure through the collective, unresolved emission from spectral lines."
+   "relevant": true,
+   "summary": "End-to-end neural posterior estimation pipeline for [CII] line intensity mapping compares summary statistics with field-level ResNet inference and reduces parameter errors on simulations.",
+   "topic": "Simulation-Based Inference",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.27403",
@@ -313,11 +271,10 @@
     "Adam M. Dillamore"
    ],
    "n_authors": 6,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "The infall of the Large Magellanic Cloud (LMC) into the Milky Way (MW) has displaced the MW's center of mass, manifesting as a reflex motion in the velocities of outer halo stars."
+   "relevant": true,
+   "summary": "Simulation-based inference trained on Gaia DR4 and spectroscopic outer-halo star kinematics constrains Milky Way–LMC reflex motion and both galaxy masses.",
+   "topic": "Simulation-Based Inference",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.27401",
@@ -338,41 +295,22 @@
     "Leslie Wade"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Neural network regressor predicts systematic errors in Advanced LIGO strain reconstruction across frequency, with worst-case median errors near 3% magnitude and 3-degree phase.",
    "topic": "Gravitational Waves",
-   "model": null,
-   "excerpt": "As sensitivities improve and more detectors are added to the global network of gravitational wave observatories, providing well-calibrated gravitational-wave data at a low latency is becoming increasingly important."
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "2612.28780",
+   "title": "What's the speed limit for classical gravitational wave inference?"
   },
   {
    "id": "2612.27397",
-   "title": "Euclid. Calibration of weak lensing shear biases induced by galaxy colour gradients",
-   "primary": "astro-ph.CO",
-   "categories": [
-    "astro-ph.CO"
-   ],
-   "published": "2026-12-16T19:01:13Z",
-   "comment": "25 pages, 14 figures, 2 tables. Submitted to A&A",
-   "journal_ref": "",
-   "doi": "",
-   "links": [],
-   "authors": [
-    "Euclid Collaboration",
-    "B. Csizi",
-    "T. Schrabback",
-    "S. Grandis",
-    "H. Jansen",
-    "N. Martinet"
-   ],
-   "n_authors": 315,
-   "relevant": null,
-   "summary": "",
-   "topic": "Gravitational Lensing",
-   "model": null,
-   "excerpt": "Inferring robust, unbiased cosmological constraints from weak-lensing cosmic shear surveys requires accurate shape measurements that depend heavily on modelling the instrument point-spread function (PSF)."
+   "title": "Euclid. Calibration of weak lensing shear biases induced by galaxy colour gradients"
   }
  ],
- "excluded": [],
  "updated": "2026-12-18T08:04:15+00:00",
  "model": null
 }

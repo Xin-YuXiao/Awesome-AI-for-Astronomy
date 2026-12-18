@@ -3,29 +3,41 @@
  "start": "2026-12-14",
  "end": "2026-12-20",
  "final": false,
- "count": 48,
+ "count": 46,
  "topics": {
-  "Cosmology and Large-Scale Structure": 9,
-  "Galaxies": 7,
-  "Gravitational Waves": 5,
+  "Cosmology and Large-Scale Structure": 7,
+  "Galaxies": 6,
   "Solar Physics and Heliophysics": 4,
-  "Observing and Instrumentation": 3,
+  "Gravitational Waves": 4,
+  "Observing and Instrumentation": 4,
+  "Simulation-Based Inference": 4,
   "Planetary Science and Small Bodies": 3,
   "Source Detection, Deblending and Image Simulation": 2,
   "Foundation Models and Representation Learning": 2,
   "Exoplanets": 2,
   "High-Energy Astrophysics and Astroparticle Physics": 2,
   "Agents and Retrieval Systems": 2,
-  "Gravitational Lensing": 2,
   "Time-Domain Astronomy and Transients": 1,
-  "Simulation-Based Inference": 1,
   "Radio Astronomy": 1,
   "Benchmarks": 1,
-  "Stars and Stellar Spectroscopy": 1
+  "Gravitational Lensing": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-18T08:04:15+00:00"
+ "overview": "Foundation models and self-supervised representations appeared for SDO heliophysics data (Surya 2.0) and ZTF light curves (READit), alongside survey-scale anomaly detection and classification for Euclid, Rubin, WAVES and KiDS. Simulation-based inference, normalizing flows and neural emulators were applied to Planck CMB spectra, reionization, line-intensity mapping, Gaia DR4 Milky Way–LMC dynamics and neutron-star equations of state.",
+ "themes": [
+  "Heliophysics and light-curve foundation models",
+  "Simulation-based inference and normalizing flows",
+  "Survey anomaly detection and classification",
+  "Neural emulators for cosmological simulations",
+  "Gravitational-wave inference and LLM agents"
+ ],
+ "highlights": [
+  "2612.19091",
+  "2612.26645",
+  "2612.28171",
+  "2612.18367",
+  "2612.23151",
+  "2612.25535"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-18T15:05:51+00:00"
 }
