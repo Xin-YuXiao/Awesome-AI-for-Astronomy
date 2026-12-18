@@ -1,0 +1,378 @@
+{
+ "date": "2026-12-18",
+ "papers": [
+  {
+   "id": "2612.29401",
+   "title": "Simulation-based inference of the galaxy-halo connection with kNN statistics in deep photometric surveys",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-17T18:53:19Z",
+   "comment": "18 pages, 11 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Tariq Yasin",
+    "Matt J. Jarvis",
+    "Natalia Stylianou"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "Given an assumed cosmology and structure formation model, the galaxy-halo connection can be inferred from galaxy clustering."
+  },
+  {
+   "id": "2612.29400",
+   "title": "Normalizing Flow Reionization Likelihood for Cosmological and Astrophysical Constraints",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "gr-qc"
+   ],
+   "published": "2026-12-17T18:52:40Z",
+   "comment": "36 pages, 25 figures, comments welcome",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Giorgio Tolomelli",
+    "Marco Raveri",
+    "Wayne Hu"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "The standard cosmological analysis of the cosmic microwave background (CMB) models reionization as a step-like transition."
+  },
+  {
+   "id": "2612.29317",
+   "title": "A first look at galaxy-scale strong lenses with Roman",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-17T18:21:02Z",
+   "comment": "11 pages, 9 figures. Submitted to MNRAS",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Natalie E. P. Lines"
+   ],
+   "n_authors": 1,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Lensing",
+   "model": null,
+   "excerpt": "We present the first look at the population of galaxy-scale strong gravitational lenses discoverable with the Nancy Grace Roman Space Telescope, using 31 deg$^2$ of commissioning data."
+  },
+  {
+   "id": "2612.28964",
+   "title": "Two new bright planetary nebulae in M33 from deep learning on HST images",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-17T15:46:40Z",
+   "comment": "14 pages, 6 figures, 4 tables. Submitted to PASP. Supplementary data: https://doi.org/10.5281/zenodo.25328976",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Yiğit Can Atılgan",
+    "Ammar Abbas Elmas",
+    "Nazım Aksaker",
+    "Aysun Akyüz",
+    "Mehmet Sarıgül",
+    "Alexander Vinokurov"
+   ],
+   "n_authors": 7,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "Deep-learning detectors can find planetary nebulae (PNe) in broad-band Hubble Space Telescope images, but most galaxies have too few known PNe to train one."
+  },
+  {
+   "id": "2612.28877",
+   "title": "Cross-Simulation Generalisation of Galaxy-Based Reconstruction of the Patchy Distribution of Neutral Hydrogen during Reionization",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-17T15:07:05Z",
+   "comment": "8 pages, 3 figures, 2 tables. Submitted to The Astrophysical Journal Letters. Comments welcomed",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Soumak Maitra",
+    "Girish Kulkarni",
+    "Vipul Arora",
+    "Matteo Viel",
+    "James S. Bolton",
+    "Martin G. Haehnelt"
+   ],
+   "n_authors": 7,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "The recent demonstration that a three-dimensional U-Net, TORRCH, can reconstruct the patchy ionization field from mock galaxy surveys opens the prospect of observational reionization tomography, moving beyond constraints on the mean neutral hydrogen fraction."
+  },
+  {
+   "id": "2612.28780",
+   "title": "What's the speed limit for classical gravitational wave inference?",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-17T14:28:15Z",
+   "comment": "8 pages, 3 figures. Code available at https://github.com/speed-limits/gw-speed-limit. Data available at https://huggingface.co/speed-limits/datasets",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/speed-limits/gw-speed-limit",
+    "https://huggingface.co/speed-limits/datasets"
+   ],
+   "authors": [
+    "James Alvey",
+    "Lawrence Berry",
+    "Chiara Cecchini",
+    "Robin Chan",
+    "Iman Faisal",
+    "Will Handley"
+   ],
+   "n_authors": 16,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Waves",
+   "model": null,
+   "excerpt": "Parameter estimation and model comparison underpin many of the results in gravitational wave (GW) astronomy."
+  },
+  {
+   "id": "2612.28291",
+   "title": "Building Artificial Neural Networks to determine family membership of dark inner Main Belt families",
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-17T09:53:29Z",
+   "comment": "23 pages, 13 figures, 8 tables. Submitted to A&A",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Andrew Marshall-Lee",
+    "Alexander Sivitilli",
+    "Apostolos Christou",
+    "Alice Humpage"
+   ],
+   "n_authors": 4,
+   "relevant": null,
+   "summary": "",
+   "topic": "Planetary Science and Small Bodies",
+   "model": null,
+   "excerpt": "Identification of Main Belt asteroid families is challenged by the increasing volume and diversity of available data that traditional clustering algorithms such as the Hierarchical Clustering Method (HCM) are not optimised to exploit."
+  },
+  {
+   "id": "2612.28171",
+   "title": "Trail Detection in night sky images on HPC",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "cs.CV"
+   ],
+   "published": "2026-12-17T08:28:27Z",
+   "comment": "16 pages, 7 figures, 1 table, extended version of a paper presented at DATA 2025",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Olivier Parisot",
+    "Diogo Ramalho Fernandes"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "Source Detection, Deblending and Image Simulation",
+   "model": null,
+   "excerpt": "Smartphone photography has advanced considerably over the years, particularly in low-light conditions."
+  },
+  {
+   "id": "2612.27966",
+   "title": "E(2)-Equivariant Steerable Convolutional Neural Network for Black Hole Spin and Inclination Angle Prediction",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-17T05:48:30Z",
+   "comment": "14 pages, 11 figures, submitted to PASP BHEX Focus Issue",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Mikiya M. Takahashi",
+    "Yuta Asahina",
+    "Ken Ohsuga",
+    "Rohta Takahashi",
+    "Masayuki Umemura",
+    "Takumi Ogawa"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "To estimate the black hole (BH) spin and the inclination angle from images, we construct a neural network based on the E(2)-Equivariant Steerable Convolutional Neural Network (CNN) architecture."
+  },
+  {
+   "id": "2612.27752",
+   "title": "A fast and accurate generator of high-resolution halo catalogues across cosmologies",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-17T01:57:09Z",
+   "comment": "15 pages, 16 figures, 1 table. Submitted to MNRAS. Comments are welcome",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Yao Zhang",
+    "Shivam Pandey",
+    "Matthew Ho",
+    "Francisco Villaescusa-Navarro",
+    "Benjamin D. Wandelt"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "We present a transformer-based emulator that maps 3D low-resolution dark matter fields generated via computationally efficient Particle-Mesh simulations to phase-matched high-resolution catalogues of haloes with $M > 5\\times..."
+  },
+  {
+   "id": "2612.27730",
+   "title": "Simulation-Based Inference for Line Intensity Mapping: From Summary Statistics to Field-Level Analysis",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-17T01:25:57Z",
+   "comment": "19 pages, 7 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Anirban Roy",
+    "Matthew Ho",
+    "Anthony R. Pullen",
+    "Rachel S. Somerville"
+   ],
+   "n_authors": 4,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "Line intensity mapping (LIM) probes galaxy formation and large-scale structure through the collective, unresolved emission from spectral lines."
+  },
+  {
+   "id": "2612.27403",
+   "title": "Simulation Based Inference Constraints on the Milky Way - LMC System using Gaia DR4",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-16T19:04:03Z",
+   "comment": "Main text: 19 pages, 10 figures, 3 tables. Plus appendices & references",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Richard A. N. Brooks",
+    "Emily C. Cunningham",
+    "Vedant Chandra",
+    "Nicolás Garavito-Camargo",
+    "Jason L. Sanders",
+    "Adam M. Dillamore"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "The infall of the Large Magellanic Cloud (LMC) into the Milky Way (MW) has displaced the MW's center of mass, manifesting as a reflex motion in the velocities of outer halo stars."
+  },
+  {
+   "id": "2612.27401",
+   "title": "Reconstructing LIGO calibration errors and uncertainty over a broad frequency range using neural networks",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-16T19:02:15Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Dripta Bhattacharjee",
+    "Madeline Wade",
+    "Leslie Wade"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Waves",
+   "model": null,
+   "excerpt": "As sensitivities improve and more detectors are added to the global network of gravitational wave observatories, providing well-calibrated gravitational-wave data at a low latency is becoming increasingly important."
+  },
+  {
+   "id": "2612.27397",
+   "title": "Euclid. Calibration of weak lensing shear biases induced by galaxy colour gradients",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-16T19:01:13Z",
+   "comment": "25 pages, 14 figures, 2 tables. Submitted to A&A",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Euclid Collaboration",
+    "B. Csizi",
+    "T. Schrabback",
+    "S. Grandis",
+    "H. Jansen",
+    "N. Martinet"
+   ],
+   "n_authors": 315,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Lensing",
+   "model": null,
+   "excerpt": "Inferring robust, unbiased cosmological constraints from weak-lensing cosmic shear surveys requires accurate shape measurements that depend heavily on modelling the instrument point-spread function (PSF)."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-18T08:04:15+00:00",
+ "model": null
+}
