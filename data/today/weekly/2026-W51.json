@@ -2,7 +2,7 @@
  "period": "2026-W51",
  "start": "2026-12-14",
  "end": "2026-12-20",
- "final": false,
+ "final": true,
  "count": 46,
  "topics": {
   "Cosmology and Large-Scale Structure": 7,
@@ -39,5 +39,5 @@
   "2612.25535"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-18T15:05:51+00:00"
+ "updated": "2026-12-21T05:19:52+00:00"
 }

@@ -1,0 +1,258 @@
+{
+ "date": "2026-12-21",
+ "papers": [
+  {
+   "id": "2612.31177",
+   "title": "Multi-modal Ensemble Machine Learning Frameworks for High-Energy Solar Energetic Particle Event Classification",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-18T17:17:43Z",
+   "comment": "Accepted by IEEE Big Data Workshop",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Geetha Punukollu",
+    "Kangwoo Yi",
+    "Qin Li",
+    "Haodi Jiang",
+    "Haimin Wang",
+    "Bo Shen"
+   ],
+   "n_authors": 6,
+   "relevant": true,
+   "summary": "Ensemble machine learning framework combining tabular, time-series, and polygon solar data predicts ~100 MeV SEP events, reaching 86.5% accuracy and TSS 0.73.",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.30948",
+   "title": "An updated CNN finder for damped Lyman-\\alpha absorbers and its impact on the one-dimensional power spectrum of the DESI Lyman-\\alpha forest",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-18T15:14:00Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "T. Tan",
+    "E. Armengaud",
+    "J. Chaves-Montero",
+    "M.-F. Ho",
+    "C. Ravoux",
+    "J. Aguilar"
+   ],
+   "n_authors": 47,
+   "relevant": true,
+   "summary": "Updated CNN damped Lyman-alpha absorber finder with gradient-boosted calibration improves purity and completeness on DESI mocks; Ly-alpha forest power spectrum becomes nearly unbiased.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.30936",
+   "title": "Probabilistic Reconstruction of Cosmic Fields from Galaxy Point-Cloud Data",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.IM",
+    "cs.LG"
+   ],
+   "published": "2026-12-18T15:07:04Z",
+   "comment": "5 pages + references + 3-page appendix, 6 figures. Accepted at the Machine Learning and the Physical Sciences Workshop (ML4PS), NeurIPS 2026. Comments welcome!",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Oleg Savchenko",
+    "Yannick Wishaupt",
+    "Christoph Weniger"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Graph neural network embeddings and a structured Gaussian neural posterior reconstruct dark matter initial conditions from sparse galaxy catalogs, recovering dominant structure and present-day field.",
+   "topic": "Simulation-Based Inference",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.30880",
+   "title": "MAGI v1.0: Fast multi-stage Monte Carlo particle simulations via a conditional variational autoencoder",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "cs.LG",
+    "hep-ex"
+   ],
+   "published": "2026-12-18T14:42:47Z",
+   "comment": "Submitted to Nuclear Instruments and Methods - A",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Francesco Monastra",
+    "Marco Pietrosanto",
+    "Giuseppe Angora",
+    "Stefano Cavuoti",
+    "Francesco Fenu",
+    "Simone Lotti"
+   ],
+   "n_authors": 7,
+   "relevant": true,
+   "summary": "Conditional variational autoencoder generates particles crossing detector boundaries in Geant4 simulations, achieving speed-ups up to 247 with detector-level closure.",
+   "topic": "Observing and Instrumentation",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.30806",
+   "title": "Hierarchical CNNs for Imbalanced Galaxy Morphology Classification in SDSS Images",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.IM",
+    "cs.CV"
+   ],
+   "published": "2026-12-18T13:58:29Z",
+   "comment": "15 pages, 6 figures, 13 tables. Accepted for publication in Applied Sciences (MDPI), Special Issue \"Research and Applications of Artificial Neural Network\"",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Clara Valle",
+    "Carlos Dafonte",
+    "Manuel G. Penedo",
+    "Minia Manteiga"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Hierarchical CNN framework aligned with Galaxy Zoo 2 labels classifies SDSS galaxy morphology, reaching 96.4% accuracy and 0.93 F1 for cigar-shaped galaxies.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.29942",
+   "title": "How LISA can guide telescopes before massive black holes merge",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA",
+    "astro-ph.IM",
+    "gr-qc"
+   ],
+   "published": "2026-12-18T03:10:22Z",
+   "comment": "21 pages; 5 figures; 1 sup. figure",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Argyro Sasli",
+    "Michael W. Coughlin",
+    "Nikolaos Karnesis",
+    "Michael L. Katz",
+    "K. E. Saavik Ford",
+    "Barry McKernan"
+   ],
+   "n_authors": 8,
+   "relevant": true,
+   "summary": "Extending the machine-learning HERON pipeline to six gravitational-wave harmonics reduces LISA sky localization area and guides telescope follow-up before massive black-hole mergers.",
+   "topic": "Gravitational Waves",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.29861",
+   "title": "Orbital Chaos Maps as a Test of Transferability in Continuum-Dynamics Foundation Models",
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "astro-ph.EP",
+    "nlin.CD"
+   ],
+   "published": "2026-12-18T01:31:37Z",
+   "comment": "40th Conference on Neural Information Processing Systems (NeurIPS 2026). Workshop: Physical World Model",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Di Wu",
+    "Nataša Todorović",
+    "Aaron J. Rosengren"
+   ],
+   "n_authors": 3,
+   "relevant": true,
+   "summary": "Pretrained continuum-dynamics foundation model evaluated on Sun-Jupiter orbital chaos maps fails zero-shot phase structure but retains temporal evolution fidelity.",
+   "topic": "Foundation Models and Representation Learning",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.29773",
+   "title": "A Comparative Study of Machine Learning Approaches for Transient Detection in Roman Space Telescope Simulations",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-17T23:17:29Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "B. C. Nagam",
+    "P. L. Kelly",
+    "M. Sako",
+    "R. Hounsell",
+    "L. Aldoroty",
+    "B. M. Rose"
+   ],
+   "n_authors": 10,
+   "relevant": true,
+   "summary": "Comparing six CNN and transformer classifiers and ensembles on Roman difference-image simulations, achieving AUROC 0.96 and up to 31% fewer false positives for transient recovery.",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.29503",
+   "title": "GalaxyFriends: Accelerating the Identification of Rare Objects in Photometric Catalogs with Machine Learning",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-17T19:00:01Z",
+   "comment": "23 pages, 9 main figures, 1 appendix figure. Submitted to AAS Journals. Data available at https://zenodo.org/records/24986363; GalaxyFriends available at https://mango.ucsc.edu/galaxyfriends/",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://zenodo.org/records/24986363"
+   ],
+   "authors": [
+    "Anavi Uppal",
+    "Brant E. Robertson",
+    "Tobias J. Looser",
+    "Petra Mengistu",
+    "Qiao Duan",
+    "James A. A. Trussler"
+   ],
+   "n_authors": 18,
+   "relevant": true,
+   "summary": "UMAP embedding of JADES DR5 photometric catalog enables similarity search that identified new mini-quenched galaxy and little red dot candidates.",
+   "topic": "Galaxies",
+   "model": "deepseek-flash"
+  }
+ ],
+ "excluded": [
+  {
+   "id": "2612.31044",
+   "title": "The R-Matrix Method: Future Applications for Laboratory and Astrophysical Plasma Sources"
+  },
+  {
+   "id": "2612.29518",
+   "title": "What Science Owes Itself"
+  }
+ ],
+ "updated": "2026-12-21T05:19:52+00:00",
+ "model": "deepseek-flash"
+}

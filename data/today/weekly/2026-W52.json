@@ -1,0 +1,35 @@
+{
+ "period": "2026-W52",
+ "start": "2026-12-21",
+ "end": "2026-12-27",
+ "final": false,
+ "count": 9,
+ "topics": {
+  "Galaxies": 2,
+  "Solar Physics and Heliophysics": 1,
+  "Cosmology and Large-Scale Structure": 1,
+  "Simulation-Based Inference": 1,
+  "Observing and Instrumentation": 1,
+  "Gravitational Waves": 1,
+  "Foundation Models and Representation Learning": 1,
+  "Time-Domain Astronomy and Transients": 1
+ },
+ "overview": "This period covers multi-modal ensemble classification of solar energetic particles, CNN finders for DESI Lyα absorbers, and CNN/transformer transient detection in Roman simulations. Graph neural networks and conditional VAEs reconstruct cosmic fields and accelerate Geant4 simulations; UMAP similarity search on JADES and HERON LISA localization support rare-object and follow-up tasks. A continuum-dynamics foundation model is tested for transferability.",
+ "themes": [
+  "Multi-modal solar particle classification",
+  "CNN and transformer survey classification",
+  "Generative simulation and field reconstruction",
+  "Foundation-model transferability",
+  "LISA localization and follow-up"
+ ],
+ "highlights": [
+  "2612.30948",
+  "2612.30936",
+  "2612.30880",
+  "2612.29942",
+  "2612.29773",
+  "2612.29503"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-21T05:19:52+00:00"
+}
