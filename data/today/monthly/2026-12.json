@@ -3,7 +3,7 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 130,
+ "count": 133,
  "topics": {
   "Galaxies": 17,
   "Cosmology and Large-Scale Structure": 13,
@@ -16,18 +16,18 @@
   "Planetary Science and Small Bodies": 7,
   "Agents and Retrieval Systems": 6,
   "Observing and Instrumentation": 6,
-  "Gravitational Lensing": 4,
+  "Gravitational Lensing": 5,
+  "Benchmarks": 5,
   "Exoplanets": 4,
-  "Benchmarks": 4,
   "Stars and Stellar Spectroscopy": 3,
   "Source Detection, Deblending and Image Simulation": 3,
   "Datasets": 2,
-  "Surveys and Reviews": 1,
+  "Surveys and Reviews": 2,
   "Radio Astronomy": 1
  },
  "overview": "",
  "themes": [],
  "highlights": [],
  "model": null,
- "updated": "2026-12-22T03:50:55+00:00"
+ "updated": "2026-12-22T11:23:19+00:00"
 }

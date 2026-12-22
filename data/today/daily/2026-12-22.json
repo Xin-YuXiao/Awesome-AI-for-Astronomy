@@ -2,6 +2,79 @@
  "date": "2026-12-22",
  "papers": [
   {
+   "id": "2612.35283",
+   "title": "xAct_bench: Testing AI for theoretical cosmology and gravitational wave physics",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-21T17:24:46Z",
+   "comment": "17 pages + appendices, 7 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Johannes Noller",
+    "Darpan Dhingra",
+    "Neel Shah",
+    "Sergi Sirera",
+    "Laurens Smulders"
+   ],
+   "n_authors": 5,
+   "relevant": true,
+   "summary": "Benchmark of 21 large language models on 20 research-level cosmology and gravitational-wave calculations using xAct finds model discrimination and harness effects.",
+   "topic": "Benchmarks",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.34215",
+   "title": "A Deep Learning Approach to Improving the Arrival-Direction Accuracy of Gamma-Ray Air-Shower Measurements with a Ground-Based Detector",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-21T07:43:03Z",
+   "comment": "",
+   "journal_ref": "Proceedings of the 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy (Gamma 2026)",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "M. Kobayashi",
+    "S. Okukawa",
+    "K. Hara",
+    "K. Hibino",
+    "Y. Katayose",
+    "K. Kawata"
+   ],
+   "n_authors": 11,
+   "relevant": true,
+   "summary": "Convolutional neural network on RGB-encoded particle-density and timing data from the Tibet-III array improves gamma-ray air-shower arrival-direction resolution by 10–15% over Cone-fit.",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.33956",
+   "title": "Galaxy-scale strong-lens candidates in Roman commissioning imaging",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-21T03:58:53Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "B. C. Nagam",
+    "P. L. Kelly"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Ensemble of four convolutional neural networks applied to Roman commissioning F158 imaging ranks 920,000 galaxies and finds 728 strong-lens candidates, mostly new.",
+   "topic": "Gravitational Lensing",
+   "model": "deepseek-flash"
+  },
+  {
    "id": "2612.32461",
    "title": "Machine learning prospects in black hole X-ray modelling",
    "primary": "astro-ph.HE",
@@ -21,14 +94,13 @@
     "Honghui Liu"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
-   "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "X-ray spectra of accreting black holes carry information on the spacetime, the geometry of the inner accretion flow and the state of the illuminated gas."
+   "relevant": true,
+   "summary": "Reviews machine learning emulators and physics-informed neural networks for accelerating black hole X-ray spectral and radiative transfer modelling.",
+   "topic": "Surveys and Reviews",
+   "model": "deepseek-flash"
   }
  ],
  "excluded": [],
- "updated": "2026-12-22T03:50:55+00:00",
- "model": null
+ "updated": "2026-12-22T11:23:07+00:00",
+ "model": "deepseek-flash"
 }
