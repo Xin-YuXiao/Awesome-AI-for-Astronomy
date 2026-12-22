@@ -3,7 +3,7 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 129,
+ "count": 130,
  "topics": {
   "Galaxies": 17,
   "Cosmology and Large-Scale Structure": 13,
@@ -11,7 +11,7 @@
   "Solar Physics and Heliophysics": 11,
   "Gravitational Waves": 10,
   "Time-Domain Astronomy and Transients": 10,
-  "High-Energy Astrophysics and Astroparticle Physics": 8,
+  "High-Energy Astrophysics and Astroparticle Physics": 9,
   "Foundation Models and Representation Learning": 8,
   "Planetary Science and Small Bodies": 7,
   "Agents and Retrieval Systems": 6,
@@ -25,22 +25,9 @@
   "Surveys and Reviews": 1,
   "Radio Astronomy": 1
  },
- "overview": "December 2026 centred on Gaia DR4 variability at hundred-million to billion-source scale, using autoencoders, hierarchical classifiers, transformers and latent representations. Simulation-based inference with normalizing flows and amortised neural posteriors expanded across CMB cosmology, gravitational waves, LISA, neutron-star pulse profiles, reionization and exoplanet atmospheres. Emulators and neural reconstruction targeted 21-cm, weak lensing, cosmic fields, solar wind and planetary climate. Survey pipelines advanced for Euclid, Rubin, DESI, ZTF and CTAO, while new benchmarks and agent tools addressed weak-signal recovery and validation.",
- "themes": [
-  "Gaia DR4 variability classification and latent representations",
-  "Simulation-based inference and neural posterior estimation",
-  "Emulators and neural field reconstruction",
-  "Survey-scale detection, morphology and transient pipelines",
-  "Benchmarks, agent skills and scientific validation"
- ],
- "highlights": [
-  "2612.10394",
-  "2612.04426",
-  "2612.19091",
-  "2612.10543",
-  "2612.10219",
-  "2612.05281"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-21T05:19:56+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-22T03:50:55+00:00"
 }

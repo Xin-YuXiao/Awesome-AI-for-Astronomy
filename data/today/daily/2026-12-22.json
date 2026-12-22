@@ -1,0 +1,34 @@
+{
+ "date": "2026-12-22",
+ "papers": [
+  {
+   "id": "2612.32461",
+   "title": "Machine learning prospects in black hole X-ray modelling",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.IM",
+    "gr-qc"
+   ],
+   "published": "2026-12-19T18:05:43Z",
+   "comment": "32 pages, 7 figures. Invited chapter for the book \"Machine Learning Techniques for Astrophysics and Cosmology\" (Eds. C. Bambi, V. Kashyap, S. Shashank and N. Yoshida, Springer Singapore, expected in 2027)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Swarnim Shashank",
+    "Temurbek Mirzaev",
+    "Honghui Liu"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "X-ray spectra of accreting black holes carry information on the spacetime, the geometry of the inner accretion flow and the state of the illuminated gas."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-22T03:50:55+00:00",
+ "model": null
+}
