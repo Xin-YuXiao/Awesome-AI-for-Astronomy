@@ -2,36 +2,6 @@
  "date": "2026-12-23",
  "papers": [
   {
-   "id": "2612.37467",
-   "title": "Fast Machine Learning for Science: A Roadmap",
-   "primary": "physics.ins-det",
-   "categories": [
-    "physics.ins-det",
-    "astro-ph.IM",
-    "hep-ex",
-    "physics.data-an"
-   ],
-   "published": "2026-12-22T16:52:31Z",
-   "comment": "63 pages, 42 figures, 2 tables. Roadmap based on the 7th Fast Machine Learning for Science Conference (UC San Diego, August 31 - September 4, 2026). To be submitted to PRX Intelligence",
-   "journal_ref": "",
-   "doi": "",
-   "links": [],
-   "authors": [
-    "Javier Duarte",
-    "Ryan Kastner",
-    "Thea Aarrestad",
-    "Gert Cauwenberghs",
-    "Yuan-Tang Chou",
-    "Philip Harris"
-   ],
-   "n_authors": 261,
-   "relevant": null,
-   "summary": "",
-   "topic": "Radio Astronomy",
-   "model": null,
-   "excerpt": "The fast machine learning (ML) community has demonstrated that ML can operate within the real-time constraints of scientific experiments."
-  },
-  {
    "id": "2612.37416",
    "title": "Distributed sequential simulation-based inference for massive black hole binaries",
    "primary": "gr-qc",
@@ -59,57 +29,10 @@
     "Mauro Pieroni"
    ],
    "n_authors": 7,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Distributed simulation-based inference pipeline with truncated sequential flow matching estimates massive black hole binary parameters for LISA, matching nested sampling and scaling to overlapping signals.",
    "topic": "Simulation-Based Inference",
-   "model": null,
-   "excerpt": "Massive black hole binaries (MBHBs) are one of the key target sources for the Laser Interferometer Space Antenna (LISA)."
-  },
-  {
-   "id": "2612.36955",
-   "title": "Quantifying the Impact of Birefringence on Radio-Based In-Ice Neutrino Detectors",
-   "primary": "astro-ph.IM",
-   "categories": [
-    "astro-ph.IM",
-    "hep-ph"
-   ],
-   "published": "2026-12-22T12:53:30Z",
-   "comment": "",
-   "journal_ref": "",
-   "doi": "",
-   "links": [],
-   "authors": [
-    "Nils Heyer",
-    "Christian Glaser"
-   ],
-   "n_authors": 2,
-   "relevant": null,
-   "summary": "",
-   "topic": "Radio Astronomy",
-   "model": null,
-   "excerpt": "Polar ice is the detector medium of choice for several current and future radio-based neutrino detectors."
-  },
-  {
-   "id": "2612.36949",
-   "title": "Measurements of Ultra-high-energy Cosmic-ray Mass Composition Burdened by Systematic Uncertainties Coming from Air-shower Modelling",
-   "primary": "astro-ph.HE",
-   "categories": [
-    "astro-ph.HE"
-   ],
-   "published": "2026-12-22T12:47:33Z",
-   "comment": "submitted proceedings of ISVHECRI 2026",
-   "journal_ref": "",
-   "doi": "",
-   "links": [],
-   "authors": [
-    "Jakub Vícha"
-   ],
-   "n_authors": 1,
-   "relevant": null,
-   "summary": "",
-   "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "The interpretation of ultra-high-energy cosmic-ray measurements in terms of primary mass composition is limited by uncertainties in the modelling of hadronic interactions in extensive air showers coming from extrapolations well beyond the kinematic and energy..."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.36655",
@@ -129,11 +52,10 @@
     "Moritz Münchmeyer"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
-   "topic": "Cosmology and Large-Scale Structure",
-   "model": null,
-   "excerpt": "We apply \\emph{MadEvolve}, an evolutionary algorithm-search framework based on large language models (LLMs), to baryon acoustic oscillation (BAO) reconstruction."
+   "relevant": true,
+   "summary": "LLM-driven evolutionary search discovers BAO reconstruction algorithm TWIST, improving DESI DR1 cosmological parameter constraints and reducing dynamical dark-energy preference.",
+   "topic": "Language and Vision-Language Models",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.36373",
@@ -158,37 +80,10 @@
     "Songzhan Chen"
    ],
    "n_authors": 8,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "GNNTransformer improves LHAASO-KM2A cosmic-ray and gamma-ray arrival-direction reconstruction, cutting angular resolution by 22–31% and increasing point-source sensitivity.",
    "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "Very-high-energy (VHE) and ultrahigh-energy (UHE) gamma-ray observations probe cosmic-ray acceleration, and the performance of ground-based extensive-air-shower (EAS) arrays depends critically on arrival-direction reconstruction."
-  },
-  {
-   "id": "2612.36003",
-   "title": "Constraining the Quasar Luminosity Function at \\(z\\sim5-6\\) with ML-assisted Selection in DESI DR1",
-   "primary": "astro-ph.GA",
-   "categories": [
-    "astro-ph.GA"
-   ],
-   "published": "2026-12-21T23:25:06Z",
-   "comment": "18 pages, 9 figures and 2 tables in the main text",
-   "journal_ref": "",
-   "doi": "",
-   "links": [],
-   "authors": [
-    "Guangping Ye",
-    "Huanian Zhang",
-    "Qingwen Wu",
-    "Xuebing Wu",
-    "Luis C. Ho"
-   ],
-   "n_authors": 5,
-   "relevant": null,
-   "summary": "",
-   "topic": "Galaxies",
-   "model": null,
-   "excerpt": "The quasar luminosity function (QLF) at $$z\\gtrsim5$$ provides key constraints on the demographics and growth of supermassive black holes in the early Universe, as well as their potential contribution to cosmic reionization."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.35838",
@@ -212,14 +107,30 @@
     "Shun Saito"
    ],
    "n_authors": 7,
-   "relevant": null,
-   "summary": "",
-   "topic": "Galaxies",
-   "model": null,
-   "excerpt": "Simulating galaxy images and spectra for upcoming slitless spectroscopic surveys, such as the Nancy Grace Roman Space Telescope, requires realistic galaxy morphologies to model how the spatial distribution of emission shapes observed grism spectra."
+   "relevant": true,
+   "summary": "Conditional diffusion GAN generates Roman-like galaxy Hα and continuum morphology maps from IllustrisTNG, outperforming a WGAN and matching simulation properties.",
+   "topic": "Source Detection, Deblending and Image Simulation",
+   "model": "deepseek-flash"
   }
  ],
- "excluded": [],
+ "excluded": [
+  {
+   "id": "2612.37467",
+   "title": "Fast Machine Learning for Science: A Roadmap"
+  },
+  {
+   "id": "2612.36955",
+   "title": "Quantifying the Impact of Birefringence on Radio-Based In-Ice Neutrino Detectors"
+  },
+  {
+   "id": "2612.36949",
+   "title": "Measurements of Ultra-high-energy Cosmic-ray Mass Composition Burdened by Systematic Uncertainties Coming from Air-shower Modelling"
+  },
+  {
+   "id": "2612.36003",
+   "title": "Constraining the Quasar Luminosity Function at \\(z\\sim5-6\\) with ML-assisted Selection in DESI DR1"
+  }
+ ],
  "updated": "2026-12-23T07:06:39+00:00",
  "model": null
 }

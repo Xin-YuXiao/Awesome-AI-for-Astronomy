@@ -3,25 +3,39 @@
  "start": "2026-12-21",
  "end": "2026-12-27",
  "final": false,
- "count": 21,
+ "count": 17,
  "topics": {
-  "Galaxies": 4,
-  "High-Energy Astrophysics and Astroparticle Physics": 3,
-  "Cosmology and Large-Scale Structure": 2,
   "Simulation-Based Inference": 2,
-  "Radio Astronomy": 2,
+  "Galaxies": 2,
+  "High-Energy Astrophysics and Astroparticle Physics": 2,
   "Solar Physics and Heliophysics": 1,
+  "Cosmology and Large-Scale Structure": 1,
   "Observing and Instrumentation": 1,
   "Gravitational Waves": 1,
   "Foundation Models and Representation Learning": 1,
   "Time-Domain Astronomy and Transients": 1,
   "Benchmarks": 1,
   "Gravitational Lensing": 1,
-  "Surveys and Reviews": 1
+  "Surveys and Reviews": 1,
+  "Language and Vision-Language Models": 1,
+  "Source Detection, Deblending and Image Simulation": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-23T07:06:39+00:00"
+ "overview": "This period covers simulation-based inference for LISA massive black-hole binaries and cosmic-field reconstruction, CNNs and transformers for Roman transient detection, Roman strong lenses, SDSS morphology, and LHAASO arrival directions. Generative models accelerate Geant4 and Roman galaxy maps, while LLM benchmarks and evolutionary search target cosmology calculations and DESI BAO reconstruction.",
+ "themes": [
+  "Simulation-based inference for LISA and cosmic fields",
+  "Neural detection and reconstruction in surveys and detectors",
+  "Generative models for simulation and galaxy maps",
+  "LLM benchmarks and algorithm discovery",
+  "Roman and DESI candidate searches"
+ ],
+ "highlights": [
+  "2612.35283",
+  "2612.37416",
+  "2612.30936",
+  "2612.29503",
+  "2612.30880",
+  "2612.36373"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-23T14:51:17+00:00"
 }
