@@ -3,37 +3,25 @@
  "start": "2026-12-21",
  "end": "2026-12-27",
  "final": false,
- "count": 13,
+ "count": 21,
  "topics": {
-  "Galaxies": 2,
+  "Galaxies": 4,
+  "High-Energy Astrophysics and Astroparticle Physics": 3,
+  "Cosmology and Large-Scale Structure": 2,
+  "Simulation-Based Inference": 2,
+  "Radio Astronomy": 2,
   "Solar Physics and Heliophysics": 1,
-  "Cosmology and Large-Scale Structure": 1,
-  "Simulation-Based Inference": 1,
   "Observing and Instrumentation": 1,
   "Gravitational Waves": 1,
   "Foundation Models and Representation Learning": 1,
   "Time-Domain Astronomy and Transients": 1,
   "Benchmarks": 1,
-  "High-Energy Astrophysics and Astroparticle Physics": 1,
   "Gravitational Lensing": 1,
   "Surveys and Reviews": 1
  },
- "overview": "This week's work centers on CNN ensembles for survey tasks: solar energetic particles, DESI damped Lyman-alpha finders, Roman transient detection and strong-lens candidates. Generative and graph models accelerate simulations and reconstruct cosmic fields; benchmarks evaluate LLM cosmology calculations and foundation-model transferability.",
- "themes": [
-  "CNN classification and detection pipelines",
-  "Simulation-based and generative inference",
-  "LLM and foundation-model benchmarks",
-  "Survey candidate discovery",
-  "Gravitational-wave follow-up"
- ],
- "highlights": [
-  "2612.35283",
-  "2612.29503",
-  "2612.33956",
-  "2612.29773",
-  "2612.30880",
-  "2612.30948"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-22T11:23:12+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-23T07:06:39+00:00"
 }

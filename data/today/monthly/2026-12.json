@@ -3,15 +3,15 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 133,
+ "count": 141,
  "topics": {
-  "Galaxies": 17,
-  "Cosmology and Large-Scale Structure": 13,
-  "Simulation-Based Inference": 11,
+  "Galaxies": 19,
+  "Cosmology and Large-Scale Structure": 14,
+  "Simulation-Based Inference": 12,
+  "High-Energy Astrophysics and Astroparticle Physics": 11,
   "Solar Physics and Heliophysics": 11,
   "Gravitational Waves": 10,
   "Time-Domain Astronomy and Transients": 10,
-  "High-Energy Astrophysics and Astroparticle Physics": 9,
   "Foundation Models and Representation Learning": 8,
   "Planetary Science and Small Bodies": 7,
   "Agents and Retrieval Systems": 6,
@@ -21,26 +21,13 @@
   "Exoplanets": 4,
   "Stars and Stellar Spectroscopy": 3,
   "Source Detection, Deblending and Image Simulation": 3,
+  "Radio Astronomy": 3,
   "Datasets": 2,
-  "Surveys and Reviews": 2,
-  "Radio Astronomy": 1
+  "Surveys and Reviews": 2
  },
- "overview": "Gaia DR4 variability dominated: neural latent spaces and supervised/cascade classifiers assign classes to hundreds of millions of sources. Simulation-based inference with normalizing flows and neural posterior/ratio estimation expanded across CMB, reionization, line-intensity mapping, LISA and gravitational-wave inference. Strong-lensing searches produced large Euclid DR1 and Roman candidate sets, while benchmarks (PhyTS, LensAudit, xAct_bench, gwskills) and models such as Surya 2.0 and READit target foundation-model and agent evaluation.",
- "themes": [
-  "Gaia DR4 variability classification at scale",
-  "Simulation-based inference and neural posterior estimation",
-  "Strong lensing searches and benchmarks",
-  "Foundation models and self-supervised representations",
-  "LLM agents and skill routing"
- ],
- "highlights": [
-  "2612.04426",
-  "2612.10394",
-  "2612.10219",
-  "2612.10543",
-  "2612.19091",
-  "2612.35283"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-22T19:11:36+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-23T07:06:39+00:00"
 }
