@@ -3,7 +3,7 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 137,
+ "count": 141,
  "topics": {
   "Galaxies": 17,
   "Cosmology and Large-Scale Structure": 13,
@@ -12,11 +12,11 @@
   "Gravitational Waves": 10,
   "Time-Domain Astronomy and Transients": 10,
   "High-Energy Astrophysics and Astroparticle Physics": 10,
+  "Agents and Retrieval Systems": 8,
   "Foundation Models and Representation Learning": 8,
+  "Gravitational Lensing": 7,
   "Planetary Science and Small Bodies": 7,
-  "Agents and Retrieval Systems": 6,
   "Observing and Instrumentation": 6,
-  "Gravitational Lensing": 5,
   "Benchmarks": 5,
   "Exoplanets": 4,
   "Source Detection, Deblending and Image Simulation": 4,
@@ -26,22 +26,9 @@
   "Radio Astronomy": 1,
   "Language and Vision-Language Models": 1
  },
- "overview": "Gaia DR4 dominated the month, with machine-learning variability catalogues for hundreds of millions of sources and neural latent representations used to recover rare classes such as γ Doradus stars. Simulation-based inference with normalizing flows and neural posterior estimation continued to spread across LISA binaries, neutron-star equations of state, reionization, line-intensity mapping and exoplanet retrievals. Other concentrated work included Euclid and Roman strong-lens searches, Rubin and DESI transient pipelines, multimodal and self-supervised representations of galaxy images and spectra, heliophysics foundation models, and new agent benchmarks such as LensAudit and xAct_bench.",
- "themes": [
-  "Gaia DR4 variability classification at catalogue scale",
-  "Simulation-based inference and normalizing flows",
-  "Strong-lensing searches and AI-agent benchmarking",
-  "Multimodal and self-supervised representations",
-  "Transient pipelines for Rubin, Roman and DESI"
- ],
- "highlights": [
-  "2612.05842",
-  "2612.03624",
-  "2612.10219",
-  "2612.16172",
-  "2612.17547",
-  "2612.04426"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-23T14:51:21+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-24T08:42:54+00:00"
 }

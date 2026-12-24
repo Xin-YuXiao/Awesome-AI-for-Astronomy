@@ -1,0 +1,120 @@
+{
+ "date": "2026-12-24",
+ "papers": [
+  {
+   "id": "2612.39596",
+   "title": "Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-23T17:42:50Z",
+   "comment": "12 pages, 8 figures, 2 tables, 3 appendices. Catalogue available at https://github.com/xianghao-ma/Euclid-DR1-Cluster-Strong-Lenses-Data",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/xianghao-ma/Euclid-DR1-Cluster-Strong-Lenses-Data"
+   ],
+   "authors": [
+    "Xianghao Ma",
+    "Ran Li",
+    "Xiaoyue Cao",
+    "Yicheng Lai",
+    "Dingfeng Huang",
+    "Zheng Fang"
+   ],
+   "n_authors": 9,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Lensing",
+   "model": null,
+   "excerpt": "We present a catalogue of 1,051 strong gravitational lens candidates identified in a search of 33,101 galaxy cluster fields in Euclid Data Release 1 (DR1), forming a gold sample for strong-lensing modelling."
+  },
+  {
+   "id": "2612.39236",
+   "title": "CAMSPER: a governed agentic AI platform for data-intensive science",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "cs.AI"
+   ],
+   "published": "2026-12-23T14:49:20Z",
+   "comment": "7 pages, 2 figures, 2 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "A. Molaeinezhad",
+    "M. Riello",
+    "N. A. Walton",
+    "R. Daniels",
+    "F. De Angeli",
+    "E. A. González-Solares"
+   ],
+   "n_authors": 25,
+   "relevant": null,
+   "summary": "",
+   "topic": "Agents and Retrieval Systems",
+   "model": null,
+   "excerpt": "We present CAMSPER, the Cambridge Scientific Platform for Exploration and Research, a governed agentic AI platform for data-intensive scientific research."
+  },
+  {
+   "id": "2612.39224",
+   "title": "Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "quant-ph"
+   ],
+   "published": "2026-12-23T14:41:44Z",
+   "comment": "7 pages, Accepted for publication in IEEE 2nd International Conference on Quantum Artificial Intelligence proceedings",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Farida Farsian",
+    "Francesco Schillirò",
+    "Andrea Bulgarelli",
+    "Carlo Burigana",
+    "Vincenzo Cardone",
+    "Massimo Meneghetti"
+   ],
+   "n_authors": 14,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Lensing",
+   "model": null,
+   "excerpt": "Quantum machine learning (QML) is frequently proposed for image classification, yet on realistic scientific imagery quantum models rarely match convolutional neural networks (CNNs)."
+  },
+  {
+   "id": "2612.38051",
+   "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "astro-ph.CO",
+    "astro-ph.IM",
+    "hep-th"
+   ],
+   "published": "2026-12-22T23:25:11Z",
+   "comment": "6 pages + references, 2 figures, 3 tables. Contribution to the proceedings of the 3rd Machine Learning for Astrophysics conference (ML4Astro3), Springer. Code: https://github.com/AndriusT/MAS-Babel",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/AndriusT/MAS-Babel"
+   ],
+   "authors": [
+    "Andrius Tamošiūnas"
+   ],
+   "n_authors": 1,
+   "relevant": null,
+   "summary": "",
+   "topic": "Agents and Retrieval Systems",
+   "model": null,
+   "excerpt": "Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is an open..."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-24T08:42:54+00:00",
+ "model": null
+}
