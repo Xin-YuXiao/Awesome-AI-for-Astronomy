@@ -3,13 +3,12 @@
  "start": "2026-12-21",
  "end": "2026-12-27",
  "final": false,
- "count": 21,
+ "count": 20,
  "topics": {
   "Gravitational Lensing": 3,
   "Simulation-Based Inference": 2,
   "Galaxies": 2,
   "High-Energy Astrophysics and Astroparticle Physics": 2,
-  "Agents and Retrieval Systems": 2,
   "Solar Physics and Heliophysics": 1,
   "Cosmology and Large-Scale Structure": 1,
   "Observing and Instrumentation": 1,
@@ -19,11 +18,25 @@
   "Benchmarks": 1,
   "Surveys and Reviews": 1,
   "Language and Vision-Language Models": 1,
-  "Source Detection, Deblending and Image Simulation": 1
+  "Source Detection, Deblending and Image Simulation": 1,
+  "Agents and Retrieval Systems": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-24T08:42:54+00:00"
+ "overview": "This period features strong-lensing searches with CNN ensembles and multimodal agents on Roman and Euclid imaging, simulation acceleration and inference via conditional VAEs and distributed flow matching, and transient classification benchmarks for Roman. Other work covers air-shower direction reconstruction, solar energetic particles, galaxy morphology, and LLM/agent evaluation.",
+ "themes": [
+  "Strong-lens candidate searches with CNNs and multimodal agents",
+  "Simulation acceleration and simulation-based inference",
+  "Transient detection and survey benchmarks",
+  "LLM and agent evaluation for astronomy",
+  "Air-shower and solar particle reconstruction"
+ ],
+ "highlights": [
+  "2612.30880",
+  "2612.29773",
+  "2612.35283",
+  "2612.37416",
+  "2612.39236",
+  "2612.30948"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-24T16:23:01+00:00"
 }

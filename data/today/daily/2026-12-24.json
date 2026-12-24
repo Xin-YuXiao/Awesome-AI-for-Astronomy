@@ -24,11 +24,10 @@
     "Zheng Fang"
    ],
    "n_authors": 9,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Multimodal LLMs and agents search Euclid DR1 cluster fields, yielding 1,051 strong-lensing candidates, 586 potentially new.",
    "topic": "Gravitational Lensing",
-   "model": null,
-   "excerpt": "We present a catalogue of 1,051 strong gravitational lens candidates identified in a search of 33,101 galaxy cluster fields in Euclid Data Release 1 (DR1), forming a gold sample for strong-lensing modelling."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.39236",
@@ -52,11 +51,10 @@
     "E. A. González-Solares"
    ],
    "n_authors": 25,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Governed agentic AI platform supports multi-step research using project knowledge, code and tools, with deployments in astronomical surveys.",
    "topic": "Agents and Retrieval Systems",
-   "model": null,
-   "excerpt": "We present CAMSPER, the Cambridge Scientific Platform for Exploration and Research, a governed agentic AI platform for data-intensive scientific research."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.39224",
@@ -80,41 +78,18 @@
     "Massimo Meneghetti"
    ],
    "n_authors": 14,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Variational quantum classifiers with five image encodings reach 92.7% accuracy on strong-lensing cutouts, matching an Inception CNN using 240 quantum parameters.",
    "topic": "Gravitational Lensing",
-   "model": null,
-   "excerpt": "Quantum machine learning (QML) is frequently proposed for image classification, yet on realistic scientific imagery quantum models rarely match convolutional neural networks (CNNs)."
-  },
-  {
-   "id": "2612.38051",
-   "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics",
-   "primary": "cs.AI",
-   "categories": [
-    "cs.AI",
-    "astro-ph.CO",
-    "astro-ph.IM",
-    "hep-th"
-   ],
-   "published": "2026-12-22T23:25:11Z",
-   "comment": "6 pages + references, 2 figures, 3 tables. Contribution to the proceedings of the 3rd Machine Learning for Astrophysics conference (ML4Astro3), Springer. Code: https://github.com/AndriusT/MAS-Babel",
-   "journal_ref": "",
-   "doi": "",
-   "links": [
-    "https://github.com/AndriusT/MAS-Babel"
-   ],
-   "authors": [
-    "Andrius Tamošiūnas"
-   ],
-   "n_authors": 1,
-   "relevant": null,
-   "summary": "",
-   "topic": "Agents and Retrieval Systems",
-   "model": null,
-   "excerpt": "Multi-agent systems (MAS), which combine large language model (LLM) agents in roles such as solver and critic, are a popular way to make LLMs more capable in science research, but whether they outperform a single reasoning model, and at what cost, is an open..."
+   "model": "deepseek-flash"
   }
  ],
- "excluded": [],
+ "excluded": [
+  {
+   "id": "2612.38051",
+   "title": "Are Multiple AI Agents Smarter than One? Benchmarking Multi-Agent Systems in Theoretical Physics and Mathematics"
+  }
+ ],
  "updated": "2026-12-24T08:42:54+00:00",
  "model": null
 }

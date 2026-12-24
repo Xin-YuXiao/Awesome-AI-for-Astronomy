@@ -3,7 +3,7 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 141,
+ "count": 140,
  "topics": {
   "Galaxies": 17,
   "Cosmology and Large-Scale Structure": 13,
@@ -12,10 +12,10 @@
   "Gravitational Waves": 10,
   "Time-Domain Astronomy and Transients": 10,
   "High-Energy Astrophysics and Astroparticle Physics": 10,
-  "Agents and Retrieval Systems": 8,
   "Foundation Models and Representation Learning": 8,
   "Gravitational Lensing": 7,
   "Planetary Science and Small Bodies": 7,
+  "Agents and Retrieval Systems": 7,
   "Observing and Instrumentation": 6,
   "Benchmarks": 5,
   "Exoplanets": 4,
@@ -26,9 +26,22 @@
   "Radio Astronomy": 1,
   "Language and Vision-Language Models": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-24T08:42:54+00:00"
+ "overview": "December's work centred on Gaia DR4 variability catalogues, with unsupervised embeddings, hierarchical classifiers, Transformers and normalizing flows producing large candidate sets. Strong-lensing searches and benchmarks expanded on Euclid DR1 and Roman commissioning imaging, while simulation-based inference and flow emulators advanced for CMB, gravitational-wave, 21-cm and exoplanet retrievals. New resources include PhyTS, LensAudit, Surya 2.0, Rubin's Real/Bogus classifier and DESI transient classifications.",
+ "themes": [
+  "Gaia DR4 variability classification and representation learning",
+  "Strong-lensing searches and benchmarks on Euclid and Roman",
+  "Simulation-based inference and normalizing-flow emulators",
+  "Neural surrogates and physics-guided reconstruction",
+  "Agents, benchmarks and multimodal foundation models"
+ ],
+ "highlights": [
+  "2612.10394",
+  "2612.10219",
+  "2612.19091",
+  "2612.17547",
+  "2612.01044",
+  "2612.04426"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-24T16:23:07+00:00"
 }
