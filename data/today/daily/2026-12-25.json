@@ -1,0 +1,93 @@
+{
+ "date": "2026-12-25",
+ "papers": [
+  {
+   "id": "2612.39814",
+   "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-24T13:20:12Z",
+   "comment": "12 Figures, 5 Tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Julius Gassert",
+    "A. J. Amsellem",
+    "I. Magaña Hernandez",
+    "A. Palmese",
+    "B. Poczos"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Waves",
+   "model": null,
+   "excerpt": "Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, agnostic approaches."
+  },
+  {
+   "id": "2612.40038",
+   "title": "The Ultraviolet Luminosity Function and Cosmic Evolution of Little Red Dots at \\(z\\sim3.0-8.5\\)",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-23T22:17:25Z",
+   "comment": "20 pages main text, Figure 4 and 5 are the main results, sumitted",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Guangping Ye",
+    "Huanian Zhang",
+    "Chenxuan Zhang",
+    "Qingwen Wu",
+    "Luis C. Ho",
+    "Jian-min Wang"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "The cosmic abundance and redshift evolution of little red dots (LRDs) remain poorly constrained, owing in part to differences in the selection criteria and the resulting discrepancies among published measurements."
+  },
+  {
+   "id": "2612.39784",
+   "title": "Wide unseen companions to white dwarfs within 500pc from joint Gaia DR4 and multi-epoch archival astrometry",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.GA",
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-23T19:00:00Z",
+   "comment": "Submitted to MNRAS. 24 pages, 10 figures, 6 tables. The analysis and manuscript preparation were produced with generative AI agents, directed and checked by the human authors. Comments welcome. Code, data and the full session transcript can be be found in https://github.com/frozensimo/gaia-dr4-wide-dark-wds-public",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/frozensimo/gaia-dr4-wide-dark-wds-public"
+   ],
+   "authors": [
+    "Simone Scaringi",
+    "Paul J. Groot",
+    "Christian Knigge",
+    "James Munday",
+    "Kieran O'Brien  ( Durham University",
+    "INAF-Osservatorio Astronomico di Capodimonte  Radboud University  University of Cape Town  SAAO  University of Southampton  University of Potsdam  Durham University)"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "White dwarfs (WDs) are well suited to searches for unseen companions because photometry alone can rule out main-sequence companions."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-25T02:26:01+00:00",
+ "model": null
+}
