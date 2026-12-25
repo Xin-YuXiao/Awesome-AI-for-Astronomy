@@ -2,6 +2,30 @@
  "date": "2026-12-25",
  "papers": [
   {
+   "id": "2612.41336",
+   "title": "Identification of Astrophysical Tau Neutrinos and Neutrino Flavor Measurement with 13 Years of IceCube Cascade Data",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-24T17:58:25Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Zheyang Chen",
+    "Zelong Zhang",
+    "Joanna Kiryluk",
+    "for the IceCube Collaboration"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Boosted decision trees applied to 13 years of IceCube cascade data identify six astrophysical tau-neutrino candidates and constrain flavor composition.",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": "deepseek-flash"
+  },
+  {
    "id": "2612.39814",
    "title": "Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP",
    "primary": "astro-ph.HE",
@@ -22,38 +46,78 @@
     "B. Poczos"
    ],
    "n_authors": 5,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "UMAP clustering of 259 GWTC-5.0 binary black hole mergers identifies four mass groups and three outliers.",
    "topic": "Gravitational Waves",
-   "model": null,
-   "excerpt": "Population studies of LIGO/Virgo/KAGRA binary black hole (BBH) mergers often use strongly parametrized models that may obscure unexpected features, but the expanded gravitational wave transient catalog (GWTC) now enables flexible, agnostic approaches."
+   "model": "deepseek-flash"
   },
   {
-   "id": "2612.40038",
-   "title": "The Ultraviolet Luminosity Function and Cosmic Evolution of Little Red Dots at \\(z\\sim3.0-8.5\\)",
-   "primary": "astro-ph.GA",
+   "id": "2612.40862",
+   "title": "MLP Classification of cWB Triggers for Core-Collapse Supernovae Searches with a Single LIGO Detector",
+   "primary": "gr-qc",
    "categories": [
-    "astro-ph.GA"
+    "gr-qc",
+    "astro-ph.IM"
    ],
-   "published": "2026-12-23T22:17:25Z",
-   "comment": "20 pages main text, Figure 4 and 5 are the main results, sumitted",
+   "published": "2026-12-24T12:04:24Z",
+   "comment": "24 pages, 7 figures, 6 tables",
    "journal_ref": "",
    "doi": "",
    "links": [],
    "authors": [
-    "Guangping Ye",
-    "Huanian Zhang",
-    "Chenxuan Zhang",
-    "Qingwen Wu",
-    "Luis C. Ho",
-    "Jian-min Wang"
+    "G. M. R. Barbosa",
+    "Y. Zheng",
+    "M. Cavaglià",
+    "O. D. Aguiar"
    ],
-   "n_authors": 6,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "The cosmic abundance and redshift evolution of little red dots (LRDs) remain poorly constrained, owing in part to differences in the selection criteria and the resulting discrepancies among published measurements."
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Multi-layer perceptron classifies coherent WaveBurst triggers to separate simulated core-collapse supernova signals from noise in single-detector LIGO data, reaching F1 0.95–0.98.",
+   "topic": "Gravitational Waves",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.40706",
+   "title": "Differential Alcock-Paczyński-Ethrington tests: Joint analysis using a Gaussian Process based semi-parametric approach",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-24T10:04:41Z",
+   "comment": "24 pages, 10 figures, 1 table, comments are welcome!",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Pankaj Chavan",
+    "Tapomoy Guha Sarkar"
+   ],
+   "n_authors": 2,
+   "relevant": true,
+   "summary": "Gaussian process regression jointly reconstructs Alcock–Paczyński and Etherington distance statistics from DESI BAO and Type Ia supernova data, revealing evolving distance ordering.",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.40552",
+   "title": "Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-24T08:12:28Z",
+   "comment": "4 pages, 1 table. Presented as a contributed talk at IEEE MAPCON 2026. To be published in the conference proceedings",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Yogesh Wadadekar"
+   ],
+   "n_authors": 1,
+   "relevant": true,
+   "summary": "Perspective surveys AI for SKAO radio astronomy, covering AI-assisted software development, observatory operations, and science workflows, plus autonomy, governance, and workforce challenges.",
+   "topic": "Surveys and Reviews",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.39784",
@@ -80,14 +144,49 @@
     "INAF-Osservatorio Astronomico di Capodimonte  Radboud University  University of Cape Town  SAAO  University of Southampton  University of Potsdam  Durham University)"
    ],
    "n_authors": 6,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "White dwarfs (WDs) are well suited to searches for unseen companions because photometry alone can rule out main-sequence companions."
+   "relevant": true,
+   "summary": "Joint Gaia DR4 and archival astrometry, aided by generative AI agents, finds wide unseen companions to white dwarfs within 500 pc.",
+   "topic": "Agents and Retrieval Systems",
+   "model": "deepseek-flash"
+  },
+  {
+   "id": "2612.40894",
+   "title": "Digital Tycho: Benchmarking scientific discovery by AI through active telescope observations",
+   "primary": "cs.AI",
+   "categories": [
+    "cs.AI",
+    "astro-ph.EP",
+    "cond-mat.soft",
+    "cs.LG"
+   ],
+   "published": "2026-12-22T15:03:10Z",
+   "comment": "8 pages, 5 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Yusheng Chen",
+    "Ziyu Xu",
+    "Yi-Xin Liu",
+    "Jianfeng Li"
+   ],
+   "n_authors": 4,
+   "relevant": true,
+   "summary": "Benchmark has AI agents choose telescope exposures and infer axial tilt, masses, and force law for modified solar systems; agent scores varied widely.",
+   "topic": "Benchmarks",
+   "model": "deepseek-flash"
   }
  ],
- "excluded": [],
- "updated": "2026-12-25T02:26:01+00:00",
- "model": null
+ "excluded": [
+  {
+   "id": "2612.41368",
+   "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents"
+  },
+  {
+   "id": "2612.40038",
+   "title": "The Ultraviolet Luminosity Function and Cosmic Evolution of Little Red Dots at \\(z\\sim3.0-8.5\\)"
+  }
+ ],
+ "updated": "2026-12-25T10:16:47+00:00",
+ "model": "deepseek-flash"
 }

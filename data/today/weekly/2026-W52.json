@@ -3,28 +3,40 @@
  "start": "2026-12-21",
  "end": "2026-12-27",
  "final": false,
- "count": 23,
+ "count": 27,
  "topics": {
+  "Gravitational Waves": 3,
+  "High-Energy Astrophysics and Astroparticle Physics": 3,
   "Gravitational Lensing": 3,
+  "Cosmology and Large-Scale Structure": 2,
   "Simulation-Based Inference": 2,
   "Galaxies": 2,
-  "Gravitational Waves": 2,
-  "High-Energy Astrophysics and Astroparticle Physics": 2,
-  "Stars and Stellar Spectroscopy": 2,
+  "Benchmarks": 2,
+  "Surveys and Reviews": 2,
+  "Agents and Retrieval Systems": 2,
   "Solar Physics and Heliophysics": 1,
-  "Cosmology and Large-Scale Structure": 1,
   "Observing and Instrumentation": 1,
   "Foundation Models and Representation Learning": 1,
   "Time-Domain Astronomy and Transients": 1,
-  "Benchmarks": 1,
-  "Surveys and Reviews": 1,
   "Language and Vision-Language Models": 1,
-  "Source Detection, Deblending and Image Simulation": 1,
-  "Agents and Retrieval Systems": 1
+  "Source Detection, Deblending and Image Simulation": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-25T02:26:01+00:00"
+ "overview": "The period combines ML for gravitational-wave and high-energy astroparticle inference—LISA massive black-hole binaries, IceCube tau neutrinos, air-shower reconstruction—with strong-lens searches in Roman and Euclid imaging and cosmological field reconstruction. Simulation-based inference, graph networks, LLM discovery benchmarks and governed agent platforms are also represented.",
+ "themes": [
+  "Gravitational-wave and multimessenger inference",
+  "Strong-lensing searches in Roman and Euclid",
+  "Simulation-based inference and generative emulation",
+  "LLM agents and scientific-discovery benchmarks",
+  "Cosmological reconstruction and galaxy morphology"
+ ],
+ "highlights": [
+  "2612.35283",
+  "2612.40894",
+  "2612.37416",
+  "2612.33956",
+  "2612.39596",
+  "2612.29503"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-25T10:17:02+00:00"
 }
