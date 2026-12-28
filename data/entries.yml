@@ -546,6 +546,13 @@ sections:
     note: Oral
 - title: Agents and Retrieval Systems
   entries:
+  - name: CAMSPER
+    title: 'CAMSPER: a governed agentic AI platform for data-intensive science'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.39236
+      Project: https://camsper.ast.cam.ac.uk
+    desc: Governed multi-agent AI platform developed at Cambridge for large astronomical surveys (deployed on WEAVE and Gaia DPAC with over 100 MCP astronomy tools and local/Zenith/commercial LLMs), raising pass rates across 8 of 9 models by 19–53 percentage points on 148 public evaluation tasks.
   - title: 'NuSrcAgent: An AI Agent for High-Energy Neutrino Source Searches'
     venue: arXiv 2026
     links:
@@ -1402,6 +1409,17 @@ sections:
       desc: Semi-supervised network that combines contrastive, color and redshift losses on CANDELS images.
 - title: Gravitational Lensing
   entries:
+  - title: 'Strongly Lensed Images in Galaxy Clusters from Euclid DR1: A Gold Sample for High-Precision Lens Modelling'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.39596
+      Data: https://github.com/xianghao-ma/Euclid-DR1-Cluster-Strong-Lenses-Data
+    desc: Training-free two-stage MLLM (GPT-6.2-Sol) and four-agent (GPT-6.2-Astra) pipeline screens 33,101 Euclid DR1 galaxy cluster fields to yield 1,051 expert-confirmed Grade A and B strong-lens candidates (78.7% purity, 14/14 secure Q1 clusters recovered as Grade A).
+  - title: 'Quantum Machine Learning for Strong Gravitational Lens Finding: A Study of Image Encodings'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.39224
+    desc: Benchmarks five quantum image encodings on 1,100 simulated strong-lensing cutouts under a fixed variational quantum classifier and introduces a training-free RBF-SVM separability probe, reaching 92.7% test accuracy with a 240-parameter VQC on frozen Inception CNN features.
   - title: 'LensFusion: Joint Pixelated Reconstruction of Strong Lens Mass, Light and Sources with Diffusion Priors'
     venue: arXiv 2026
     links:
@@ -1767,6 +1785,14 @@ sections:
     desc: Image-to-image Schrödinger bridge translates DESI Legacy Survey images of Bright Galaxy Survey targets into Euclid VIS-like images, recovering structure down to 0.37 arcsec and reducing the bias of structural measurements such as the Petrosian radius.
 - title: Stars and Stellar Spectroscopy
   entries:
+  - name: PANLEO
+    title: The catalogue of clusters, associations, and tidal streams. I. An initial catalogue of clusters in Gaia DR4
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.39517
+      Data: https://zenodo.org/records/25562149
+      Project: https://ccats.io/
+    desc: Introduces PANLEO, a mutual-reachability density-based unsupervised clustering algorithm with locally uniform noise calibration and projected-parallax scaling, applied to 932.8 million Gaia DR4 stars to catalogue 12,495 star clusters, associations and streams (7,212 high-quality).
   - title: 'Physically Motivated Gaussian Processes for Stellar Variability I: A Starspot Kernel with Differential Rotation'
     venue: arXiv 2026
     links:
@@ -3129,6 +3155,12 @@ sections:
     desc: Predicts hits on virtual optical modules between real ones to super-resolve neutrino telescope events, improving muon angular reconstruction.
 - title: Gravitational Waves
   entries:
+  - name: GFMPE
+    title: 'GFMPFE: inferring supermassive black hole binary parameters from simulated space-based detector data with gaps'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.38481
+    desc: Gap-aware conditional flow matching (890M-parameter ResMLP velocity network trained on 6×10⁸ simulated gapped Taiji TDI spectra) infers 11 supermassive black hole binary parameters with calibrated P–P coverage over 1,000 events and tightens mass-ratio and ecliptic-latitude constraints by 4.9× and 2.4× over band-limited Whittle-likelihood MCMC.
   - name: GW-FALCON II
     title: 'An Enhanced Feature-Driven Framework for Early Detection and Time-to-Merger Estimation of BNS and NSBH Inspirals in Next-Generation GW Detector Networks'
     venue: arXiv 2026
