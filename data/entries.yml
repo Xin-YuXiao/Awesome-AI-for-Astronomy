@@ -116,6 +116,11 @@ sections:
     links:
       Paper: https://arxiv.org/abs/2501.19064
     desc: Review of deep learning methods for Imaging Atmospheric Cherenkov Telescope data, covering gamma-hadron separation, event reconstruction and fast simulation.
+  - title: Artificial Intelligence (AI) Technologies for Next-Generation Radio Astronomy
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.40552
+    desc: Review of large language models, agentic coding and domain-specific deep learning across observatory software, four-level autonomous operations, instrument modelling and science pipelines for SKAO and next-generation radio arrays.
 - title: Foundation Models and Representation Learning
   subsections:
   - title: Images
@@ -546,6 +551,13 @@ sections:
     note: Oral
 - title: Agents and Retrieval Systems
   entries:
+  - title: Wide unseen companions to white dwarfs within 500pc from joint Gaia DR4 and multi-epoch archival astrometry
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.39784
+      Code: https://github.com/frozensimo/gaia-dr4-wide-dark-wds-public
+      Data: https://zenodo.org/records/25496695
+    desc: Coding agents with terminal execution (Antigravity / Gemini 4 Neon and Claude Code / Opus 5 and 5.5) under human direction run an end-to-end Gaia DR4 plus SDSS, PS1 and ZTF archival astrometric search across 137,850 white dwarfs, detecting 28 wide unseen companions including Gaia BH27 and four compact-object candidates with full public provenance.
   - title: 'NuSrcAgent: An AI Agent for High-Energy Neutrino Source Searches'
     venue: arXiv 2026
     links:
@@ -1767,6 +1779,12 @@ sections:
     desc: Image-to-image Schrödinger bridge translates DESI Legacy Survey images of Bright Galaxy Survey targets into Euclid VIS-like images, recovering structure down to 0.37 arcsec and reducing the bias of structural measurements such as the Petrosian radius.
 - title: Stars and Stellar Spectroscopy
   entries:
+  - title: 'The SpecCLIP Gaia DR4 Catalog I: Model Adaptation, Stellar Atmospheric Parameters, and Chemical Abundances'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.41000
+      Data: https://nadc.china-vo.org/data/specclip/
+    desc: Adapts the frozen SpecCLIP contrastive spectral foundation model to Gaia DR4 B-spline XP spectra via retrained MLP ensembles to derive atmospheric parameters, abundances and asteroseismic giant properties for 1.46 billion stars, publicly releasing 390.7 million stars with mean XP SNR above 10 and 32.7 million red giants.
   - title: 'Physically Motivated Gaussian Processes for Stellar Variability I: A Starspot Kernel with Differential Rotation'
     venue: arXiv 2026
     links:
@@ -3129,6 +3147,11 @@ sections:
     desc: Predicts hits on virtual optical modules between real ones to super-resolve neutrino telescope events, improving muon angular reconstruction.
 - title: Gravitational Waves
   entries:
+  - title: Identifying Subpopulations and Outliers in the GWTC-5.0 Binary Black Hole Merger Population With UMAP
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.39814
+    desc: Applies Optuna-tuned UMAP and HDBSCAN clustering to 103,600 selection-weighted posterior samples from 259 GWTC-5.0 binary black hole mergers, separating eight subpopulations and three outlier mergers (GW231123, GW241011 and GW241110) alongside chirp-mass-stratified hierarchical Bayesian spin inference.
   - name: GW-FALCON II
     title: 'An Enhanced Feature-Driven Framework for Early Detection and Time-to-Merger Estimation of BNS and NSBH Inspirals in Next-Generation GW Detector Networks'
     venue: arXiv 2026
@@ -3568,6 +3591,13 @@ sections:
     desc: Fine-tunes multimodal LLMs on diagnostic plots, text and numerical features to classify pulsar candidates, outperforming earlier machine learning classifiers after a few training epochs.
 - title: Planetary Science and Small Bodies
   entries:
+  - title: 'A reliability score for Gaia DR4 asteroid rotation periods: period doubling and scanning-law aliases'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.40184
+      Code: https://github.com/sehajchawla/gaia-dr4-period-reliability
+      Data: https://zenodo.org/records/25573171
+    desc: Trains a histogram gradient-boosted tree with nested isotonic calibration on 15,568 LCDB-matched asteroids using Gaia DR4 catalogue features, reaching 0.899 ROC AUC on high-quality periods and scoring all 55,488 DR4 asteroids to yield 18,913 high-reliability periods while diagnosing period doubling and scanning-law aliases.
   - name: PCGS
     title: 'PCGS: Photometrically constrained Gaussian splatting for sparse-view asteroid shape reconstruction'
     venue: arXiv 2026
