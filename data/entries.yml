@@ -116,10 +116,23 @@ sections:
     links:
       Paper: https://arxiv.org/abs/2501.19064
     desc: Review of deep learning methods for Imaging Atmospheric Cherenkov Telescope data, covering gamma-hadron separation, event reconstruction and fast simulation.
+  - title: 'Learning the Radio Sky: Representation Learning from Visibilities to Data Archives'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.43970
+    desc: Invited ADASS 2026 review arguing that self-supervised representation learning and lightweight domain foundation models can span the entire radio data lifecycle from visibilities and diffusion imaging to observatory-scale archive anomaly detection.
 - title: Foundation Models and Representation Learning
   subsections:
   - title: Images
     entries:
+    - name: Astreon
+      title: 'Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging'
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.45362
+        Data: https://huggingface.co/datasets/MaxRonce/MMU_Roman_WFI
+      desc: Wavelength-conditioned band tokenizer and cross-band attention 15.8M-parameter encoders pretrained with LeJEPA on Rubin and about 1.5 million Roman commissioning sources, reaching 74.1% and 74.6% single-band r-filter Galaxy10 linear accuracy versus 61.4% for AION-1 Base.
+      modality: [Images]
     - name: JAISP
       title: 'JAISP: A Joint Rubin-Euclid Foundation Model for Cross-Instrument Source Detection and Astrometry'
       venue: arXiv 2026
@@ -949,6 +962,21 @@ sections:
   subsections:
   - title: Morphology and Catalogues
     entries:
+    - name: GalaxyChop
+      title: Simplifying the reproduction of the dynamical decomposition of simulated galaxies with a modular pipeline architecture
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.44894
+        Code: https://github.com/vcristiani/galaxy-chop
+      desc: Refactored Python library with a Scikit-Learn-style pipeline interface, Numba potential backend and TemplateTransfer supervised meta-decomposer achieving 0.89–0.98 disk and 0.84–0.96 spheroid average precision when transferring dynamical decomposition criteria across simulated galaxies.
+    - name: Roman Breaker Monitor
+      title: Roman Breaker Monitor. Candidates of Lyman and Balmer break galaxies labeled by community and a classifier in the commissioning data of the Nancy Grace Roman Space Telescope
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.42067
+        Project: https://romanbreakers.org/
+        Data: https://zenodo.org/records/25274014
+      desc: Open community-labeling platform and histogram gradient-boosted artifact classifier trained on 2,699 ORCID-consensus labels from 4.2 deg² of Roman commissioning data, reaching 0.997 ROC AUC and purifying 2,931 initial dropout candidates to 1,466 sources.
     - title: 'The rise of the Hubble sequence: bulge-disk growth and galaxy quenching from z=4 to z=0'
       venue: arXiv 2026
       links:
@@ -1090,6 +1118,11 @@ sections:
       desc: Unsupervised domain adaptation transfers a classifier trained on DECaLS images with Galaxy Zoo DECaLS labels to BASS and MzLS images, and releases detailed morphology classifications for 248,088 galaxies.
   - title: Anomaly Detection
     entries:
+    - title: Quantum-inspired tensor networks reveal hidden anomalies across incomplete multi-band astronomical surveys
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.45019
+      desc: Continuous-feature Matrix Product State Born machine with analytical B-spline POVM contraction marginalizes missing passbands, heteroscedastic noise and censored limits without imputation across nearly 300 million Gaia DR4, ZTF, Rubin LSST and Euclid DR1 sources, scanning 296.7 million Gaia DR4 stars in 4.7 minutes on one CPU.
     - name: Weirdest Galaxies
       title: 'The Weirdest SDSS Galaxies: Results from an Outlier Detection Algorithm'
       venue: MNRAS 2017
@@ -1180,6 +1213,11 @@ sections:
       desc: DINOv2 light-curve embeddings, isolation forests and multimodal LLM agents that vet anomaly candidates.
   - title: Physical Properties and Photometric Redshifts
     entries:
+    - title: 'Combining Heterogeneous Photometric Redshift Estimators: A Test of Post-hoc Ensemble Strategies on Rubin Observatory Data Preview 1'
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.44089
+      desc: Evaluates reliability-weighted ensembles, residual stacking, conditional normalizing flows and TabPFN across five unmodified photo-z estimators on 1,042 Rubin DP1 galaxies, cutting scatter by 17–21% and outlier rate by 40–45% over FlexZBoost with zero-refit outlier gains on DP2 ECDF-S and COSMOS.
     - title: 'Subgrid Invariant Simulation Inference of Lyman Continuum Escape Utilizing Nebular Diagnostics'
       venue: arXiv 2026
       links:
@@ -1612,6 +1650,14 @@ sections:
     desc: Iterative fine-tuning of a modified VGG16 from 27 seed lenses to 30,686 training images, yielding 441 grade A or B candidates in Euclid Q1, 130 of them new.
 - title: Source Detection, Deblending and Image Simulation
   entries:
+  - name: Astro-DSB
+    title: 'Astro-DSB: Physics-Informed Generative Super-Resolution for Astronomical Imaging Surveys'
+    venue: ApJ 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.45008
+      Code: https://github.com/xuduo117/AstroDSB_SupRes
+      Model: https://zenodo.org/records/25363521
+    desc: Diffusion Schrödinger Bridge trained exclusively on synthetic MHD and turbulence dust simulations sharpens real Planck 217 GHz maps from 5.50' to 2.81' against ACT 220 GHz, recovers 76% more compact sources at 95% purity and transfers zero-shot to Planck-Herschel and HST-JWST imaging.
   - title: Spectro-Spatial Survey Fusion
     venue: arXiv 2026
     links:
@@ -1767,6 +1813,11 @@ sections:
     desc: Image-to-image Schrödinger bridge translates DESI Legacy Survey images of Bright Galaxy Survey targets into Euclid VIS-like images, recovering structure down to 0.37 arcsec and reducing the bias of structural measurements such as the Petrosian radius.
 - title: Stars and Stellar Spectroscopy
   entries:
+  - title: Adversarial Domain Adaptation for M-Dwarf Stellar Parameter Estimation
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.43122
+    desc: Unsupervised 1D CNN domain-adversarial neural network with block-wise learning rates and feedback-annealed gradient reversal aligns 2,580 BT-Settl synthetic spectra with 244 unlabeled CARMENES M-dwarf spectra, reaching R² of 0.96 for Teff, 0.72 for log g and 0.49 for [M/H].
   - title: 'Physically Motivated Gaussian Processes for Stellar Variability I: A Starspot Kernel with Differential Rotation'
     venue: arXiv 2026
     links:
@@ -2985,6 +3036,12 @@ sections:
     desc: Unified interface over sbi, pydelfi and lampe with validation and calibration tools.
 - title: High-Energy Astrophysics and Astroparticle Physics
   entries:
+  - title: 'A Machine-Learning View of Gamma-Ray Blazars: BCU Classification and the Blazar Sequence'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.42645
+      Data: https://nadc.china-vo.org/res/r101889/
+    desc: Uses SHAP-RFE eight-feature TabPFN-3 five-fold classification (balanced accuracy 0.9125, ROC AUC 0.9636) together with 30-feature PCA, UMAP and t-SNE embeddings on Fermi-LAT FL16Y blazars to classify 1,236 BCUs into 702 FSRQ-like and 534 BL Lac-like candidates with Spearman ρ=0.9407 neighborhood consistency.
   - title: Simulation-based inference for neutron star pulse profile modeling
     venue: arXiv 2026
     links:
@@ -3439,6 +3496,11 @@ sections:
     desc: Attention model on 13 co-aligned SDO AIA and HMI channels that forecasts daily 6.5 nm EVE irradiance over three days for 33 significant flares.
 - title: Radio Astronomy
   entries:
+  - title: 'Towards scalable CLEAN imaging: Benchmarking major- and minor-loop strategies'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.42459
+    desc: Benchmarks ten combinations of Cotton-Schwab and conjugate-gradient major loops with five minor loops including a 1024x1024 encoder-decoder neural network transforming Högbom models into five-scale models across synthetic, VLA, VLBI and wideband datasets.
   - title: 'Stable AGN/SFG classification with minimal labels: K-means sampling in the MIGHTEE-COSMOS field'
     venue: arXiv 2026
     links:
