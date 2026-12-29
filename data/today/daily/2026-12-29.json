@@ -2,6 +2,32 @@
  "date": "2026-12-29",
  "papers": [
   {
+   "id": "2612.45362",
+   "title": "Astreon: Sensor-Agnostic Self-Supervised Learning for Multi-Band Astronomical Imaging",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-28T18:50:51Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Arnesh Batra",
+    "Karthik Gaur",
+    "Paras Balani",
+    "Ashutosh Ojha",
+    "Mywish Anand",
+    "Pranath Reddy"
+   ],
+   "n_authors": 8,
+   "relevant": true,
+   "summary": "Introduces Astreon, a self-supervised multi-band imaging framework with band-specific tokenizers and cross-band attention, pretrained on Rubin and Roman data for galaxy morphology and property estimation.",
+   "topic": "Foundation Models and Representation Learning",
+   "model": "deepseek-flash"
+  },
+  {
    "id": "2612.44525",
    "title": "FAME: Factorized Astronomical Multimodal Embeddings",
    "primary": "cs.LG",
@@ -22,11 +48,10 @@
     "Alex M. Bronstein"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "Stellar astrophysics observes the same stars through instruments with vastly different noise, resolution and coverage, and some key properties, like stellar age, are measured by none of them alone."
+   "relevant": true,
+   "summary": "FAME combines seven modalities from six surveys into factorized shared-residual embeddings, outperforming astrophysics foundation models in linear probing and recovering withheld stellar labels.",
+   "topic": "Foundation Models and Representation Learning",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.44251",
@@ -51,11 +76,10 @@
     "Kai Xiao"
    ],
    "n_authors": 7,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "We examine the photometric calibration of Gaia Data Release 4 (DR4) using recalibrated Landolt $UBVRI$ photometry for 10,886 low-reddening dwarfs with $0.6<G_{\\rm BP}-G_{\\rm RP}<2.0$."
+   "relevant": true,
+   "summary": "Machine-learning transformations between Landolt and Gaia photometry quantify magnitude-dependent DR4 systematics, revealing 3.1 mmag G-band and larger BP/RP trends.",
+   "topic": "Observing and Instrumentation",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.44089",
@@ -79,11 +103,10 @@
     "Joshua S. Speagle"
    ],
    "n_authors": 7,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Reliability weighting and TabPFN combine five photo-z estimators on Rubin DP1 galaxies, reducing scatter 17-21% and outlier rate 40-45% versus best single estimator.",
    "topic": "Galaxies",
-   "model": null,
-   "excerpt": "For applications of photometric redshift (photo-$z$) estimates involving sample selection, it is desirable to reconcile or otherwise choose from multiple estimates that may disagree with one another."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.43970",
@@ -113,34 +136,6 @@
    "excerpt": "Radio astronomy is undergoing a transition in which efficient extraction of scientific information from ever-larger data volumes, rather than data acquisition, is becoming the limiting factor."
   },
   {
-   "id": "2612.43955",
-   "title": "Recursive Structure Discovery as an Inductive Bias for Symbolic Regression",
-   "primary": "cs.LG",
-   "categories": [
-    "cs.LG",
-    "astro-ph.IM"
-   ],
-   "published": "2026-12-27T20:44:02Z",
-   "comment": "32 pages, 7 figures, 8 tables. Under review at TMLR",
-   "journal_ref": "",
-   "doi": "",
-   "links": [],
-   "authors": [
-    "Wassim Tenachi",
-    "Rodrigo Ibata",
-    "Alejandro Miguel Illescas Giménez",
-    "Yashar Hezaveh",
-    "Laurence Perreault Levasseur",
-    "Pierre-Luc Bacon"
-   ],
-   "n_authors": 6,
-   "relevant": null,
-   "summary": "",
-   "topic": "",
-   "model": null,
-   "excerpt": "Symbolic regression (SR) can recover analytic laws from data, but its search space is enormous."
-  },
-  {
    "id": "2612.43122",
    "title": "Adversarial Domain Adaptation for M-Dwarf Stellar Parameter Estimation",
    "primary": "astro-ph.SR",
@@ -162,35 +157,10 @@
     "Rishikesh Sharma"
    ],
    "n_authors": 6,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "A domain-adversarial network aligns synthetic BT-Settl and observed CARMENES M-dwarf spectra, estimating Teff, log g, and metallicity with R2 0.96, 0.72, 0.49.",
    "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "Data-driven methods have become popular for efficient, reliable estimation of stellar parameters as large-scale spectroscopic data volumes are rapidly increasing."
-  },
-  {
-   "id": "2612.42753",
-   "title": "Water Cherenkov Radiation Detectors: Principles, Instrumentation, Simulation, and Applications",
-   "primary": "astro-ph.IM",
-   "categories": [
-    "astro-ph.IM",
-    "astro-ph.HE",
-    "physics.ins-det"
-   ],
-   "published": "2026-12-26T12:02:34Z",
-   "comment": "",
-   "journal_ref": "Frontiers in Physics 14, 2022711 (2026)",
-   "doi": "10.3389/fphy.2026.2022711",
-   "links": [],
-   "authors": [
-    "Luiz Augusto Stuani Pereira"
-   ],
-   "n_authors": 1,
-   "relevant": null,
-   "summary": "",
-   "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "Water Cherenkov detectors (WCDs) convert the faint, prompt, and directional light emitted by relativistic charged particles in water into electronic signals and are a cornerstone of particle and astroparticle physics."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.42645",
@@ -213,37 +183,10 @@
     "Yangping Luo"
    ],
    "n_authors": 9,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "TabPFN classifies uncertain Fermi-LAT blazars using gamma-ray features, yielding 702 FSRQ-like and 534 BL Lac-like candidates and probing blazar-sequence trends.",
    "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "In the Fermi-LAT FL16Y source list, 36.26% of cataloged blazars and blazar candidates lack secure optical subclassifications before the analysis cuts."
-  },
-  {
-   "id": "2612.42459",
-   "title": "Towards scalable CLEAN imaging: Benchmarking major- and minor-loop strategies",
-   "primary": "astro-ph.IM",
-   "categories": [
-    "astro-ph.IM"
-   ],
-   "published": "2026-12-26T01:28:39Z",
-   "comment": "submitted to AJ",
-   "journal_ref": "",
-   "doi": "",
-   "links": [],
-   "authors": [
-    "Hendrik Mueller",
-    "Keenan Fiedler",
-    "Dillon Dong",
-    "Sanjay Bhatnagar",
-    "Mingyu Hsieh"
-   ],
-   "n_authors": 5,
-   "relevant": null,
-   "summary": "",
-   "topic": "Benchmarks",
-   "model": null,
-   "excerpt": "The growing data volumes of next-generation radio interferometers make scalable image reconstruction essential."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.43218",
@@ -267,14 +210,26 @@
     "Antonios Nathanail"
    ],
    "n_authors": 4,
-   "relevant": null,
-   "summary": "",
-   "topic": "Solar Physics and Heliophysics",
-   "model": null,
-   "excerpt": "We employ Physics-Informed Neural Networks (PINNs) to fully resolve the steady state of Kerr Black Hole (BH) Magnetospheres."
+   "relevant": true,
+   "summary": "Physics-informed neural networks resolve steady Kerr black hole magnetospheres, with curvature-aware optimization enabling smooth penetration of light surfaces and extending solutions across parameter space.",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": "deepseek-flash"
   }
  ],
- "excluded": [],
- "updated": "2026-12-29T08:10:16+00:00",
- "model": null
+ "excluded": [
+  {
+   "id": "2612.43955",
+   "title": "Recursive Structure Discovery as an Inductive Bias for Symbolic Regression"
+  },
+  {
+   "id": "2612.42753",
+   "title": "Water Cherenkov Radiation Detectors: Principles, Instrumentation, Simulation, and Applications"
+  },
+  {
+   "id": "2612.42459",
+   "title": "Towards scalable CLEAN imaging: Benchmarking major- and minor-loop strategies"
+  }
+ ],
+ "updated": "2026-12-29T17:08:09+00:00",
+ "model": "deepseek-flash"
 }

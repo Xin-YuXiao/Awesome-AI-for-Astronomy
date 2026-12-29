@@ -22,11 +22,10 @@
     "Riku A. Sato"
    ],
    "n_authors": 13,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Public Roman catalog of Lyman/Balmer break galaxy candidates uses community labels and gradient boosting to flag artifacts, reaching AUC 0.997.",
    "topic": "Galaxies",
-   "model": null,
-   "excerpt": "We introduce a public catalog of Lyman and Balmer break galaxy candidates and artifacts based on wide-field imaging data from the Nancy Grace Roman Space Telescope (NGRST)."
+   "model": "deepseek-flash"
   }
  ],
  "excluded": [],

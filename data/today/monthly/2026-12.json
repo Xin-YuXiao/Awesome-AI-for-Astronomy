@@ -3,33 +3,45 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 158,
+ "count": 156,
  "topics": {
   "Galaxies": 19,
   "Cosmology and Large-Scale Structure": 14,
   "High-Energy Astrophysics and Astroparticle Physics": 13,
   "Gravitational Waves": 12,
   "Simulation-Based Inference": 12,
-  "Solar Physics and Heliophysics": 12,
+  "Solar Physics and Heliophysics": 11,
   "Time-Domain Astronomy and Transients": 10,
+  "Foundation Models and Representation Learning": 10,
   "Agents and Retrieval Systems": 8,
-  "Foundation Models and Representation Learning": 8,
   "Gravitational Lensing": 7,
   "Planetary Science and Small Bodies": 7,
-  "Benchmarks": 7,
-  "Stars and Stellar Spectroscopy": 6,
-  "Observing and Instrumentation": 6,
+  "Observing and Instrumentation": 7,
+  "Benchmarks": 6,
   "Exoplanets": 4,
+  "Stars and Stellar Spectroscopy": 4,
   "Source Detection, Deblending and Image Simulation": 4,
   "Surveys and Reviews": 3,
   "Datasets": 2,
   "Radio Astronomy": 2,
-  "Language and Vision-Language Models": 1,
-  "Other": 1
+  "Language and Vision-Language Models": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-29T08:10:16+00:00"
+ "overview": "Gaia DR4 dominates variability work, with autoencoders, cascaded tree/TabPFN classifiers and CNNs classifying millions of variables. Survey-scale searches and representations advance for Euclid/Roman/Rubin imaging and spectra (Astreon, FAME, Real-Bogus), while simulation-based inference with normalizing flows and diffusion models covers CMB, LISA/GW, 21 cm, lensing and stellar populations. Physics-guided networks for heliophysics and Cherenkov/neutrino detectors, plus LLM agents and benchmarks (PhyTS, LensAudit, xAct_bench), are also prominent.",
+ "themes": [
+  "Gaia DR4 variability classification at scale",
+  "Self-supervised and multimodal survey representations",
+  "Simulation-based inference with flows and diffusion",
+  "Euclid/Roman/Rubin lens and transient searches",
+  "LLM agents, benchmarks and physics-guided detectors"
+ ],
+ "highlights": [
+  "2612.10394",
+  "2612.19091",
+  "2612.45362",
+  "2612.10219",
+  "2612.05842",
+  "2612.39236"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-29T17:09:50+00:00"
 }
