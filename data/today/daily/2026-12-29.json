@@ -1,0 +1,280 @@
+{
+ "date": "2026-12-29",
+ "papers": [
+  {
+   "id": "2612.44525",
+   "title": "FAME: Factorized Astronomical Multimodal Embeddings",
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-28T09:07:55Z",
+   "comment": "accepted to ICLR",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/IlayMalinyak/FAME"
+   ],
+   "authors": [
+    "Ilay Kamai",
+    "Hagai B. Perets",
+    "Alex M. Bronstein"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "Stellar astrophysics observes the same stars through instruments with vastly different noise, resolution and coverage, and some key properties, like stellar age, are measured by none of them alone."
+  },
+  {
+   "id": "2612.44251",
+   "title": "Magnitude-dependent corrections to Gaia DR4 photometry from Landolt standards",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.IM",
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-28T04:54:25Z",
+   "comment": "9 pages, 5 figures, and 1 table, submitted to AJ",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Lin Yang",
+    "Haibo Yuan",
+    "Shuai Xu",
+    "Bowen Huang",
+    "Xi Lin",
+    "Kai Xiao"
+   ],
+   "n_authors": 7,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "We examine the photometric calibration of Gaia Data Release 4 (DR4) using recalibrated Landolt $UBVRI$ photometry for 10,886 low-reddening dwarfs with $0.6<G_{\\rm BP}-G_{\\rm RP}<2.0$."
+  },
+  {
+   "id": "2612.44089",
+   "title": "Combining Heterogeneous Photometric Redshift Estimators: A Test of Post-hoc Ensemble Strategies on Rubin Observatory Data Preview 1",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-28T01:33:38Z",
+   "comment": "Submitted to ApJ. 35 pages, 9 figures, 8 tables",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Ruixing Liang",
+    "Aadya Agrawal",
+    "Gautham Narayan",
+    "Alex I. Malz",
+    "John Franklin Crenshaw",
+    "Joshua S. Speagle"
+   ],
+   "n_authors": 7,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "For applications of photometric redshift (photo-$z$) estimates involving sample selection, it is desirable to reconcile or otherwise choose from multiple estimates that may disagree with one another."
+  },
+  {
+   "id": "2612.43970",
+   "title": "Learning the Radio Sky: Representation Learning from Visibilities to Data Archives",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-27T21:09:28Z",
+   "comment": "10 pages, 1 figure, Proceedings of ADASS 2026, ASPCS (submitted)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "O. Bait",
+    "B. Mason",
+    "E. Lastufka",
+    "S. Voloshynovskiy",
+    "D. Schaerer",
+    "E. Murphy"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "Radio Astronomy",
+   "model": null,
+   "excerpt": "Radio astronomy is undergoing a transition in which efficient extraction of scientific information from ever-larger data volumes, rather than data acquisition, is becoming the limiting factor."
+  },
+  {
+   "id": "2612.43955",
+   "title": "Recursive Structure Discovery as an Inductive Bias for Symbolic Regression",
+   "primary": "cs.LG",
+   "categories": [
+    "cs.LG",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-27T20:44:02Z",
+   "comment": "32 pages, 7 figures, 8 tables. Under review at TMLR",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Wassim Tenachi",
+    "Rodrigo Ibata",
+    "Alejandro Miguel Illescas Giménez",
+    "Yashar Hezaveh",
+    "Laurence Perreault Levasseur",
+    "Pierre-Luc Bacon"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "",
+   "model": null,
+   "excerpt": "Symbolic regression (SR) can recover analytic laws from data, but its search space is enormous."
+  },
+  {
+   "id": "2612.43122",
+   "title": "Adversarial Domain Adaptation for M-Dwarf Stellar Parameter Estimation",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-27T02:13:28Z",
+   "comment": "Under review in The Astrophysical Journal",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Ankita Sarkar",
+    "Arvind Singh Rajpurohit",
+    "Arindam Mal",
+    "Sarbani Palit",
+    "Ujjwal Bhattacharya",
+    "Rishikesh Sharma"
+   ],
+   "n_authors": 6,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "Data-driven methods have become popular for efficient, reliable estimation of stellar parameters as large-scale spectroscopic data volumes are rapidly increasing."
+  },
+  {
+   "id": "2612.42753",
+   "title": "Water Cherenkov Radiation Detectors: Principles, Instrumentation, Simulation, and Applications",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE",
+    "physics.ins-det"
+   ],
+   "published": "2026-12-26T12:02:34Z",
+   "comment": "",
+   "journal_ref": "Frontiers in Physics 14, 2022711 (2026)",
+   "doi": "10.3389/fphy.2026.2022711",
+   "links": [],
+   "authors": [
+    "Luiz Augusto Stuani Pereira"
+   ],
+   "n_authors": 1,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "Water Cherenkov detectors (WCDs) convert the faint, prompt, and directional light emitted by relativistic charged particles in water into electronic signals and are a cornerstone of particle and astroparticle physics."
+  },
+  {
+   "id": "2612.42645",
+   "title": "A Machine-Learning View of Gamma-Ray Blazars: BCU Classification and the Blazar Sequence",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-26T08:41:02Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Yingzhi Ye",
+    "Ke-Rui Zhu",
+    "Yunchuan Xiang",
+    "Xiankai Pang",
+    "Qingquan Jiang",
+    "Yangping Luo"
+   ],
+   "n_authors": 9,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "In the Fermi-LAT FL16Y source list, 36.26% of cataloged blazars and blazar candidates lack secure optical subclassifications before the analysis cuts."
+  },
+  {
+   "id": "2612.42459",
+   "title": "Towards scalable CLEAN imaging: Benchmarking major- and minor-loop strategies",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-26T01:28:39Z",
+   "comment": "submitted to AJ",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Hendrik Mueller",
+    "Keenan Fiedler",
+    "Dillon Dong",
+    "Sanjay Bhatnagar",
+    "Mingyu Hsieh"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "Benchmarks",
+   "model": null,
+   "excerpt": "The growing data volumes of next-generation radio interferometers make scalable image reconstruction essential."
+  },
+  {
+   "id": "2612.43218",
+   "title": "Black Hole Magnetospheres Resolved with Physics-Informed Neural Networks",
+   "primary": "gr-qc",
+   "categories": [
+    "gr-qc",
+    "astro-ph.HE",
+    "astro-ph.IM",
+    "cs.LG"
+   ],
+   "published": "2026-12-23T21:08:14Z",
+   "comment": "19 pages, 4 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Georgios Karydianakis",
+    "Spyros Rigas",
+    "Ioannis Contopoulos",
+    "Antonios Nathanail"
+   ],
+   "n_authors": 4,
+   "relevant": null,
+   "summary": "",
+   "topic": "Solar Physics and Heliophysics",
+   "model": null,
+   "excerpt": "We employ Physics-Informed Neural Networks (PINNs) to fully resolve the steady state of Kerr Black Hole (BH) Magnetospheres."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-29T08:10:16+00:00",
+ "model": null
+}

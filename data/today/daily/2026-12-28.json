@@ -1,0 +1,35 @@
+{
+ "date": "2026-12-28",
+ "papers": [
+  {
+   "id": "2612.42067",
+   "title": "Roman Breaker Monitor. Candidates of Lyman and Balmer break galaxies labeled by community and a classifier in the commissioning data of the Nancy Grace Roman Space Telescope",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-25T11:44:38Z",
+   "comment": "19 pages, 6 sigures, 8 tables, submitted to AAS journal. Welcome feedback on the website (https://romanbreakers.org/)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Rhythm Shimakawa",
+    "Jialai Wang",
+    "Ryo Albert Sutanto",
+    "Naoki Matsumoto",
+    "Kosuke Takahashi",
+    "Riku A. Sato"
+   ],
+   "n_authors": 13,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "We introduce a public catalog of Lyman and Balmer break galaxy candidates and artifacts based on wide-field imaging data from the Nancy Grace Roman Space Telescope (NGRST)."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-29T08:10:16+00:00",
+ "model": null
+}
