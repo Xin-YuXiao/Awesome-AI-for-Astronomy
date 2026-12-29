@@ -21,9 +21,9 @@
   "Exoplanets": 4,
   "Stars and Stellar Spectroscopy": 4,
   "Source Detection, Deblending and Image Simulation": 4,
-  "Surveys and Reviews": 3,
+  "Surveys and Reviews": 4,
   "Datasets": 2,
-  "Radio Astronomy": 2,
+  "Radio Astronomy": 1,
   "Language and Vision-Language Models": 1
  },
  "overview": "Gaia DR4 dominates variability work, with autoencoders, cascaded tree/TabPFN classifiers and CNNs classifying millions of variables. Survey-scale searches and representations advance for Euclid/Roman/Rubin imaging and spectra (Astreon, FAME, Real-Bogus), while simulation-based inference with normalizing flows and diffusion models covers CMB, LISA/GW, 21 cm, lensing and stellar populations. Physics-guided networks for heliophysics and Cherenkov/neutrino detectors, plus LLM agents and benchmarks (PhyTS, LensAudit, xAct_bench), are also prominent.",
@@ -43,5 +43,5 @@
   "2612.39236"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-29T17:09:50+00:00"
+ "updated": "2026-12-29T23:27:12+00:00"
 }

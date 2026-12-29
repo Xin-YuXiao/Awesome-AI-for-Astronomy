@@ -129,11 +129,10 @@
     "E. Murphy"
    ],
    "n_authors": 6,
-   "relevant": null,
-   "summary": "",
-   "topic": "Radio Astronomy",
-   "model": null,
-   "excerpt": "Radio astronomy is undergoing a transition in which efficient extraction of scientific information from ever-larger data volumes, rather than data acquisition, is becoming the limiting factor."
+   "relevant": true,
+   "summary": "Invited review argues self-supervised representation learning and foundation models can span the radio astronomy data lifecycle, from visibilities to archives.",
+   "topic": "Surveys and Reviews",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.43122",

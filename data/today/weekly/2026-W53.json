@@ -9,7 +9,7 @@
   "Foundation Models and Representation Learning": 2,
   "High-Energy Astrophysics and Astroparticle Physics": 2,
   "Observing and Instrumentation": 1,
-  "Radio Astronomy": 1,
+  "Surveys and Reviews": 1,
   "Stars and Stellar Spectroscopy": 1
  },
  "overview": "Self-supervised and multimodal representation learning for imaging and spectra appear in Astreon (Rubin/Roman) and FAME (six surveys, seven modalities). Ensemble and TabPFN methods improve photo-z on Rubin DP1, blazar classification, and Roman break-galaxy candidate vetting; other work addresses Gaia systematics, M-dwarf domain adaptation, radio visibilities, and PINN black-hole magnetospheres.",
@@ -29,5 +29,5 @@
   "2612.43218"
  ],
  "model": "deepseek-flash",
- "updated": "2026-12-29T17:09:46+00:00"
+ "updated": "2026-12-29T23:27:12+00:00"
 }
