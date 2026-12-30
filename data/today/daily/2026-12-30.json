@@ -20,11 +20,10 @@
     "Ramananda Santra"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Neural networks predict critical-point counts and radii in 18,000 Kerr sub-Keplerian accretion models, recovering 99.3% within 10% and cutting evaluations 18-21x.",
    "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "Gas accreting onto a black hole normally passes through a sonic point, or through magnetosonic points if the flow is magnetised."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.46463",
@@ -48,11 +47,10 @@
     "Binyang Liu"
    ],
    "n_authors": 20,
-   "relevant": null,
-   "summary": "",
-   "topic": "Time-Domain Astronomy and Transients",
-   "model": null,
-   "excerpt": "The rapidly growing number of tidal disruption event (TDE) candidates from time-domain surveys such as the Zwicky Transient Facility (ZTF) and the Wide Field Survey Telescope (WFST) demands efficient candidate selection, while spectroscopic follow-up..."
+   "relevant": true,
+   "summary": "Multimodal LLM prompting pipeline screens tidal disruption event candidates from ZTF and WFST light curves and images, recovering confirmed TDEs.",
+   "topic": "Language and Vision-Language Models",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.45760",
@@ -74,11 +72,10 @@
     "Gorden Videen"
    ],
    "n_authors": 4,
-   "relevant": null,
-   "summary": "",
-   "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "The dust scattering phase function and its polarization of the debris disk around HR~4796A have been difficult to explain using spherical grains."
+   "relevant": true,
+   "summary": "glitterin neural network of irregular-grain scattering fits HR 4796A polarized phase functions, favoring iron-rich dust (k~3) and a separate millimeter-emitting population.",
+   "topic": "Planetary Science and Small Bodies",
+   "model": "deepseek-flash"
   }
  ],
  "excluded": [],
