@@ -1,0 +1,87 @@
+{
+ "date": "2026-12-30",
+ "papers": [
+  {
+   "id": "2612.46950",
+   "title": "Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-29T17:01:47Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Samik Mitra",
+    "Aniket Nath",
+    "Ramananda Santra"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "Gas accreting onto a black hole normally passes through a sonic point, or through magnetosonic points if the flow is magnetised."
+  },
+  {
+   "id": "2612.46463",
+   "title": "Prompt Engineering for Multi-Modal Recognition of TDE Candidates in the WFST Survey",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-29T12:02:59Z",
+   "comment": "13 pages, 7 figures, 5 tables",
+   "journal_ref": "",
+   "doi": "10.3847/1538-4357/aed146",
+   "links": [],
+   "authors": [
+    "Chengyi Wang",
+    "Mingxin Wu",
+    "Ning Jiang",
+    "Wentao Luo",
+    "Tinggui Wang",
+    "Binyang Liu"
+   ],
+   "n_authors": 20,
+   "relevant": null,
+   "summary": "",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": null,
+   "excerpt": "The rapidly growing number of tidal disruption event (TDE) candidates from time-domain surveys such as the Zwicky Transient Facility (ZTF) and the Wide Field Survey Telescope (WFST) demands efficient candidate selection, while spectroscopic follow-up..."
+  },
+  {
+   "id": "2612.45760",
+   "title": "Constraining dust composition through resolved polarized, scattering phase functions of debris disks using irregularly shaped grains: a glitterin application of HR 4796A",
+   "primary": "astro-ph.EP",
+   "categories": [
+    "astro-ph.EP",
+    "cs.NE"
+   ],
+   "published": "2026-12-29T01:50:31Z",
+   "comment": "28 pages, 14 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Zhe-Yu Daniel Lin",
+    "Alycia J. Weinberger",
+    "Jay K. Kueny",
+    "Gorden Videen"
+   ],
+   "n_authors": 4,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "The dust scattering phase function and its polarization of the debris disk around HR~4796A have been difficult to explain using spherical grains."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-30T06:01:01+00:00",
+ "model": null
+}
