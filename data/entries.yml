@@ -1977,6 +1977,12 @@ sections:
     desc: Fine-tunes a large language model on LAMOST low-resolution spectra in two stages to infer stellar parameters and elemental abundances, validated against Gaia-ESO and GALAH DR4.
 - title: Time-Domain Astronomy and Transients
   entries:
+  - title: Prompt Engineering for Multi-Modal Recognition of TDE Candidates in the WFST Survey
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.46463
+      Code: https://github.com/Cywtim/TDE_prompt
+    desc: A zero-fine-tuning multimodal prompt pipeline on Qwen-3.8 27B combines structured summaries, multi-band light curves and host cutouts with four-layer physical rules, reaching 84.2% TDE recall on ZTF and recovering 6 of 8 spectroscopically confirmed TDEs among 3,219 WFST sources.
   - title: 'The DESI Transients Survey. II: Convolutional Neural Networks and Transformers for the Automated Classification of Transients (CoNNTACT)'
     venue: arXiv 2026
     links:
@@ -2173,6 +2179,11 @@ sections:
     desc: Compares Conv1D-BiLSTM and Swin Transformer classifiers with fine-tuned LLM, multimodal LLM and audio LLM models on Kepler and K2 variable-star light curves; the Swin Transformer reaches 99% accuracy and the LLM-based models about 90%.
 - title: Exoplanets
   entries:
+  - title: 'Constraining dust composition through resolved polarized, scattering phase functions of debris disks using irregularly shaped grains: a glitterin application of HR 4796A'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.45760
+    desc: Applies the irregular-grain neural scattering emulator glitterin to MagAO-X and GPI polarized phase functions of the HR 4796A debris disk, inferring high-absorption iron-like dust (k ~ 3.3) and validating extrapolation to size parameter 50 against ADDA simulations within 1.44% in extinction cross-section.
   - title: 'AmoRET: Amortised Multi-Target Retrievals of hot Jupiters with Simulation-Based Inference'
     venue: arXiv 2026
     links:
@@ -2985,6 +2996,11 @@ sections:
     desc: Unified interface over sbi, pydelfi and lampe with validation and calibration tools.
 - title: High-Energy Astrophysics and Astroparticle Physics
   entries:
+  - title: Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.46950
+    desc: Pairs an active-learning MLP classifier for critical-point multiplicity with branch-specific SiLU networks and Extra Trees for ordered radii across 19,500 Kerr-potential accretion models, recovering exact topology and all radii within 10% for 99.3% of test models while cutting warm-started root-finding evaluations 18–21 times.
   - title: Simulation-based inference for neutron star pulse profile modeling
     venue: arXiv 2026
     links:
