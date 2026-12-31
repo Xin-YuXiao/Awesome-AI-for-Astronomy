@@ -2,6 +2,31 @@
  "date": "2026-12-30",
  "papers": [
   {
+   "id": "2612.47212",
+   "title": "Self-Supervised Contrastive Learning of DESI Quasar Spectra",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-29T17:44:51Z",
+   "comment": "24 pages, 10 figures. Comments are welcome!",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Anning Gao",
+    "Zechang Sun",
+    "Yuan-Sen Ting"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Foundation Models and Representation Learning",
+   "model": null,
+   "excerpt": "Surveys now produce millions of quasar spectra, but most machine-learning tools for them are trained for one task on many labels."
+  },
+  {
    "id": "2612.46950",
    "title": "Topology-aware machine learning of critical-point manifolds in black-hole accretion. I. Bondi and low-angular-momentum flows",
    "primary": "astro-ph.HE",
@@ -79,6 +104,6 @@
   }
  ],
  "excluded": [],
- "updated": "2026-12-30T06:01:01+00:00",
+ "updated": "2026-12-31T01:38:48+00:00",
  "model": null
 }

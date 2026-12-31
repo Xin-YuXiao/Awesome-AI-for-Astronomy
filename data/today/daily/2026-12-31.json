@@ -1,0 +1,36 @@
+{
+ "date": "2026-12-31",
+ "papers": [
+  {
+   "id": "2612.47379",
+   "title": "Gaia Eclipsing Binary Stars. Model solutions for 1+ million systems in Gaia DR4",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR",
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-29T21:21:54Z",
+   "comment": "52 pages, 31 figures, 12 tables; submitted to ApJS",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Andrej Prsa",
+    "Marcin Wrona",
+    "Matthias Fabry",
+    "Tilak Pawar",
+    "Behzad Tahmasebzadeh",
+    "Kelly Hambleton"
+   ],
+   "n_authors": 9,
+   "relevant": null,
+   "summary": "",
+   "topic": "Stars and Stellar Spectroscopy",
+   "model": null,
+   "excerpt": "Gaia Data Release 4 (DR4) provides epoch photometry for 3.1 million eclipsing binary (EB) candidates and epoch radial velocities for ~200,000 of them."
+  }
+ ],
+ "excluded": [],
+ "updated": "2026-12-31T01:38:48+00:00",
+ "model": null
+}

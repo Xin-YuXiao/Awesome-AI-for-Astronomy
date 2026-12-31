@@ -3,7 +3,7 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 159,
+ "count": 161,
  "topics": {
   "Galaxies": 19,
   "Cosmology and Large-Scale Structure": 14,
@@ -11,37 +11,24 @@
   "Gravitational Waves": 12,
   "Simulation-Based Inference": 12,
   "Solar Physics and Heliophysics": 11,
+  "Foundation Models and Representation Learning": 11,
   "Time-Domain Astronomy and Transients": 10,
-  "Foundation Models and Representation Learning": 10,
   "Planetary Science and Small Bodies": 8,
   "Agents and Retrieval Systems": 8,
   "Gravitational Lensing": 7,
   "Observing and Instrumentation": 7,
   "Benchmarks": 6,
+  "Stars and Stellar Spectroscopy": 5,
   "Exoplanets": 4,
-  "Stars and Stellar Spectroscopy": 4,
   "Source Detection, Deblending and Image Simulation": 4,
   "Surveys and Reviews": 4,
   "Datasets": 2,
   "Language and Vision-Language Models": 2,
   "Radio Astronomy": 1
  },
- "overview": "Work centred on Gaia DR4 variability, with supervised cascades and latent representations classifying hundreds of millions of sources, and on strong-lens searches in Euclid and Roman imaging. Simulation-based inference with normalizing flows and neural posteriors spanned CMB lensing, reionization, line-intensity mapping, LISA binaries and neutron-star equations of state. Multimodal and self-supervised models (Astreon, FAME, Surya 2.0) appeared alongside agentic platforms and benchmarks (LensAudit, PhyTS, Digital Tycho), plus domain adaptation for Cherenkov and solar data.",
- "themes": [
-  "Gaia DR4 variability and classification",
-  "Strong lensing searches in Euclid and Roman",
-  "Simulation-based inference and normalizing flows",
-  "Astronomical foundation and multimodal representations",
-  "Agentic AI and discovery benchmarks"
- ],
- "highlights": [
-  "2612.19091",
-  "2612.45362",
-  "2612.44525",
-  "2612.10394",
-  "2612.04426",
-  "2612.40894"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-30T14:10:40+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-31T01:38:48+00:00"
 }

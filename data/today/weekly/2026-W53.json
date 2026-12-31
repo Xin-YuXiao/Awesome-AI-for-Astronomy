@@ -3,32 +3,20 @@
  "start": "2026-12-28",
  "end": "2027-01-03",
  "final": false,
- "count": 12,
+ "count": 14,
  "topics": {
+  "Foundation Models and Representation Learning": 3,
   "High-Energy Astrophysics and Astroparticle Physics": 3,
   "Galaxies": 2,
-  "Foundation Models and Representation Learning": 2,
+  "Stars and Stellar Spectroscopy": 2,
   "Observing and Instrumentation": 1,
   "Surveys and Reviews": 1,
-  "Stars and Stellar Spectroscopy": 1,
   "Language and Vision-Language Models": 1,
   "Planetary Science and Small Bodies": 1
  },
- "overview": "Recent papers center on astronomical foundation models and representation learning across imaging, spectra and surveys (Astreon, FAME), alongside ensemble and TabPFN classifiers for Roman break galaxies, Rubin DP1 photo-z and Fermi-LAT blazars. Physics-informed and topology-aware networks model black-hole magnetospheres and accretion flows; other work uses domain adaptation for CARMENES M-dwarfs and multimodal LLM prompting for WFST/ZTF TDEs.",
- "themes": [
-  "Multimodal and self-supervised astronomical foundation models",
-  "Ensemble and tabular classifiers for survey data",
-  "Physics-informed and topology-aware black-hole modeling",
-  "Domain adaptation and LLM prompting in spectroscopy and transients"
- ],
- "highlights": [
-  "2612.42067",
-  "2612.45362",
-  "2612.44525",
-  "2612.44089",
-  "2612.43218",
-  "2612.46950"
- ],
- "model": "deepseek-flash",
- "updated": "2026-12-30T14:10:35+00:00"
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2026-12-31T01:38:48+00:00"
 }
