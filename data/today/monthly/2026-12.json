@@ -3,19 +3,19 @@
  "start": "2026-12-01",
  "end": "2026-12-31",
  "final": false,
- "count": 161,
+ "count": 166,
  "topics": {
-  "Galaxies": 19,
+  "Galaxies": 21,
+  "High-Energy Astrophysics and Astroparticle Physics": 16,
   "Cosmology and Large-Scale Structure": 14,
-  "High-Energy Astrophysics and Astroparticle Physics": 14,
   "Gravitational Waves": 12,
   "Simulation-Based Inference": 12,
   "Solar Physics and Heliophysics": 11,
   "Foundation Models and Representation Learning": 11,
   "Time-Domain Astronomy and Transients": 10,
+  "Gravitational Lensing": 8,
   "Planetary Science and Small Bodies": 8,
   "Agents and Retrieval Systems": 8,
-  "Gravitational Lensing": 7,
   "Observing and Instrumentation": 7,
   "Benchmarks": 6,
   "Stars and Stellar Spectroscopy": 5,
@@ -30,5 +30,5 @@
  "themes": [],
  "highlights": [],
  "model": null,
- "updated": "2026-12-31T01:38:48+00:00"
+ "updated": "2026-12-31T09:16:51+00:00"
 }

@@ -3,20 +3,21 @@
  "start": "2026-12-28",
  "end": "2027-01-03",
  "final": false,
- "count": 14,
+ "count": 19,
  "topics": {
+  "High-Energy Astrophysics and Astroparticle Physics": 5,
+  "Galaxies": 4,
   "Foundation Models and Representation Learning": 3,
-  "High-Energy Astrophysics and Astroparticle Physics": 3,
-  "Galaxies": 2,
   "Stars and Stellar Spectroscopy": 2,
   "Observing and Instrumentation": 1,
   "Surveys and Reviews": 1,
   "Language and Vision-Language Models": 1,
-  "Planetary Science and Small Bodies": 1
+  "Planetary Science and Small Bodies": 1,
+  "Gravitational Lensing": 1
  },
  "overview": "",
  "themes": [],
  "highlights": [],
  "model": null,
- "updated": "2026-12-31T01:38:48+00:00"
+ "updated": "2026-12-31T09:16:51+00:00"
 }

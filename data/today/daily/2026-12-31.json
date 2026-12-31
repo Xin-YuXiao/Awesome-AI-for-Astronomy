@@ -2,6 +2,134 @@
  "date": "2026-12-31",
  "papers": [
   {
+   "id": "2612.49128",
+   "title": "How much of the ultrahigh-energy cosmic-ray flux can come from nearby active galaxies?",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-30T18:54:14Z",
+   "comment": "16 pages, 4 figures, 6 tables. Submitted to JCAP",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Iulia Moroz",
+    "Oleg Kalashev"
+   ],
+   "n_authors": 2,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "We constrain the fraction of ultrahigh-energy cosmic rays that each of six active galaxies within 10 megaparsecs (Mpc) could contribute to the 2635 events recorded by the Pierre Auger Observatory at energies of 32 exaelectronvolts (EeV) and above."
+  },
+  {
+   "id": "2612.48790",
+   "title": "Heuristics Written by Language Models Rival Foundation Models for Galaxy Morphology",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA",
+    "astro-ph.IM"
+   ],
+   "published": "2026-12-30T16:29:50Z",
+   "comment": "21 pages, 10 figures, 2 tables. The code of the classifier is printed in Appendix A and available at https://github.com/tingyuansen/galaxy10-hl",
+   "journal_ref": "",
+   "doi": "",
+   "links": [
+    "https://github.com/tingyuansen/galaxy10-hl"
+   ],
+   "authors": [
+    "Yuan-Sen Ting"
+   ],
+   "n_authors": 1,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "Learned features replaced hand-built features of galaxy morphology, most recently in foundation models."
+  },
+  {
+   "id": "2612.48196",
+   "title": "Enhancing Low-Energy Sensitivity in IACTs: A Deep Learning Approach with GammaLearn and LST-1",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-30T10:43:07Z",
+   "comment": "Proceeding for the 9th Heidelberg International Symposium on High-Energy Gamma-Ray AstronomyToggle the hierarchy tree under 9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "G. Grolleron",
+    "C. Plard",
+    "M. Dell'aiera",
+    "T. François",
+    "V. Pollet",
+    "J. Talpaert"
+   ],
+   "n_authors": 8,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "The Cherenkov Telescope Array Observatory (CTAO) is the next generation of Imaging Atmospheric Cherenkov Telescopes (IACTs), and its first Large-Sized Telescope (LST-1) is already operating at the Roque de los Muchachos Observatory in La Palma, Spain."
+  },
+  {
+   "id": "2612.48100",
+   "title": "Decomposition of COWLS strong gravitational lenses into lens, source, and field light with a U-Net",
+   "primary": "astro-ph.GA",
+   "categories": [
+    "astro-ph.GA"
+   ],
+   "published": "2026-12-30T09:37:01Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Fatemeh Abedini",
+    "Ghassem Gozaliasl",
+    "Xiaosheng Huang",
+    "Maarit Korpi-Lagg",
+    "Alexis Finoguenov",
+    "Akram Hasani Zonoozi"
+   ],
+   "n_authors": 38,
+   "relevant": null,
+   "summary": "",
+   "topic": "Gravitational Lensing",
+   "model": null,
+   "excerpt": "Deep multi-band James Webb Space Telescope (JWST) imaging of the COSMOS field reveals many strong gravitational lenses whose analysis requires separating the foreground lens, lensed source, and nearby field galaxies."
+  },
+  {
+   "id": "2612.48069",
+   "title": "Deep learning detection of gamma-ray sources in Fermi-LAT data",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-30T09:19:41Z",
+   "comment": "Proceeding for Gamma 2026 (9th Heidelberg International Symposium on High-Energy Gamma-Ray Astronomy), 6 pages, 3 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "G. Principe",
+    "S. Bhattacharyya",
+    "D. Malyshev",
+    "G. Zaharijas"
+   ],
+   "n_authors": 4,
+   "relevant": null,
+   "summary": "",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": null,
+   "excerpt": "We present a novel end-to-end deep-learning framework for gamma-ray source detection and characterization that addresses key limitations of traditional likelihood-based analyses, which are strongly affected by large and uncertain diffuse gamma-ray..."
+  },
+  {
    "id": "2612.47379",
    "title": "Gaia Eclipsing Binary Stars. Model solutions for 1+ million systems in Gaia DR4",
    "primary": "astro-ph.SR",
@@ -31,6 +159,6 @@
   }
  ],
  "excluded": [],
- "updated": "2026-12-31T01:38:48+00:00",
+ "updated": "2026-12-31T09:16:51+00:00",
  "model": null
 }
