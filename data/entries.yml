@@ -215,6 +215,14 @@ sections:
       - Images
   - title: Spectra
     entries:
+    - name: RESPECT
+      title: Self-Supervised Contrastive Learning of DESI Quasar Spectra
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.47212
+        Code: https://github.com/AnningGao/RESPECT
+        Data: https://doi.org/10.5281/zenodo.24665392
+      desc: A four-layer spectral transformer trained with contrastive learning on 1,443,974 DESI DR1 quasar spectra cuts labeled data needed for 0.90 ROC-AUC BAL classification by 6.4× with fine-tuning and predicts redshift offsets across 581,890 spectra with 173 km/s scatter.
     - name: JEPA Astronomy
       title: 'JEPA for astronomy: multi-survey spectral alignment puts stellar parameters on the leading principal axes'
       venue: arXiv 2026
@@ -949,6 +957,11 @@ sections:
   subsections:
   - title: Morphology and Catalogues
     entries:
+    - title: Heuristics Written by Language Models Rival Foundation Models for Galaxy Morphology
+      venue: arXiv 2026
+      links:
+        Paper: https://arxiv.org/abs/2612.48790
+      desc: Language-model agents build a neural-network-free Galaxy10 DECaLS classifier combining 256 written morphological features, Gaussian-process Galaxy Zoo vote regression and a nine-question tree with 3,760 fitted parameters, reaching 89% top-2 accuracy at 32 labels versus 84% for GZ Evo Large and leading AION-1 from 4 to 4,096 labels.
     - title: 'The rise of the Hubble sequence: bulge-disk growth and galaxy quenching from z=4 to z=0'
       venue: arXiv 2026
       links:
@@ -1402,6 +1415,11 @@ sections:
       desc: Semi-supervised network that combines contrastive, color and redshift losses on CANDELS images.
 - title: Gravitational Lensing
   entries:
+  - title: Decomposition of COWLS strong gravitational lenses into lens, source, and field light with a U-Net
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.48100
+    desc: A U-Net trained on about 16,000 PRISM simulations and adapted to COSMOS-Web backgrounds separates four-band JWST/NIRCam strong lenses into lens, source and field light while predicting five parameters at 8.5 ms per system, agreeing with 79 held-out COWLS Einstein radii at 0.199 arcsec NMAD scatter.
   - title: 'LensFusion: Joint Pixelated Reconstruction of Strong Lens Mass, Light and Sources with Diffusion Priors'
     venue: arXiv 2026
     links:
@@ -1767,6 +1785,12 @@ sections:
     desc: Image-to-image Schrödinger bridge translates DESI Legacy Survey images of Bright Galaxy Survey targets into Euclid VIS-like images, recovering structure down to 0.37 arcsec and reducing the bias of structural measurements such as the Petrosian radius.
 - title: Stars and Stellar Spectroscopy
   entries:
+  - name: PHOEBAI
+    title: Gaia Eclipsing Binary Stars. Model solutions for 1+ million systems in Gaia DR4
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.47379
+    desc: Neural-network light-curve emulators trained on PHOEBE simulations in Gaia DR4 passbands combine with global optimization and MCMC sampling to derive physical model solutions for 1,025,063 detached and semi-detached eclipsing binaries, recovering synthetic radii sums within 1–3% and SB2 masses and radii within 3–4%.
   - title: 'Physically Motivated Gaussian Processes for Stellar Variability I: A Starspot Kernel with Differential Rotation'
     venue: arXiv 2026
     links:
@@ -2380,6 +2404,13 @@ sections:
     desc: Transformer world model trained on 16,499 Kepler light curves predicts stellar flux, with matched filtering on residuals reaching AUC 0.938 on DR25 and recovering 47 TESS planets zero-shot.
 - title: Cosmology and Large-Scale Structure
   entries:
+  - name: haloemu
+    title: The halo streaming model in f(R) gravity -- I. Matter, halo and galaxy clustering
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.48482
+      Code: https://github.com/chzruan/haloemu
+    desc: PCA and Gaussian-process emulators trained on 64 seed-paired DEGRACE-pilot simulations predict Hu-Sawicki f(R)-to-LCDM boost ratios for matter power spectra and halo mass functions within 0.5–0.6% and halo correlation functions within 0.8–1.0% across 0.5–120 h⁻¹ Mpc.
   - title: Agentic program search for primordial black hole models in single-field inflation
     venue: arXiv 2026
     links:
@@ -2985,6 +3016,16 @@ sections:
     desc: Unified interface over sbi, pydelfi and lampe with validation and calibration tools.
 - title: High-Energy Astrophysics and Astroparticle Physics
   entries:
+  - title: Deep learning detection of gamma-ray sources in Fermi-LAT data
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.48069
+    desc: An end-to-end Fermi-LAT pipeline combines a six-energy-bin multi-input U-Net and Laplacian-of-Gaussian blob finder with CNN ensembles for flux, position refinement and true-spurious vetting on ten-year simulations, localizing over 97% of genuine sources within 0.2 degrees with robustness across interstellar emission models.
+  - title: 'Enhancing Low-Energy Sensitivity in IACTs: A Deep Learning Approach with GammaLearn and LST-1'
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.48196
+    desc: The first all-sky gamma-PhysNet CNN in GammaLearn, trained on Monte Carlo showers up to 70 degrees zenith in the camera frame, improves LST-1 Crab Nebula sensitivity by a factor of 1 to 3 over random forests across 30 GeV to 6 TeV with a peak threefold gain and 73% signal-to-background ratio around 80–110 GeV.
   - title: Simulation-based inference for neutron star pulse profile modeling
     venue: arXiv 2026
     links:
