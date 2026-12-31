@@ -18,11 +18,10 @@
     "Oleg Kalashev"
    ],
    "n_authors": 2,
-   "relevant": null,
-   "summary": "",
-   "topic": "Galaxies",
-   "model": null,
-   "excerpt": "We constrain the fraction of ultrahigh-energy cosmic rays that each of six active galaxies within 10 megaparsecs (Mpc) could contribute to the 2635 events recorded by the Pierre Auger Observatory at energies of 32 exaelectronvolts (EeV) and above."
+   "relevant": true,
+   "summary": "Graph neural network compares Auger cosmic-ray energies and directions with simulations, bounding nearby active-galaxy contributions; Centaurus A gives strongest anisotropy.",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.48790",
@@ -43,11 +42,10 @@
     "Yuan-Sen Ting"
    ],
    "n_authors": 1,
-   "relevant": null,
-   "summary": "",
-   "topic": "Galaxies",
-   "model": null,
-   "excerpt": "Learned features replaced hand-built features of galaxy morphology, most recently in foundation models."
+   "relevant": true,
+   "summary": "Language-model agents design a non-neural galaxy-morphology classifier from 256 written image features, matching foundation-model probes with few labels.",
+   "topic": "Language and Vision-Language Models",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.48196",
@@ -70,11 +68,10 @@
     "J. Talpaert"
    ],
    "n_authors": 8,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "GammaLearn deep-learning analysis of LST-1 Crab observations improves sensitivity by factors of 1–3 over Random Forest from 30 GeV to 6 TeV.",
    "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "The Cherenkov Telescope Array Observatory (CTAO) is the next generation of Imaging Atmospheric Cherenkov Telescopes (IACTs), and its first Large-Sized Telescope (LST-1) is already operating at the Roque de los Muchachos Observatory in La Palma, Spain."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.48100",
@@ -97,11 +94,10 @@
     "Akram Hasani Zonoozi"
    ],
    "n_authors": 38,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "U-Net decomposes JWST NIRCam strong-lens images into lens, source, and field light while predicting Einstein radius and source geometry, applied to COWLS candidates.",
    "topic": "Gravitational Lensing",
-   "model": null,
-   "excerpt": "Deep multi-band James Webb Space Telescope (JWST) imaging of the COSMOS field reveals many strong gravitational lenses whose analysis requires separating the foreground lens, lensed source, and nearby field galaxies."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.48069",
@@ -123,11 +119,10 @@
     "G. Zaharijas"
    ],
    "n_authors": 4,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "U-Net segmentation plus deep networks detect and characterize gamma-ray sources in simulated Fermi-LAT data against diffuse Galactic background.",
    "topic": "High-Energy Astrophysics and Astroparticle Physics",
-   "model": null,
-   "excerpt": "We present a novel end-to-end deep-learning framework for gamma-ray source detection and characterization that addresses key limitations of traditional likelihood-based analyses, which are strongly affected by large and uncertain diffuse gamma-ray..."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.47379",
@@ -151,11 +146,10 @@
     "Kelly Hambleton"
    ],
    "n_authors": 9,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Neural-network PHOEBAI models over 1 million Gaia DR4 eclipsing binaries from G, BP, RP light curves and radial velocities, validated and released.",
    "topic": "Stars and Stellar Spectroscopy",
-   "model": null,
-   "excerpt": "Gaia Data Release 4 (DR4) provides epoch photometry for 3.1 million eclipsing binary (EB) candidates and epoch radial velocities for ~200,000 of them."
+   "model": "deepseek-flash"
   }
  ],
  "excluded": [],

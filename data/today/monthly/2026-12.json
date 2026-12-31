@@ -5,8 +5,8 @@
  "final": false,
  "count": 166,
  "topics": {
-  "Galaxies": 21,
-  "High-Energy Astrophysics and Astroparticle Physics": 16,
+  "Galaxies": 19,
+  "High-Energy Astrophysics and Astroparticle Physics": 17,
   "Cosmology and Large-Scale Structure": 14,
   "Gravitational Waves": 12,
   "Simulation-Based Inference": 12,
@@ -22,13 +22,26 @@
   "Exoplanets": 4,
   "Source Detection, Deblending and Image Simulation": 4,
   "Surveys and Reviews": 4,
+  "Language and Vision-Language Models": 3,
   "Datasets": 2,
-  "Language and Vision-Language Models": 2,
   "Radio Astronomy": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2026-12-31T09:16:51+00:00"
+ "overview": "December 2026 centred on Gaia DR4 variability classification and latent representations, with transformer, XGBoost/TabPFN, autoencoder and normalizing-flow methods applied to hundreds of millions of sources. Simulation-based inference and amortized posteriors covered gravitational waves, CMB/reionization, 21-cm, neutron-star and exoplanet-atmosphere modelling. Survey-scale searches and benchmarks used Euclid DR1, Roman commissioning, Rubin DP1, DESI and ZTF, alongside self-supervised multimodal embeddings (Astreon, FAME), heliophysics foundation models (Surya 2.0) and governed AI-agent platforms (CAMSPER).",
+ "themes": [
+  "Gaia DR4 variability classification and latent representations",
+  "Simulation-based and amortized inference",
+  "Survey-scale lens, transient and galaxy searches",
+  "Self-supervised and multimodal foundation models",
+  "LLM agents and scientific-AI benchmarks"
+ ],
+ "highlights": [
+  "2612.10394",
+  "2612.04426",
+  "2612.10543",
+  "2612.39236",
+  "2612.45362",
+  "2612.19091"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2026-12-31T17:50:24+00:00"
 }

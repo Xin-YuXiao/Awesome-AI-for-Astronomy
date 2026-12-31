@@ -20,11 +20,10 @@
     "Yuan-Sen Ting"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "Contrastive transformer pretrained on 1.44 million DESI quasar spectra enables rare-object searches, BAL classification and redshift-error detection with reduced labels.",
    "topic": "Foundation Models and Representation Learning",
-   "model": null,
-   "excerpt": "Surveys now produce millions of quasar spectra, but most machine-learning tools for them are trained for one task on many labels."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.46950",
