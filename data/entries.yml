@@ -2380,6 +2380,11 @@ sections:
     desc: Transformer world model trained on 16,499 Kepler light curves predicts stellar flux, with matched filtering on residuals reaching AUC 0.938 on DR25 and recovering 47 TESS planets zero-shot.
 - title: Cosmology and Large-Scale Structure
   entries:
+  - title: A Non-Parametric Test of the Cosmic Distance Duality Relation at High-Redshift Using Artificial Neural Network
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.50629
+    desc: Feed-forward neural networks with a covariance chi-square plus Gaussian KL-divergence loss reconstruct luminosity distances from 1,541 DES Dovekie SNe Ia and 15-year Fermi-GBM GRBs (up to z = 8.2) alongside SDSS and DESI DR2 BAO angular diameter distances, finding >3σ distance-duality deviations over z ~ 1.21–2.59 with DESI but consistency with SDSS.
   - title: Agentic program search for primordial black hole models in single-field inflation
     venue: arXiv 2026
     links:
@@ -2985,6 +2990,12 @@ sections:
     desc: Unified interface over sbi, pydelfi and lampe with validation and calibration tools.
 - title: High-Energy Astrophysics and Astroparticle Physics
   entries:
+  - title: Learning to Remove Interstellar Emission via Latent Space Alignment
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.51035
+      Code: https://github.com/sanjadu/BachelorThesis-Fermi-LAT
+    desc: A convolutional autoencoder trained solely on simulated 1–2 GeV Fermi-LAT diffuse interstellar emission maps (64×64 HEALPix patches) separates background and point-source populations in a 192-dimensional latent space, where a three-layer alignment network shifts total-sky latents onto the background manifold for subtraction.
   - title: Simulation-based inference for neutron star pulse profile modeling
     venue: arXiv 2026
     links:
@@ -3305,6 +3316,12 @@ sections:
     desc: Extends DINGO to lensed signals, reducing parameter estimation and lensing Bayes factor computation from weeks to seconds while matching Bilby.
 - title: Solar Physics and Heliophysics
   entries:
+  - title: Large Solar Flare Prediction Using Multimodal Fusion Models with High-energy-density Parameters and Nonpotentiality-parameter Maps
+    venue: arXiv 2026
+    links:
+      Paper: https://arxiv.org/abs/2612.50148
+      Code and Data: https://doi.org/10.5281/zenodo.24334228
+    desc: A Transformer on six high-energy-density parameters and a Multiscale Vision Transformer on four nonpotentiality-parameter maps over 473 SDO/HMI active regions (18,920 samples) reach TSS 0.774 ± 0.056 and BSS 0.616 ± 0.056 for 24-hour ≥M-class flare forecasting via probability-weighted fusion, outperforming SHARP baselines and cross-attention fusion.
   - title: 'A Physics-guided Deep Learning Approach to Reconstructing Photospheric Vector Magnetograms of Solar Active Regions for SOHO/MDI with Uncertainty Estimation'
     venue: arXiv 2026
     links:
