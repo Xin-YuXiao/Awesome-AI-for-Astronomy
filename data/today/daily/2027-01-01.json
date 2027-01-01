@@ -1,0 +1,114 @@
+{
+ "date": "2027-01-01",
+ "papers": [
+  {
+   "id": "2612.51035",
+   "title": "Learning to Remove Interstellar Emission via Latent Space Alignment",
+   "primary": "astro-ph.IM",
+   "categories": [
+    "astro-ph.IM",
+    "astro-ph.HE",
+    "hep-ex"
+   ],
+   "published": "2026-12-31T18:07:25Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Sanja Dumenčić",
+    "Saptashwa Bhattacharyya",
+    "Giacomo Principe",
+    "Dmitry Malyshev",
+    "Gabrijela Zaharijaš",
+    "Roberto Ruiz De Austri"
+   ],
+   "n_authors": 16,
+   "relevant": null,
+   "summary": "",
+   "topic": "Galaxies",
+   "model": null,
+   "excerpt": "Accurately modelling and removing the Diffuse Interstellar Emission (IEM) is key to detecting and characterizing $\\gamma$-ray sources and uncovering faint or novel astrophysical signals in Fermi-LAT data."
+  },
+  {
+   "id": "2612.50629",
+   "title": "A Non-Parametric Test of the Cosmic Distance Duality Relation at High-Redshift Using Artificial Neural Network",
+   "primary": "astro-ph.CO",
+   "categories": [
+    "astro-ph.CO"
+   ],
+   "published": "2026-12-31T14:56:51Z",
+   "comment": "19 pages, 3 figures",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Wen Yao",
+    "Yukang Xie",
+    "Nan Liang"
+   ],
+   "n_authors": 3,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "We present a non-parametric test of the cosmic distance duality relation (DDR) by using artificial neural network (ANN) reconstructions of luminosity distance from type Ia supernovae (SNe Ia) with the Dark Energy Survey (DES) Dovekie, gamma-ray bursts (GRBs)..."
+  },
+  {
+   "id": "2612.50148",
+   "title": "Large Solar Flare Prediction Using Multimodal Fusion Models with High-energy-density Parameters and Nonpotentiality-parameter Maps",
+   "primary": "astro-ph.SR",
+   "categories": [
+    "astro-ph.SR"
+   ],
+   "published": "2026-12-31T09:46:32Z",
+   "comment": "26 pages, 9 figures, 15 tables. Accepted for publication in The Astrophysical Journal Supplement Series (ApJS)",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Yanfang Zheng",
+    "Honglei Jin",
+    "Ting Li",
+    "Xuebao Li",
+    "Xuefeng Li",
+    "Yongshang Lv"
+   ],
+   "n_authors": 45,
+   "relevant": null,
+   "summary": "",
+   "topic": "Time-Domain Astronomy and Transients",
+   "model": null,
+   "excerpt": "Previous studies show that the high photospheric free energy density (HED) region is closely related to solar flares and that HED parameter-based models perform well in flare prediction."
+  },
+  {
+   "id": "2612.49178",
+   "title": "Model-Independent Approaches to Gamma-Ray Burst Cosmology: Progress and Prospects",
+   "primary": "astro-ph.HE",
+   "categories": [
+    "astro-ph.HE"
+   ],
+   "published": "2026-12-30T19:00:00Z",
+   "comment": "",
+   "journal_ref": "",
+   "doi": "",
+   "links": [],
+   "authors": [
+    "Wen-Tao Jiang",
+    "Xiu-Juan Li",
+    "Yan-Kun Qu",
+    "Yu-Peng Yang",
+    "Shuang-Xi Yi"
+   ],
+   "n_authors": 5,
+   "relevant": null,
+   "summary": "",
+   "topic": "Cosmology and Large-Scale Structure",
+   "model": null,
+   "excerpt": "Gamma-ray bursts (GRBs) probe the early universe, with a photometric redshift estimate of $z\\simeq9.4$ for GRB 090429B and a spectroscopic measurement of $z\\simeq8.2$ for GRB 090423."
+  }
+ ],
+ "excluded": [],
+ "updated": "2027-01-01T06:35:33+00:00",
+ "model": null
+}

@@ -1,0 +1,17 @@
+{
+ "period": "2027-01",
+ "start": "2027-01-01",
+ "end": "2027-01-31",
+ "final": false,
+ "count": 4,
+ "topics": {
+  "Cosmology and Large-Scale Structure": 2,
+  "Galaxies": 1,
+  "Time-Domain Astronomy and Transients": 1
+ },
+ "overview": "",
+ "themes": [],
+ "highlights": [],
+ "model": null,
+ "updated": "2027-01-01T06:35:33+00:00"
+}
