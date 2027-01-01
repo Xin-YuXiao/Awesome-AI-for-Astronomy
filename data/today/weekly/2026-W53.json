@@ -3,23 +3,36 @@
  "start": "2026-12-28",
  "end": "2027-01-03",
  "final": false,
- "count": 23,
+ "count": 22,
  "topics": {
-  "High-Energy Astrophysics and Astroparticle Physics": 6,
-  "Galaxies": 3,
+  "High-Energy Astrophysics and Astroparticle Physics": 7,
   "Foundation Models and Representation Learning": 3,
+  "Galaxies": 2,
   "Stars and Stellar Spectroscopy": 2,
   "Language and Vision-Language Models": 2,
-  "Cosmology and Large-Scale Structure": 2,
   "Observing and Instrumentation": 1,
   "Surveys and Reviews": 1,
   "Planetary Science and Small Bodies": 1,
   "Gravitational Lensing": 1,
-  "Time-Domain Astronomy and Transients": 1
+  "Cosmology and Large-Scale Structure": 1,
+  "Solar Physics and Heliophysics": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2027-01-01T06:35:33+00:00"
+ "overview": "The period centers on multimodal and self-supervised foundation models for imaging and spectra (Astreon, FAME, contrastive DESI quasar pretraining), alongside ensemble and domain-adaptation methods for photometric redshifts and stellar parameters. High-energy astrophysics contributes source detection, background separation and blazar/TDE classification; physics-informed and topology-aware networks target black-hole accretion and magnetospheres. Released resources include Roman commissioning catalogs and Gaia DR4 eclipsing-binary models.",
+ "themes": [
+  "Self-supervised and multimodal foundation models for astronomical imaging and spectroscopy",
+  "Photometric redshift ensembles, domain adaptation, and stellar parameter estimation",
+  "Deep learning for high-energy source detection, diffuse-background separation, and transient classification",
+  "Physics-informed and topology-aware networks for black-hole accretion and magnetospheres",
+  "Public catalogs and released models from Roman, Gaia, and Rubin"
+ ],
+ "highlights": [
+  "2612.42067",
+  "2612.45362",
+  "2612.44525",
+  "2612.44089",
+  "2612.47212",
+  "2612.47379"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2027-01-01T15:44:45+00:00"
 }

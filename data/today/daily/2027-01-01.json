@@ -24,11 +24,10 @@
     "Roberto Ruiz De Austri"
    ],
    "n_authors": 16,
-   "relevant": null,
-   "summary": "",
-   "topic": "Galaxies",
-   "model": null,
-   "excerpt": "Accurately modelling and removing the Diffuse Interstellar Emission (IEM) is key to detecting and characterizing $\\gamma$-ray sources and uncovering faint or novel astrophysical signals in Fermi-LAT data."
+   "relevant": true,
+   "summary": "Deep neural network representation learning on simulated Fermi-LAT gamma-ray maps separates diffuse background from sources and aligns total-sky maps to the background manifold for subtraction.",
+   "topic": "High-Energy Astrophysics and Astroparticle Physics",
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.50629",
@@ -48,11 +47,10 @@
     "Nan Liang"
    ],
    "n_authors": 3,
-   "relevant": null,
-   "summary": "",
+   "relevant": true,
+   "summary": "ANN reconstruction of luminosity and angular distances from SNe Ia, GRBs and BAO tests distance duality, finding 3σ deviation at z≈1.3–2.5 with DESI.",
    "topic": "Cosmology and Large-Scale Structure",
-   "model": null,
-   "excerpt": "We present a non-parametric test of the cosmic distance duality relation (DDR) by using artificial neural network (ANN) reconstructions of luminosity distance from type Ia supernovae (SNe Ia) with the Dark Energy Survey (DES) Dovekie, gamma-ray bursts (GRBs)..."
+   "model": "deepseek-flash"
   },
   {
    "id": "2612.50148",
@@ -75,40 +73,18 @@
     "Yongshang Lv"
    ],
    "n_authors": 45,
-   "relevant": null,
-   "summary": "",
-   "topic": "Time-Domain Astronomy and Transients",
-   "model": null,
-   "excerpt": "Previous studies show that the high photospheric free energy density (HED) region is closely related to solar flares and that HED parameter-based models perform well in flare prediction."
-  },
-  {
-   "id": "2612.49178",
-   "title": "Model-Independent Approaches to Gamma-Ray Burst Cosmology: Progress and Prospects",
-   "primary": "astro-ph.HE",
-   "categories": [
-    "astro-ph.HE"
-   ],
-   "published": "2026-12-30T19:00:00Z",
-   "comment": "",
-   "journal_ref": "",
-   "doi": "",
-   "links": [],
-   "authors": [
-    "Wen-Tao Jiang",
-    "Xiu-Juan Li",
-    "Yan-Kun Qu",
-    "Yu-Peng Yang",
-    "Shuang-Xi Yi"
-   ],
-   "n_authors": 5,
-   "relevant": null,
-   "summary": "",
-   "topic": "Cosmology and Large-Scale Structure",
-   "model": null,
-   "excerpt": "Gamma-ray bursts (GRBs) probe the early universe, with a photometric redshift estimate of $z\\simeq9.4$ for GRB 090429B and a spectroscopic measurement of $z\\simeq8.2$ for GRB 090423."
+   "relevant": true,
+   "summary": "Transformer and MViT multimodal fusion of high-energy-density parameters and nonpotentiality maps predicts ≥M-class solar flares, outperforming SHARP-based models.",
+   "topic": "Solar Physics and Heliophysics",
+   "model": "deepseek-flash"
   }
  ],
- "excluded": [],
+ "excluded": [
+  {
+   "id": "2612.49178",
+   "title": "Model-Independent Approaches to Gamma-Ray Burst Cosmology: Progress and Prospects"
+  }
+ ],
  "updated": "2027-01-01T06:35:33+00:00",
  "model": null
 }

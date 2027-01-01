@@ -3,15 +3,25 @@
  "start": "2027-01-01",
  "end": "2027-01-31",
  "final": false,
- "count": 4,
+ "count": 3,
  "topics": {
-  "Cosmology and Large-Scale Structure": 2,
-  "Galaxies": 1,
-  "Time-Domain Astronomy and Transients": 1
+  "High-Energy Astrophysics and Astroparticle Physics": 1,
+  "Cosmology and Large-Scale Structure": 1,
+  "Solar Physics and Heliophysics": 1
  },
- "overview": "",
- "themes": [],
- "highlights": [],
- "model": null,
- "updated": "2027-01-01T06:35:33+00:00"
+ "overview": "Three papers apply machine learning across distinct regimes: latent-space alignment of simulated Fermi-LAT all-sky maps to separate diffuse interstellar emission from point sources; artificial neural network reconstruction of luminosity and angular distances from SNe Ia, GRBs and BAO to test the cosmic distance duality relation, finding a 3σ deviation at z≈1.3–2.5 with DESI; and multimodal transformer fusion of high-energy-density parameters with nonpotentiality-parameter maps for ≥M-class solar flare prediction, outperforming SHARP-based models.",
+ "themes": [
+  "diffuse foreground and source separation in gamma-ray sky maps",
+  "neural reconstruction tests of the distance duality relation",
+  "multimodal transformer flare prediction",
+  "representation learning and latent-space alignment",
+  "model-independent cosmological distance inference"
+ ],
+ "highlights": [
+  "2612.51035",
+  "2612.50629",
+  "2612.50148"
+ ],
+ "model": "deepseek-flash",
+ "updated": "2027-01-01T15:44:49+00:00"
 }
